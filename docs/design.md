@@ -1,6 +1,6 @@
 # Enacted findings and purposes for Titles VI, VII and IX: method and site design
 
-Status: draft for review, 2026-12-03.
+Status: as built, 2026-12-04. The write-up of the results is the Claude Doc "Enacted findings and purposes: Titles VI, VII and IX".
 
 ## Question
 
@@ -55,7 +55,10 @@ ways and both are recorded:
   "for purposes of …") are removed by the text test below.
 - **Text.** The section's enacted text matched against the opening formulas: `Congress finds`,
   `The purposes? of this (Act|title|part|subtitle|division)`, `It is the (purpose|policy) of`,
-  `It is the sense of (the )?Congress`, `shall be considered legislative history`.
+  `It is the sense of (the )?(Congress|Senate)`, `it shall be the policy of the United States`,
+  `shall be considered legislative history`, and a `Whereas` preamble. A rule of construction
+  (`nothing in this … shall be construed`) is recorded as kind `construction` when its heading
+  says so.
 
 Text is read for every section of a law of 70 sections or fewer, and for a larger law, for
 each heading candidate and every section of the title that holds the provision credited to a
@@ -67,25 +70,34 @@ labels it so.
 
 ### 4. Scope of a statement
 
-The unit a statement speaks for:
+The unit a statement speaks for, by the first rule that applies:
 
-- the text says `this Act`, `this title`, `this part`, `this subtitle`, `this division`: that unit
-  (resolved against the statement's own position in the law's hierarchy);
-- otherwise a section at the top level of the Act: the Act;
-- otherwise the unit that contains the section.
+- the text says `this Act`, `this title`, `this part`, `this subtitle`, `this division`,
+  `this section`: that unit (resolved against the statement's own position in the law's
+  hierarchy); a short-title sentence ("This Act may be cited as") does not count;
+- a subsection of an operative section: that section (a legislative-history directive keeps its
+  own words' scope);
+- a section that is not among the first three of its unit: that section;
+- otherwise an opening section: the Act, or the unit that contains it.
+
+A statement found in one subsection of a section that the site serves whole is cut to that
+subsection; a `(x)` inside a sentence ("subsection (a) of section 716") is a cross-reference,
+not a subsection start.
 
 ### 5. Coverage: which statements cover which passage
 
-A statement covers a passage when one of these holds; each covering link records which rule:
+A statement covers a passage when one of these holds; each link records its relation and evidence:
 
-| Rule | Test |
+| Relation | Test |
 |---|---|
-| `amended-by` | The statement's law amended or enacted the passage (amendment note naming the subsection, else the source credit naming the section), and the provision that did so is inside the statement's scope. |
-| `names` | The statement's text names the Act or title the passage belongs to (`title IX of the Education Amendments of 1972`, `title VI of the Civil Rights Act of 1964`, `title VII of the Civil Rights Act of 1964`, `Civil Rights Act of 1964`, or a U.S.C. citation inside the unit). |
+| `enacted-with` | The statement's law enacted the passage, and the enacting provision is inside the statement's scope. |
+| `amending-act` | The statement's law amended or added the passage (the amendment note naming the subsection, else the section-level note or source credit), and the amending provision is inside the statement's scope. |
+| `names-title` | The statement's text names the title the passage belongs to; the reviewer marks a passing mention (commemorative findings) so the site lists it apart. |
+| `names-act` | The statement's text names the Civil Rights Act of 1964 or the Education Amendments of 1972 without a title. |
 | `long-title` | The passage's section was enacted or amended by the law whose long title it is. |
 
-A covering link from `amended-by` at the subsection level is *direct*; from the source credit
-it is *section-level*; from `names` it is *unit-level* (every passage of the named title).
+A link from an amendment note naming the subsection is at subsection level; from a source
+credit, section level. A section page rolls up its subsections' links and marks them.
 
 Candidates that cover nothing are kept in the report with the reason (Emergency School Aid
 Act findings, Pub. L. 92-318 § 702: scope is title VII of that Act; Title IX is title IX).
@@ -105,11 +117,23 @@ For each statement:
 The compiled view (`/us/sComp/…`) is recorded where the site has one, since GPO's Statute
 Compilations carry uncodified sections as amended.
 
-### 7. Validation
+### 7. Review and validation
 
-The pipeline's output is compared with a manual read: the notes under each target Code
-section, read in the US Code site's reader, and the first sections of each amending Act read
-in the Statutes at Large reader. Differences in either direction are listed in the report.
+Every linked statement was read against the Statutes at Large site's text and the US Code
+site's notes and recorded in `data/review.json`: confirmed or rejected, a subject line, a note,
+and where needed a corrected kind, scope or lodging, and a confirm or reject per link. That
+review was done by Claude (Opus 5.5), and the site and `review.json` say so; it has not been
+checked by a person. `review.json` also holds the comparison of a person's route through the
+Code with the pipeline's, item by item, with the cause of each difference (`detection`,
+`link`, `data`, `pipeline only`).
+
+### 8. Collection
+
+The two sites sit behind Cloudflare; the collection runs in GitHub Actions
+(`.github/workflows/collect.yml`) on a push to `findings/` or `data/review.json`, and commits
+`data/` and `site/` back. Every response is cached under `data/cache/`, so
+`FINDINGS_OFFLINE=1 python3 -m findings all` rebuilds without the network
+(`FINDINGS_OFFLINE=lenient` records a missing response instead of failing).
 
 ## Site design
 
