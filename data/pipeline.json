@@ -19421,42 +19421,77 @@
  "sweep": {
   "queries": [
    {
-    "query": "Congress finds title IX Education Amendments of 1972",
+    "query": "title IX findings",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "findings purposes title IX sex discrimination education",
+    "query": "title IX purposes",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "sense of Congress title IX",
+    "query": "title IX purpose",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "Congress finds title VI Civil Rights Act of 1964",
+    "query": "title IX sense",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "findings title VI federally assisted programs",
+    "query": "title IX policy",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "Congress finds title VII Civil Rights Act of 1964",
+    "query": "title VI findings",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "findings purposes title VII employment discrimination",
+    "query": "title VI purposes",
     "status": 0,
     "hits": 0
    },
    {
-    "query": "sense of Congress title VII Civil Rights Act",
+    "query": "title VI purpose",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VI sense",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VI policy",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VII findings",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VII purposes",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VII purpose",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VII sense",
+    "status": 0,
+    "hits": 0
+   },
+   {
+    "query": "title VII policy",
     "status": 0,
     "hits": 0
    }

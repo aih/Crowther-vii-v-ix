@@ -22,6 +22,11 @@ jobs:
       - run: pip install lxml==6.0.2
       - run: python -m unittest discover -s tests -t .
       - name: Run the pipeline (cached responses are not fetched again)
+        # optional: with a token each site raises this caller's rate limits and the pipeline
+        # paces at 0.15 s instead of 1 s (statutes-at-large ADR-0038, uscode-redesign ADR-0096)
+        env:
+          STATUTES_API_TOKEN: ${{ secrets.STATUTES_API_TOKEN }}
+          USC_API_TOKEN: ${{ secrets.USC_API_TOKEN }}
         run: python -m findings run
       - run: python -m findings merge
       - run: python -m findings site
