@@ -42,7 +42,8 @@
   "/us/pl/91/230/s2": {
    "status": "confirmed",
    "subject": "Uniform national application of Title VI desegregation guidelines, de jure and de facto",
-   "note": "Codified in the Code's text as 42 U.S.C. 2000d-6, a section OLRC placed in Title VI's subchapter; it is not a section of Title VI as enacted."
+   "note": "Codified in the Code's text as 42 U.S.C. 2000d-6, a section OLRC placed in Title VI's subchapter; it is not a section of Title VI as enacted.",
+   "act_name": "Elementary and Secondary Education Amendments of 1969"
   },
   "/us/pl/92/318/tVII/s703": {
    "status": "confirmed",
@@ -56,25 +57,31 @@
   "/us/pl/103/317/tVI/s610/a": {
    "status": "confirmed",
    "subject": "EEOC's proposed guidelines on religious harassment under Title VII (58 Fed. Reg., Oct. 1, 1993)",
-   "note": "Appropriations Act findings; not in the Code."
+   "note": "Appropriations Act findings; not in the Code.",
+   "act_name": "Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 1995"
   },
   "/us/pl/103/305/tV/s526": {
    "status": "confirmed",
    "subject": "Sense of the Senate on EEOC's proposed guidelines on religious harassment under Title VII",
-   "note": "Senate findings and sense; found by the corpus search; not in the Code."
+   "note": "Senate findings and sense; found by the corpus search; not in the Code.",
+   "act_name": "Federal Aviation Administration Authorization Act of 1994"
   },
   "/us/pl/118/88/s2": {
    "status": "confirmed",
    "subject": "Commemorative findings (Billie Jean King Congressional Gold Medal) that describe Title IX in passing",
-   "note": "Describes Title IX as \"a law that mandates equal funding for women's and men's sports programs\"; a characterization by a later Congress, not a statement about the provision's purpose."
+   "note": "Describes Title IX as \"a law that mandates equal funding for women's and men's sports programs\"; a characterization by a later Congress, not a statement about the provision's purpose.",
+   "mention": "passing"
   },
   "/us/pl/111/284/s2": {
    "status": "confirmed",
-   "subject": "Commemorative findings (Ted Stevens) that mention Title IX in passing"
+   "subject": "Commemorative findings (Ted Stevens) that mention Title IX in passing",
+   "mention": "passing"
   },
   "/us/pl/117/111/s1": {
    "status": "confirmed",
-   "subject": "Commemorative findings (Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal) that mention Title VII in passing (Ledbetter)"
+   "subject": "Commemorative findings (Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal) that mention Title VII in passing (Ledbetter)",
+   "act_name": "Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal Act",
+   "mention": "passing"
   },
   "/us/pl/109/136/s2": {
    "status": "confirmed",
@@ -88,12 +95,14 @@
   "/us/pl/103/283/tIII/s308/a": {
    "status": "rejected",
    "subject": "Buy-American sense of Congress in an appropriations Act",
-   "note": "Unrelated to Title VII; linked only because the Act amended 42 U.S.C. 2000e-16a."
+   "note": "Unrelated to Title VII; linked only because the Act amended 42 U.S.C. 2000e-16a.",
+   "act_name": "Legislative Branch Appropriations Act, 1995"
   },
   "/us/pl/103/283/tIII/s312/b": {
    "status": "rejected",
    "subject": "Architect of the Capitol personnel system",
-   "note": "Names the Civil Rights Act of 1964 only in passing."
+   "note": "Names the Civil Rights Act of 1964 only in passing.",
+   "act_name": "Legislative Branch Appropriations Act, 1995"
   },
   "/us/pl/109/435/tIII/s302/c": {
    "status": "rejected",
@@ -259,6 +268,26 @@
   "/us/pl/117/103": {
    "status": "confirmed",
    "subject": "Long title"
+  },
+  "/us/pl/88/352/tVII/s701/b": {
+   "status": "confirmed",
+   "subject": "Policy of equal employment opportunity for Federal employees, and a direction to the President to use existing authority",
+   "note": "A proviso in the 1964 definition of \"employer\". Struck from 42 U.S.C. 2000e(b) by Pub. L. 89-554 § 8(a) (1966) and restated in the enactment of title 5 as 5 U.S.C. 7151, \"It is the policy of the United States to insure equal employment opportunities for employees without discrimination…\". The Code shows it only in the 1966 entry of the amendments note under 2000e. The Statutes at Large site's text reads \"lie\" (OCR for \"be\").",
+   "scope": "/us/pl/88/352/tVII/s701/b",
+   "scope_level": "subsection",
+   "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t42/s2000e",
+     "citation": "42 U.S.C. § 2000e",
+     "note": {
+      "id": "",
+      "heading": "Amendments (1966)"
+     },
+     "basis": "review",
+     "excerpt": "The 1966 entry of the amendments note under 2000e records that Pub. L. 89-554 struck the proviso from subsec. (b); its substance is 5 U.S.C. 7151."
+    }
+   ]
   }
  },
  "links": [
@@ -716,6 +745,76 @@
    "relation": "enacted-with",
    "status": "rejected",
    "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/c",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/d",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/e",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/f",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/g",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/h",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/i",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e/b",
+   "relation": "enacted-with",
+   "status": "confirmed",
+   "note": "The proviso ended the 1964 definition of \"employer\"; struck in 1966."
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/b",
+   "passage": "/us/usc/t42/s2000e",
+   "relation": "enacted-with",
+   "status": "confirmed",
+   "note": "Section-level link kept for subsection (b)."
   }
  ],
  "comparison": [
@@ -802,6 +901,12 @@
    "human": "—",
    "pipeline": "The Statutes at Large site's search answered 503 to every query of four or more words and to two three-word queries; 13 of 15 three-word queries answered. Recall of the sweep is limited to those.",
    "cause": "data"
+  },
+  {
+   "item": "Civil Rights Act of 1964 § 701(b) proviso, policy of equal employment opportunity for Federal employees",
+   "human": "Seen in the 1966 entry of the amendments note under 42 U.S.C. 2000e; the policy itself is now 5 U.S.C. 7151.",
+   "pipeline": "Missed on the first run: the formula list had \"It is the policy\" but not \"it shall be the policy\", and the cross-reference \"subsection (a) of section 716\" was read as the start of subsection (a). Both fixed. Lodging corrected on review: the pipeline reads § 701 as codified at 2000e, but the proviso was struck in 1966.",
+   "cause": "detection"
   }
  ]
 }

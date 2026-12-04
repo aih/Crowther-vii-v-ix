@@ -181,6 +181,9 @@ def read_statements(client: Client, law: Law, ids: dict[str, str]) -> tuple[list
                     if stext[:40] == text[:40]:
                         # the site answered the subsection with the whole section's text
                         stext = slice_subsection(text, sub, first[1])
+                else:
+                    # the site does not serve the subsection: cut it out of the section's text
+                    target, stext = ident + "/" + sub, slice_subsection(text, sub, first[1])
         kinds = []
         for k, _, _ in hits:
             if k not in kinds:

@@ -42,6 +42,8 @@ class TextTests(unittest.TestCase):
     def test_subsection_before(self):
         t = "SEC. 105. BURDEN. (a) Section 703 is amended “(k) ...”. (b) No statements other than"
         self.assertEqual(subsection_before(t, t.index("No statements")), "b")
+        t = "(a) The term. (b) The term “employer” means, under subsection (a) of section 716, persons: Provided, That it shall be the policy"
+        self.assertEqual(subsection_before(t, t.index("it shall")), "b")
 
     def test_mask(self):
         self.assertEqual(len(mask_quotes("a “b” c")), len("a “b” c"))

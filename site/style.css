@@ -36,3 +36,12 @@ details { margin:.8rem 0; } summary { cursor:pointer; font-weight:600; }
 table { border-collapse:collapse; width:100%; font-size:.92rem; } th, td { border-bottom:1px solid var(--rule); text-align:left; padding:.3rem .4rem; vertical-align:top; }
 .small { font-size:.88rem; }
 @media (max-width: 52rem) { .layout { grid-template-columns: 1fr; } .tree { position:static; max-height:none; border-right:0; border-bottom:1px solid var(--rule); } }
+
+#treebox > summary { font-weight:700; margin-bottom:.5rem; }
+@media (min-width: 52.01rem) { #treebox > summary { display:none; } }
+.scroll { overflow-x:auto; }
+.tree li a { overflow-wrap:anywhere; }
+main { min-width:0; }
+.quote { overflow-wrap:anywhere; }
+@media (max-width: 52rem) { dl.facts { grid-template-columns: 1fr; } dl.facts dt { margin-top:.4rem; } main { padding:1rem; } }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }

@@ -364,7 +364,10 @@ class Pipeline:
             "enacted_by": cs.enacted_by,
             "enacted_by_citation": law_citation(cs.enacted_by) if cs.enacted_by else None,
             "passages": [{"identifier": p.identifier, "citation": usc_citation(p.identifier), "num": p.num,
-                          "heading": p.heading, "level": p.level} for p in cs.passages],
+                          "heading": p.heading, "level": p.level,
+                          "added_by": next((a.text for a in cs.amendments if a.adds and p.level == "subsection"
+                                            and p.identifier.rsplit("/", 1)[-1] in a.subsecs), None)}
+                         for p in cs.passages],
             "notes": [{"id": n.id, "topic": n.topic, "heading": n.heading} for n in cs.notes
                       if n.heading and n.topic not in ("editorialNotes", "statutoryNotes", "execDoc")],
         }

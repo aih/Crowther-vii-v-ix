@@ -3,7 +3,7 @@ output (`data/pipeline.json`), writing `data/findings.json`.
 
 review.json:
   reviewer, date, basis          who reviewed, when, against what
-  statements: {id: {status, subject, note, kind?, scope?, scope_level?}}
+  statements: {id: {status, subject, note, kind?, scope?, scope_level?, lodging?}}
       status: confirmed | corrected | rejected
   links: [{statement, passage, relation, status, note}]
       status: confirmed | rejected | added (added links need relation and level)
@@ -30,8 +30,8 @@ def merge() -> dict:
         r = rs.get(st["identifier"])
         st["review"] = r or {"status": "unreviewed"}
         if r:
-            st["pipeline"] = {k: st[k] for k in ("kind", "scope", "scope_level") if k in r}
-            for k in ("kind", "scope", "scope_level"):
+            st["pipeline"] = {k: st[k] for k in ("kind", "scope", "scope_level", "lodging") if k in r}
+            for k in ("kind", "scope", "scope_level", "lodging"):
                 if k in r:
                     st[k] = r[k]
     for added in review.get("added_statements", []):

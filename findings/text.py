@@ -142,10 +142,11 @@ def names(text: str) -> dict[str, str]:
 
 def subsection_before(text: str, pos: int) -> str | None:
     """The designation of the subsection a formula sits in: the last `(x)` that opens a
-    subsection (a lower-case letter after a sentence end or the section heading) before `pos`."""
+    subsection (a lower-case letter after a sentence end or the section heading) before `pos`.
+    A `(x)` inside a sentence ("subsection (a) of section 716") is a cross-reference."""
     masked = mask_quotes(text)[:pos]
     found = None
-    for m in re.finditer(r"(?:^|[.:—]\s|\s)\(([a-z])\)\s", masked):
+    for m in re.finditer(r"(?:^|[.:—]\s)\(([a-z])\)\s", masked):
         found = m[1]
     return found
 
@@ -167,7 +168,7 @@ def slice_subsection(text: str, sub: str, pos: int) -> str:
     `pos` to the next subsection marker after it."""
     masked = mask_quotes(text)
     start = None
-    for m in re.finditer(rf"(?:^|[.:—]\s|\s)\(({re.escape(sub)})\)\s", masked[:pos]):
+    for m in re.finditer(rf"(?:^|[.:—]\s)\(({re.escape(sub)})\)\s", masked[:pos]):
         start = m.start(1) - 1
     if start is None:
         return text

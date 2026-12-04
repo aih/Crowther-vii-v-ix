@@ -299,28 +299,32 @@
      "citation": "20 U.S.C. § 1681",
      "num": "§ 1681.",
      "heading": "Sex",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1681/a",
      "citation": "20 U.S.C. § 1681(a)",
      "num": "(a)",
      "heading": "Prohibition against discrimination; exceptions",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1681/b",
      "citation": "20 U.S.C. § 1681(b)",
      "num": "(b)",
      "heading": "Preferential or disparate treatment because of imbalance in participation or receipt of Federal benefits; statistical evidence of imbalance",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1681/c",
      "citation": "20 U.S.C. § 1681(c)",
      "num": "(c)",
      "heading": "“Educational institution” defined",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -395,7 +399,8 @@
      "citation": "20 U.S.C. § 1682",
      "num": "§ 1682.",
      "heading": "Federal administrative enforcement; report to Congressional committees",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -425,7 +430,8 @@
      "citation": "20 U.S.C. § 1683",
      "num": "§ 1683.",
      "heading": "Judicial review",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -455,7 +461,8 @@
      "citation": "20 U.S.C. § 1684",
      "num": "§ 1684.",
      "heading": "Blindness or visual impairment; prohibition against discrimination",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -479,7 +486,8 @@
      "citation": "20 U.S.C. § 1685",
      "num": "§ 1685.",
      "heading": "Authority under other laws unaffected",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -509,7 +517,8 @@
      "citation": "20 U.S.C. § 1686",
      "num": "§ 1686.",
      "heading": "Interpretation with respect to living facilities",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -539,7 +548,8 @@
      "citation": "20 U.S.C. § 1687",
      "num": "§ 1687.",
      "heading": "Interpretation of “program or activity”",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -594,7 +604,8 @@
      "citation": "20 U.S.C. § 1688",
      "num": "§ 1688.",
      "heading": "Neutrality with respect to abortion",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -634,42 +645,48 @@
      "citation": "20 U.S.C. § 1689",
      "num": "§ 1689.",
      "heading": "Task Force on Sexual Violence in Education",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1689/a",
      "citation": "20 U.S.C. § 1689(a)",
      "num": "(a)",
      "heading": "Task Force on Sexual Violence in Education",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1689/b",
      "citation": "20 U.S.C. § 1689(b)",
      "num": "(b)",
      "heading": "Personnel details",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1689/c",
      "citation": "20 U.S.C. § 1689(c)",
      "num": "(c)",
      "heading": "Additional plan",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1689/d",
      "citation": "20 U.S.C. § 1689(d)",
      "num": "(d)",
      "heading": "Annual reporting",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t20/s1689/e",
      "citation": "20 U.S.C. § 1689(e)",
      "num": "(e)",
      "heading": "Definitions",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -714,7 +731,8 @@
      "citation": "42 U.S.C. § 2000d",
      "num": "§ 2000d.",
      "heading": "Prohibition against exclusion from participation in, denial of benefits of, and discrimination under federally assisted programs on ground of race, color, or national origin",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -759,7 +777,8 @@
      "citation": "42 U.S.C. § 2000d–1",
      "num": "§ 2000d–1.",
      "heading": "Federal authority and financial assistance to programs or activities by way of grant, loan, or contract other than contract of insurance or guaranty; rules and regulations; approval by President; compliance with requirements; reports to Congressional committees; effective date of administrative action",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -839,7 +858,8 @@
      "citation": "42 U.S.C. § 2000d–2",
      "num": "§ 2000d–2.",
      "heading": "Judicial review; administrative procedure provisions",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -869,7 +889,8 @@
      "citation": "42 U.S.C. § 2000d–3",
      "num": "§ 2000d–3.",
      "heading": "Construction of provisions not to authorize administrative action with respect to employment practices except where primary objective of Federal financial assistance is to provide employment",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -893,7 +914,8 @@
      "citation": "42 U.S.C. § 2000d–4",
      "num": "§ 2000d–4.",
      "heading": "Federal authority and financial assistance to programs or activities by way of contract of insurance or guaranty",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -917,7 +939,8 @@
      "citation": "42 U.S.C. § 2000d–4a",
      "num": "§ 2000d–4a.",
      "heading": "“Program or activity” and “program” defined",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -962,7 +985,8 @@
      "citation": "42 U.S.C. § 2000d–5",
      "num": "§ 2000d–5.",
      "heading": "Prohibited deferral of action on applications by local educational agencies seeking Federal funds for alleged noncompliance with Civil Rights Act",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -1007,35 +1031,40 @@
      "citation": "42 U.S.C. § 2000d–6",
      "num": "§ 2000d–6.",
      "heading": "Policy of United States as to application of nondiscrimination provisions in schools of local educational agencies",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000d–6/a",
      "citation": "42 U.S.C. § 2000d–6(a)",
      "num": "(a)",
      "heading": "Declaration of uniform policy",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000d–6/b",
      "citation": "42 U.S.C. § 2000d–6(b)",
      "num": "(b)",
      "heading": "Nature of uniformity",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000d–6/c",
      "citation": "42 U.S.C. § 2000d–6(c)",
      "num": "(c)",
      "heading": "Prohibition of construction for diminution of obligation for enforcement or compliance with nondiscrimination requirements",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000d–6/d",
      "citation": "42 U.S.C. § 2000d–6(d)",
      "num": "(d)",
      "heading": "Additional funds",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -1075,21 +1104,24 @@
      "citation": "42 U.S.C. § 2000d–7",
      "num": "§ 2000d–7.",
      "heading": "Civil rights remedies equalization",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000d–7/a",
      "citation": "42 U.S.C. § 2000d–7(a)",
      "num": "(a)",
      "heading": "General provision",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000d–7/b",
      "citation": "42 U.S.C. § 2000d–7(b)",
      "num": "(b)",
      "heading": "Effective date",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -1124,105 +1156,120 @@
      "citation": "42 U.S.C. § 2000e",
      "num": "§ 2000e.",
      "heading": "Definitions",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/a",
      "citation": "42 U.S.C. § 2000e(a)",
      "num": "(a)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/b",
      "citation": "42 U.S.C. § 2000e(b)",
      "num": "(b)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/c",
      "citation": "42 U.S.C. § 2000e(c)",
      "num": "(c)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/d",
      "citation": "42 U.S.C. § 2000e(d)",
      "num": "(d)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/e",
      "citation": "42 U.S.C. § 2000e(e)",
      "num": "(e)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/f",
      "citation": "42 U.S.C. § 2000e(f)",
      "num": "(f)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/g",
      "citation": "42 U.S.C. § 2000e(g)",
      "num": "(g)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/h",
      "citation": "42 U.S.C. § 2000e(h)",
      "num": "(h)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/i",
      "citation": "42 U.S.C. § 2000e(i)",
      "num": "(i)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e/j",
      "citation": "42 U.S.C. § 2000e(j)",
      "num": "(j)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsec. (j). Pub. L. 92–261, § 2(7), added subsec. (j)."
     },
     {
      "identifier": "/us/usc/t42/s2000e/k",
      "citation": "42 U.S.C. § 2000e(k)",
      "num": "(k)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsec. (k). Pub. L. 95–555 added subsec. (k)."
     },
     {
      "identifier": "/us/usc/t42/s2000e/l",
      "citation": "42 U.S.C. § 2000e(l)",
      "num": "(l)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (l) to (n). Pub. L. 102–166, § 104, added subsecs. (l) to (n)."
     },
     {
      "identifier": "/us/usc/t42/s2000e/m",
      "citation": "42 U.S.C. § 2000e(m)",
      "num": "(m)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (l) to (n). Pub. L. 102–166, § 104, added subsecs. (l) to (n)."
     },
     {
      "identifier": "/us/usc/t42/s2000e/n",
      "citation": "42 U.S.C. § 2000e(n)",
      "num": "(n)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (l) to (n). Pub. L. 102–166, § 104, added subsecs. (l) to (n)."
     }
    ],
    "notes": [
@@ -1422,28 +1469,32 @@
      "citation": "42 U.S.C. § 2000e–1",
      "num": "§ 2000e–1.",
      "heading": "Exemption",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–1/a",
      "citation": "42 U.S.C. § 2000e–1(a)",
      "num": "(a)",
      "heading": "Inapplicability of subchapter to certain aliens and employees of religious entities",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–1/b",
      "citation": "42 U.S.C. § 2000e–1(b)",
      "num": "(b)",
      "heading": "Compliance with statute as violative of foreign law",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–1/c",
      "citation": "42 U.S.C. § 2000e–1(c)",
      "num": "(c)",
      "heading": "Control of corporation incorporated in foreign country",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -1473,105 +1524,120 @@
      "citation": "42 U.S.C. § 2000e–2",
      "num": "§ 2000e–2.",
      "heading": "Unlawful employment practices",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/a",
      "citation": "42 U.S.C. § 2000e–2(a)",
      "num": "(a)",
      "heading": "Employer practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/b",
      "citation": "42 U.S.C. § 2000e–2(b)",
      "num": "(b)",
      "heading": "Employment agency practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/c",
      "citation": "42 U.S.C. § 2000e–2(c)",
      "num": "(c)",
      "heading": "Labor organization practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/d",
      "citation": "42 U.S.C. § 2000e–2(d)",
      "num": "(d)",
      "heading": "Training programs",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/e",
      "citation": "42 U.S.C. § 2000e–2(e)",
      "num": "(e)",
      "heading": "Businesses or enterprises with personnel qualified on basis of religion, sex, or national origin; educational institutions with personnel of particular religion",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/f",
      "citation": "42 U.S.C. § 2000e–2(f)",
      "num": "(f)",
      "heading": "Members of Communist Party or Communist-action or Communist-front organizations",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/g",
      "citation": "42 U.S.C. § 2000e–2(g)",
      "num": "(g)",
      "heading": "National security",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/h",
      "citation": "42 U.S.C. § 2000e–2(h)",
      "num": "(h)",
      "heading": "Seniority or merit system; quantity or quality of production; ability tests; compensation based on sex and authorized by minimum wage provisions",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/i",
      "citation": "42 U.S.C. § 2000e–2(i)",
      "num": "(i)",
      "heading": "Businesses or enterprises extending preferential treatment to Indians",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/j",
      "citation": "42 U.S.C. § 2000e–2(j)",
      "num": "(j)",
      "heading": "Preferential treatment not to be granted on account of existing number or percentage imbalance",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/k",
      "citation": "42 U.S.C. § 2000e–2(k)",
      "num": "(k)",
      "heading": "Burden of proof in disparate impact cases",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "1991—Subsec. (k). Pub. L. 102–166, § 105(a), added subsec. (k)."
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/l",
      "citation": "42 U.S.C. § 2000e–2(l)",
      "num": "(l)",
      "heading": "Prohibition of discriminatory use of test scores",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsec. (l). Pub. L. 102–166, § 106, added subsec. (l)."
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/m",
      "citation": "42 U.S.C. § 2000e–2(m)",
      "num": "(m)",
      "heading": "Impermissible consideration of race, color, religion, sex, or national origin in employment practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsec. (m). Pub. L. 102–166, § 107(a), added subsec. (m)."
     },
     {
      "identifier": "/us/usc/t42/s2000e–2/n",
      "citation": "42 U.S.C. § 2000e–2(n)",
      "num": "(n)",
      "heading": "Resolution of challenges to employment practices implementing litigated or consent judgments or orders",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsec. (n). Pub. L. 102–166, § 108, added subsec. (n)."
     }
    ],
    "notes": [
@@ -1611,21 +1677,24 @@
      "citation": "42 U.S.C. § 2000e–3",
      "num": "§ 2000e–3.",
      "heading": "Other unlawful employment practices",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–3/a",
      "citation": "42 U.S.C. § 2000e–3(a)",
      "num": "(a)",
      "heading": "Discrimination for making charges, testifying, assisting, or participating in enforcement proceedings",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–3/b",
      "citation": "42 U.S.C. § 2000e–3(b)",
      "num": "(b)",
      "heading": "Printing or publication of notices or advertisements indicating prohibited preference, limitation, specification, or discrimination; occupational qualification exception",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": []
@@ -1649,84 +1718,96 @@
      "citation": "42 U.S.C. § 2000e–4",
      "num": "§ 2000e–4.",
      "heading": "Equal Employment Opportunity Commission",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/a",
      "citation": "42 U.S.C. § 2000e–4(a)",
      "num": "(a)",
      "heading": "Creation; composition; political representation; appointment; term; vacancies; Chairman and Vice Chairman; duties of Chairman; appointment of personnel; compensation of personnel",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/b",
      "citation": "42 U.S.C. § 2000e–4(b)",
      "num": "(b)",
      "heading": "General Counsel; appointment; term; duties; representation by attorneys and Attorney General",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (b) to (e). Pub. L. 92–261, § 8(e), added subsec. (b), struck out subsec. (e) which amended sections 2204 and 2205 of former Title 5, Executive Departments and Government Officers and Employees, and redesignated existing subsecs. (b), (c), and (d) as (c), (d), and (e), respectively."
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/c",
      "citation": "42 U.S.C. § 2000e–4(c)",
      "num": "(c)",
      "heading": "Exercise of powers during vacancy; quorum",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (b) to (e). Pub. L. 92–261, § 8(e), added subsec. (b), struck out subsec. (e) which amended sections 2204 and 2205 of former Title 5, Executive Departments and Government Officers and Employees, and redesignated existing subsecs. (b), (c), and (d) as (c), (d), and (e), respectively."
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/d",
      "citation": "42 U.S.C. § 2000e–4(d)",
      "num": "(d)",
      "heading": "Seal; judicial notice",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (b) to (e). Pub. L. 92–261, § 8(e), added subsec. (b), struck out subsec. (e) which amended sections 2204 and 2205 of former Title 5, Executive Departments and Government Officers and Employees, and redesignated existing subsecs. (b), (c), and (d) as (c), (d), and (e), respectively."
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/e",
      "citation": "42 U.S.C. § 2000e–4(e)",
      "num": "(e)",
      "heading": "Reports to Congress and the President",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsecs. (b) to (e). Pub. L. 92–261, § 8(e), added subsec. (b), struck out subsec. (e) which amended sections 2204 and 2205 of former Title 5, Executive Departments and Government Officers and Employees, and redesignated existing subsecs. (b), (c), and (d) as (c), (d), and (e), respectively."
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/f",
      "citation": "42 U.S.C. § 2000e–4(f)",
      "num": "(f)",
      "heading": "Principal and other offices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/g",
      "citation": "42 U.S.C. § 2000e–4(g)",
      "num": "(g)",
      "heading": "Powers of Commission",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/h",
      "citation": "42 U.S.C. § 2000e–4(h)",
      "num": "(h)",
      "heading": "Cooperation with other departments and agencies in performance of educational or promotional activities; outreach activities",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/i",
      "citation": "42 U.S.C. § 2000e–4(i)",
      "num": "(i)",
      "heading": "Personnel subject to political activity restrictions",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/j",
      "citation": "42 U.S.C. § 2000e–4(j)",
      "num": "(j)",
      "heading": "Technical Assistance Training Institute",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "Subsec. (j). Pub. L. 102–166, § 110(a), added subsec. (j)."
     },
     {
      "identifier": "/us/usc/t42/s2000e–4/k",
      "citation": "42 U.S.C. § 2000e–4(k)",
      "num": "(k)",
      "heading": "EEOC Education, Technical Assistance, and Training Revolving Fund",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "1992—Subsec. (k). Pub. L. 102–411 added subsec. (k)."
     }
    ],
    "notes": [
@@ -1851,84 +1932,96 @@
      "citation": "42 U.S.C. § 2000e–5",
      "num": "§ 2000e–5.",
      "heading": "Enforcement provisions",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/a",
      "citation": "42 U.S.C. § 2000e–5(a)",
      "num": "(a)",
      "heading": "Power of Commission to prevent unlawful employment practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "1972—Subsec. (a). Pub. L. 92–261, § 4(a), added subsec. (a). Former subsec. (a) redesignated (b) and amended generally."
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/b",
      "citation": "42 U.S.C. § 2000e–5(b)",
      "num": "(b)",
      "heading": "Charges by persons aggrieved or member of Commission of unlawful employment practices by employers, etc.; filing; allegations; notice to respondent; contents of notice; investigation by Commission; contents of charges; prohibition on disclosure of charges; determination of reasonable cause; conference, conciliation, and persuasion for elimination of unlawful practices; prohibition on disclosure of informal endeavors to end unlawful practices; use of evidence in subsequent proceedings; penalties for disclosure of information; time for determination of reasonable cause",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/c",
      "citation": "42 U.S.C. § 2000e–5(c)",
      "num": "(c)",
      "heading": "State or local enforcement proceedings; notification of State or local authority; time for filing charges with Commission; commencement of proceedings",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/d",
      "citation": "42 U.S.C. § 2000e–5(d)",
      "num": "(d)",
      "heading": "State or local enforcement proceedings; notification of State or local authority; time for action on charges by Commission",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/e",
      "citation": "42 U.S.C. § 2000e–5(e)",
      "num": "(e)",
      "heading": "Time for filing charges; time for service of notice of charge on respondent; filing of charge by Commission with State or local agency; seniority system",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/f",
      "citation": "42 U.S.C. § 2000e–5(f)",
      "num": "(f)",
      "heading": "Civil action by Commission, Attorney General, or person aggrieved; preconditions; procedure; appointment of attorney; payment of fees, costs, or security; intervention; stay of Federal proceedings; action for appropriate temporary or preliminary relief pending final disposition of charge; jurisdiction and venue of United States courts; designation of judge to hear and determine case; assignment of case for hearing; expedition of case; appointment of master",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/g",
      "citation": "42 U.S.C. § 2000e–5(g)",
      "num": "(g)",
      "heading": "Injunctions; appropriate affirmative action; equitable relief; accrual of back pay; reduction of back pay; limitations on judicial orders",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/h",
      "citation": "42 U.S.C. § 2000e–5(h)",
      "num": "(h)",
      "heading": "Provisions of chapter 6 of title 29 not applicable to civil actions for prevention of unlawful practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/i",
      "citation": "42 U.S.C. § 2000e–5(i)",
      "num": "(i)",
      "heading": "Proceedings by Commission to compel compliance with judicial orders",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/j",
      "citation": "42 U.S.C. § 2000e–5(j)",
      "num": "(j)",
      "heading": "Appeals",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–5/k",
      "citation": "42 U.S.C. § 2000e–5(k)",
      "num": "(k)",
      "heading": "Attorney’s fee; liability of Commission and United States for costs",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -1983,42 +2076,48 @@
      "citation": "42 U.S.C. § 2000e–6",
      "num": "§ 2000e–6.",
      "heading": "Civil actions by the Attorney General",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–6/a",
      "citation": "42 U.S.C. § 2000e–6(a)",
      "num": "(a)",
      "heading": "Complaint",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–6/b",
      "citation": "42 U.S.C. § 2000e–6(b)",
      "num": "(b)",
      "heading": "Jurisdiction; three-judge district court for cases of general public importance: hearing, determination, expedition of action, review by Supreme Court; single judge district court: hearing, determination, expedition of action",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–6/c",
      "citation": "42 U.S.C. § 2000e–6(c)",
      "num": "(c)",
      "heading": "Transfer of functions, etc., to Commission; effective date; prerequisite to transfer; execution of functions by Commission",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "1972—Subsecs. (c) to (e). Pub. L. 92–261 added subsecs. (c) to (e)."
     },
     {
      "identifier": "/us/usc/t42/s2000e–6/d",
      "citation": "42 U.S.C. § 2000e–6(d)",
      "num": "(d)",
      "heading": "Transfer of functions, etc., not to affect suits commenced pursuant to this section prior to date of transfer",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "1972—Subsecs. (c) to (e). Pub. L. 92–261 added subsecs. (c) to (e)."
     },
     {
      "identifier": "/us/usc/t42/s2000e–6/e",
      "citation": "42 U.S.C. § 2000e–6(e)",
      "num": "(e)",
      "heading": "Investigation and action by Commission pursuant to filing of charge of discrimination; procedure",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "1972—Subsecs. (c) to (e). Pub. L. 92–261 added subsecs. (c) to (e)."
     }
    ],
    "notes": [
@@ -2058,7 +2157,8 @@
      "citation": "42 U.S.C. § 2000e–7",
      "num": "§ 2000e–7.",
      "heading": "Effect on State laws",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -2082,42 +2182,48 @@
      "citation": "42 U.S.C. § 2000e–8",
      "num": "§ 2000e–8.",
      "heading": "Investigations",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–8/a",
      "citation": "42 U.S.C. § 2000e–8(a)",
      "num": "(a)",
      "heading": "Examination and copying of evidence related to unlawful employment practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–8/b",
      "citation": "42 U.S.C. § 2000e–8(b)",
      "num": "(b)",
      "heading": "Cooperation with State and local agencies administering State fair employment practices laws; participation in and contribution to research and other projects; utilization of services; payment in advance or reimbursement; agreements and rescission of agreements",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–8/c",
      "citation": "42 U.S.C. § 2000e–8(c)",
      "num": "(c)",
      "heading": "Execution, retention, and preservation of records; reports to Commission; training program records; appropriate relief from regulation or order for undue hardship; procedure for exemption; judicial action to compel compliance",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–8/d",
      "citation": "42 U.S.C. § 2000e–8(d)",
      "num": "(d)",
      "heading": "Consultation and coordination between Commission and interested State and Federal agencies in prescribing recordkeeping and reporting requirements; availability of information furnished pursuant to recordkeeping and reporting requirements; conditions on availability",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–8/e",
      "citation": "42 U.S.C. § 2000e–8(e)",
      "num": "(e)",
      "heading": "Prohibited disclosures; penalties",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": []
@@ -2141,7 +2247,8 @@
      "citation": "42 U.S.C. § 2000e–9",
      "num": "§ 2000e–9.",
      "heading": "Conduct of hearings and investigations pursuant to section 161 of title 29",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -2165,21 +2272,24 @@
      "citation": "42 U.S.C. § 2000e–10",
      "num": "§ 2000e–10.",
      "heading": "Posting of notices; penalties",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–10/a",
      "citation": "42 U.S.C. § 2000e–10(a)",
      "num": "(a)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–10/b",
      "citation": "42 U.S.C. § 2000e–10(b)",
      "num": "(b)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": []
@@ -2203,7 +2313,8 @@
      "citation": "42 U.S.C. § 2000e–11",
      "num": "§ 2000e–11.",
      "heading": "Veterans’ special rights or preference",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -2227,21 +2338,24 @@
      "citation": "42 U.S.C. § 2000e–12",
      "num": "§ 2000e–12.",
      "heading": "Regulations; conformity of regulations with administrative procedure provisions; reliance on interpretations and instructions of Commission",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–12/a",
      "citation": "42 U.S.C. § 2000e–12(a)",
      "num": "(a)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–12/b",
      "citation": "42 U.S.C. § 2000e–12(b)",
      "num": "(b)",
      "heading": "",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2276,7 +2390,8 @@
      "citation": "42 U.S.C. § 2000e–13",
      "num": "§ 2000e–13.",
      "heading": "Application to personnel of Commission of sections 111 and 1114 of title 18; punishment for violation of section 1114 of title 18",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2306,7 +2421,8 @@
      "citation": "42 U.S.C. § 2000e–14",
      "num": "§ 2000e–14.",
      "heading": "Equal Employment Opportunity Coordinating Council; establishment; composition; duties; report to President and Congress",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2351,7 +2467,8 @@
      "citation": "42 U.S.C. § 2000e–15",
      "num": "§ 2000e–15.",
      "heading": "Presidential conferences; acquaintance of leadership with provisions for employment rights and obligations; plans for fair administration; membership",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2381,49 +2498,56 @@
      "citation": "42 U.S.C. § 2000e–16",
      "num": "§ 2000e–16.",
      "heading": "Employment by Federal Government",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16/a",
      "citation": "42 U.S.C. § 2000e–16(a)",
      "num": "(a)",
      "heading": "Discriminatory practices prohibited; employees or applicants for employment subject to coverage",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16/b",
      "citation": "42 U.S.C. § 2000e–16(b)",
      "num": "(b)",
      "heading": "Equal Employment Opportunity Commission; enforcement powers; issuance of rules, regulations, etc.; annual review and approval of national and regional equal employment opportunity plans; review and evaluation of equal employment opportunity programs and publication of progress reports; consultations with interested parties; compliance with rules, regulations, etc.; contents of national and regional equal employment opportunity plans; authority of Librarian of Congress",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16/c",
      "citation": "42 U.S.C. § 2000e–16(c)",
      "num": "(c)",
      "heading": "Civil action by employee or applicant for employment for redress of grievances; time for bringing of action; head of department, agency, or unit as defendant",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16/d",
      "citation": "42 U.S.C. § 2000e–16(d)",
      "num": "(d)",
      "heading": "Section 2000e–5(f) through (k) of this title applicable to civil actions",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16/e",
      "citation": "42 U.S.C. § 2000e–16(e)",
      "num": "(e)",
      "heading": "Government agency or official not relieved of responsibility to assure nondiscrimination in employment or equal employment opportunity",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16/f",
      "citation": "42 U.S.C. § 2000e–16(f)",
      "num": "(f)",
      "heading": "Section 2000e–5(e)(3) of this title applicable to compensation discrimination",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": "2009—Subsec. (f). Pub. L. 111–2 added subsec. (f)."
     }
    ],
    "notes": [
@@ -2493,28 +2617,32 @@
      "citation": "42 U.S.C. § 2000e–16a",
      "num": "§ 2000e–16a.",
      "heading": "Short title; purpose; definition",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16a/a",
      "citation": "42 U.S.C. § 2000e–16a(a)",
      "num": "(a)",
      "heading": "Short title",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16a/b",
      "citation": "42 U.S.C. § 2000e–16a(b)",
      "num": "(b)",
      "heading": "Purpose",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16a/c",
      "citation": "42 U.S.C. § 2000e–16a(c)",
      "num": "(c)",
      "heading": "“Violation” defined",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2554,21 +2682,24 @@
      "citation": "42 U.S.C. § 2000e–16b",
      "num": "§ 2000e–16b.",
      "heading": "Discriminatory practices prohibited",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16b/a",
      "citation": "42 U.S.C. § 2000e–16b(a)",
      "num": "(a)",
      "heading": "Practices",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16b/b",
      "citation": "42 U.S.C. § 2000e–16b(b)",
      "num": "(b)",
      "heading": "Remedies",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2608,42 +2739,48 @@
      "citation": "42 U.S.C. § 2000e–16c",
      "num": "§ 2000e–16c.",
      "heading": "Coverage of previously exempt State employees",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16c/a",
      "citation": "42 U.S.C. § 2000e–16c(a)",
      "num": "(a)",
      "heading": "Application",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16c/b",
      "citation": "42 U.S.C. § 2000e–16c(b)",
      "num": "(b)",
      "heading": "Enforcement by administrative action",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16c/c",
      "citation": "42 U.S.C. § 2000e–16c(c)",
      "num": "(c)",
      "heading": "Judicial review",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16c/d",
      "citation": "42 U.S.C. § 2000e–16c(d)",
      "num": "(d)",
      "heading": "Standard of review",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s2000e–16c/e",
      "citation": "42 U.S.C. § 2000e–16c(e)",
      "num": "(e)",
      "heading": "Attorney’s fees",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -2683,7 +2820,8 @@
      "citation": "42 U.S.C. § 2000e–17",
      "num": "§ 2000e–17.",
      "heading": "Procedure for denial, withholding, termination, or suspension of Government contract subsequent to acceptance by Government of affirmative action plan of employer; time of acceptance of plan",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     }
    ],
    "notes": []
@@ -2707,35 +2845,40 @@
      "citation": "42 U.S.C. § 1981a",
      "num": "§ 1981a.",
      "heading": "Damages in cases of intentional discrimination in employment",
-     "level": "section"
+     "level": "section",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s1981a/a",
      "citation": "42 U.S.C. § 1981a(a)",
      "num": "(a)",
      "heading": "Right of recovery",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s1981a/b",
      "citation": "42 U.S.C. § 1981a(b)",
      "num": "(b)",
      "heading": "Compensatory and punitive damages",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s1981a/c",
      "citation": "42 U.S.C. § 1981a(c)",
      "num": "(c)",
      "heading": "Jury trial",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     },
     {
      "identifier": "/us/usc/t42/s1981a/d",
      "citation": "42 U.S.C. § 1981a(d)",
      "num": "(d)",
      "heading": "Definitions",
-     "level": "subsection"
+     "level": "subsection",
+     "added_by": null
     }
    ],
    "notes": [
@@ -3010,7 +3153,7 @@
      "identifier": "/us/pl/88/352/tVII/s701",
      "why": "whole law read",
      "result": "statement",
-     "statement": "/us/pl/88/352/tVII/s701/a",
+     "statement": "/us/pl/88/352/tVII/s701/b",
      "kinds": [
       "policy"
      ]
@@ -10791,10 +10934,10 @@
  },
  "statements": [
   {
-   "identifier": "/us/pl/88/352/tVII/s701/a",
-   "olrc": "/us/pl/88/352/s701/a",
+   "identifier": "/us/pl/88/352/tVII/s701/b",
+   "olrc": "/us/pl/88/352/s701/b",
    "law": "/us/pl/88/352",
-   "citation": "Pub. L. 88-352, title VII, § 701(a)",
+   "citation": "Pub. L. 88-352, title VII, § 701(b)",
    "stat": "78 Stat. 253",
    "pdf": "https://www.govinfo.gov/link/statute/78/253",
    "enacted": "1964-07-02",
@@ -10810,9 +10953,9 @@
     "text"
    ],
    "formula": "it shall lie the policy of the United States",
-   "text": "(a) of section 716, persons having fewer than one hun-dred employees (and their agents) shall not be considered employers, and, during the second year after such date, persons having fewer than seventy-five employees (and their agents) shall not be considered employers, and, during the third year after such date, persons having fewer than fifty employees (and their agents) shall not be considered employers: Provided further, That it shall lie the policy of the United States to insure equal employment opportunities for Federal employees without discrimination because of race, color, religion, sex or national origin and the President shall utilize his existing authority to effectuate this policy. (c) The term “employment agency” means any person regularly undertaking with or without compensation to procure employees for an employer or to procure for employees opportunities to work for an employer and includes an agent of such a person; but shall not include an agency of the United States, or an agency of a State or political subdivision of a State, except that such term shall include the United States Employment Service and the system of State and local employment services receiving Federal assistance. (d) The term “labor organization” means a labor organization engaged in an industry affecting commerce, and any agent of such an organization, and includes any organization of any kind, any agency, or employee representation committee, group, association, or plan so engaged in which employees participate and which exists for the purpose, in whole or in part, of dealing with employers concerning grievances, labor disputes, wages, rates of pay, hours, or other terms or conditions of employment, and any conference, general committee, joint or system board, or joint council so engaged which is subordinate to a national or international labor organization. (e) A labor organization shall be deemed to be engaged in an industry affecting commerce if (1) it maintains or operates a hiring hall or hiring office which procures employees for an employer or procures for employees opportunity (o work for an employer, or (2) the number of its members (or, where it is a labor organization composed of other labor organizations or their representatives, if the aggregate number of the members of such other labor organization) is (A) one hundred or more during the first year after the effective date prescribed in subsection (a) of section 716, (B) seventy-five or more during the second year after such date or fifty or more during the third year, or (C) twenty-five or more thereafter, and such labor organization— (1) is the certified representative of employees under the provisions of the National Labor Relations Act, as amended, or the Railway Labor Act, as amended; (2) although not certified, is a national or international labor organization or a local labor organization recognized or acting as the representative of employees of an employer or employers engaged in an industry affecting commerce; or (3) has chartered a local labor organization or subsidiary body which is representing or actively seeking to represent employees of employers within the meaning of paragraph (1) or (2); or (4) has been chartered by a labor organization representing or actively seeking to represent employees within the meaning of paragraph (1) or (2) as the local or subordinate body through which such employees may enjoy membership or become affiliated with such labor organization; or (5) is a conference, general committee, joint or system board, or joint council subordinate to a national or international labor organization, which includes a labor organization engaged in an industry affecting commerce within the meaning of any of the Preceding paragraphs of this subsection. (f) The term “employee” means an individual employed by an employer. (g) The term “commerce” means trade, traffic, commerce, transportation, transmission, or communication among the several States; or between a State and any place outside thereof; or within the District of Columbia, or a possession of the United States; or between points in the same State but through a point outside thereof. (h) The term “industry affecting commerce” means any activity, business, or industry in commerce or in which a labor dispute would hinder or obstruct commerce or the free flow of commerce and includes any activity or industry “affecting commerce” within the meaning of the Labor-Management Reporting and Disclosure Act of 1959. (i) The term “State” includes a State of the United States, the District of Columbia, Puerto Rico, the Virgin Islands, American Samoa, Guam, Wake Island, the Canal Zone, and Outer Continental Shelf lands defined in the Outer Continental Shelf Lands Act.",
-   "scope": "/us/pl/88/352/tVII/s701",
-   "scope_level": "section",
+   "text": "(b) The term “employer” means a person engaged in an industry affecting commerce who has twenty-five or more employees for each working day in each of twenty or more calendar weeks in the current or preceding calendar year, and any agent of such a person, but such term does not include (1) the United States, a corporation wholly owned by the Government of the United States, an Indian tribe, or a State or political subdivision thereof, (2) a bona fide private membership club (other than a labor organization) which is exempt from taxation under section 501(c) of the Internal Revenue Code of 1954: Provided, That during the first year after the effective date prescribed in subsection (a) of section 716, persons having fewer than one hun-dred employees (and their agents) shall not be considered employers, and, during the second year after such date, persons having fewer than seventy-five employees (and their agents) shall not be considered employers, and, during the third year after such date, persons having fewer than fifty employees (and their agents) shall not be considered employers: Provided further, That it shall lie the policy of the United States to insure equal employment opportunities for Federal employees without discrimination because of race, color, religion, sex or national origin and the President shall utilize his existing authority to effectuate this policy.",
+   "scope": "/us/pl/88/352/tVII/s701/b",
+   "scope_level": "subsection",
    "scope_basis": "a subsection of an operative section; it speaks for that section",
    "names": {},
    "currency": {
@@ -10835,15 +10978,56 @@
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/88/352/tVII/s701",
    "lodging": [
     {
-     "kind": "codified",
+     "kind": "described",
      "code": "/us/usc/t42/s2000e",
      "citation": "42 U.S.C. § 2000e",
-     "basis": "statement",
-     "note": null
+     "note": {
+      "id": "",
+      "heading": "Amendments (1966)"
+     },
+     "basis": "review",
+     "excerpt": "The 1966 entry of the amendments note under 2000e records that Pub. L. 89-554 struck the proviso from subsec. (b); its substance is 5 U.S.C. 7151."
     }
    ],
    "review": {
-    "status": "unreviewed"
+    "status": "confirmed",
+    "subject": "Policy of equal employment opportunity for Federal employees, and a direction to the President to use existing authority",
+    "note": "A proviso in the 1964 definition of \"employer\". Struck from 42 U.S.C. 2000e(b) by Pub. L. 89-554 § 8(a) (1966) and restated in the enactment of title 5 as 5 U.S.C. 7151, \"It is the policy of the United States to insure equal employment opportunities for employees without discrimination…\". The Code shows it only in the 1966 entry of the amendments note under 2000e. The Statutes at Large site's text reads \"lie\" (OCR for \"be\").",
+    "scope": "/us/pl/88/352/tVII/s701/b",
+    "scope_level": "subsection",
+    "lodging": [
+     {
+      "kind": "described",
+      "code": "/us/usc/t42/s2000e",
+      "citation": "42 U.S.C. § 2000e",
+      "note": {
+       "id": "",
+       "heading": "Amendments (1966)"
+      },
+      "basis": "review",
+      "excerpt": "The 1966 entry of the amendments note under 2000e records that Pub. L. 89-554 struck the proviso from subsec. (b); its substance is 5 U.S.C. 7151."
+     }
+    ]
+   },
+   "pipeline": {
+    "scope": "/us/pl/88/352/tVII/s701",
+    "scope_level": "section",
+    "lodging": [
+     {
+      "kind": "codified",
+      "code": "/us/usc/t42/s2000e",
+      "citation": "42 U.S.C. § 2000e",
+      "basis": "statement",
+      "note": null
+     },
+     {
+      "kind": "cited-in-text",
+      "code": "/us/usc/t43/s1626",
+      "citation": "43 U.S.C. § 1626",
+      "basis": "statement",
+      "note": null
+     }
+    ]
    }
   },
   {
@@ -11500,7 +11684,8 @@
    "review": {
     "status": "confirmed",
     "subject": "Uniform national application of Title VI desegregation guidelines, de jure and de facto",
-    "note": "Codified in the Code's text as 42 U.S.C. 2000d-6, a section OLRC placed in Title VI's subchapter; it is not a section of Title VI as enacted."
+    "note": "Codified in the Code's text as 42 U.S.C. 2000d-6, a section OLRC placed in Title VI's subchapter; it is not a section of Title VI as enacted.",
+    "act_name": "Elementary and Secondary Education Amendments of 1969"
    },
    "pipeline": {}
   },
@@ -13927,7 +14112,8 @@
    "review": {
     "status": "rejected",
     "subject": "Buy-American sense of Congress in an appropriations Act",
-    "note": "Unrelated to Title VII; linked only because the Act amended 42 U.S.C. 2000e-16a."
+    "note": "Unrelated to Title VII; linked only because the Act amended 42 U.S.C. 2000e-16a.",
+    "act_name": "Legislative Branch Appropriations Act, 1995"
    },
    "pipeline": {}
   },
@@ -13984,7 +14170,8 @@
    "review": {
     "status": "rejected",
     "subject": "Architect of the Capitol personnel system",
-    "note": "Names the Civil Rights Act of 1964 only in passing."
+    "note": "Names the Civil Rights Act of 1964 only in passing.",
+    "act_name": "Legislative Branch Appropriations Act, 1995"
    },
    "pipeline": {}
   },
@@ -14159,7 +14346,8 @@
    "review": {
     "status": "confirmed",
     "subject": "EEOC's proposed guidelines on religious harassment under Title VII (58 Fed. Reg., Oct. 1, 1993)",
-    "note": "Appropriations Act findings; not in the Code."
+    "note": "Appropriations Act findings; not in the Code.",
+    "act_name": "Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 1995"
    },
    "pipeline": {}
   },
@@ -17004,8 +17192,10 @@
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "unreviewed"
-   }
+    "status": "confirmed",
+    "subject": "Long title"
+   },
+   "pipeline": {}
   },
   {
    "identifier": "/us/pl/118/88/s2",
@@ -17037,19 +17227,23 @@
     "IX": "20 U.S.C. 1681"
    },
    "currency": {
-    "kind": "as_enacted",
-    "date": "2024-09-26",
     "amended": {
-     "status": "no_record",
+     "evidence": [],
      "latest": null,
-     "evidence": []
-    }
+     "status": "no_record"
+    },
+    "date": "2024-09-26",
+    "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/118/88/s2",
    "lodging": [],
    "review": {
-    "status": "unreviewed"
-   }
+    "status": "confirmed",
+    "subject": "Commemorative findings (Billie Jean King Congressional Gold Medal) that describe Title IX in passing",
+    "note": "Describes Title IX as \"a law that mandates equal funding for women's and men's sports programs\"; a characterization by a later Congress, not a statement about the provision's purpose.",
+    "mention": "passing"
+   },
+   "pipeline": {}
   },
   {
    "identifier": "/us/pl/111/284/s2",
@@ -17081,19 +17275,22 @@
     "IX": "title IX of the Education Amendments of 1972"
    },
    "currency": {
-    "kind": "as_enacted",
-    "date": "2010-10-18",
     "amended": {
-     "status": "no_record",
+     "evidence": [],
      "latest": null,
-     "evidence": []
-    }
+     "status": "no_record"
+    },
+    "date": "2010-10-18",
+    "kind": "as_enacted"
    },
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "unreviewed"
-   }
+    "status": "confirmed",
+    "subject": "Commemorative findings (Ted Stevens) that mention Title IX in passing",
+    "mention": "passing"
+   },
+   "pipeline": {}
   },
   {
    "identifier": "/us/pl/109/136/s2",
@@ -17125,20 +17322,20 @@
     "VI": "title VI of the Civil Rights Act of 1964"
    },
    "currency": {
-    "kind": "as_enacted",
-    "date": "2005-12-22",
     "amended": {
-     "status": "known_amended",
-     "latest": {
-      "pl": "110-411",
-      "identifier": "/us/pl/110/411",
-      "label": "Public Law 110-411",
-      "enacted": "2008-10-14"
-     },
      "evidence": [
       "classification"
-     ]
-    }
+     ],
+     "latest": {
+      "enacted": "2008-10-14",
+      "identifier": "/us/pl/110/411",
+      "label": "Public Law 110-411",
+      "pl": "110-411"
+     },
+     "status": "known_amended"
+    },
+    "date": "2005-12-22",
+    "kind": "as_enacted"
    },
    "compiled": null,
    "lodging": [
@@ -17156,8 +17353,10 @@
     }
    ],
    "review": {
-    "status": "unreviewed"
-   }
+    "status": "confirmed",
+    "subject": "Findings supporting an exemption from Title VI (and Title VIII of the 1968 Act) for an Indian housing preference"
+   },
+   "pipeline": {}
   },
   {
    "identifier": "/us/pl/117/111/s1",
@@ -17187,19 +17386,23 @@
     "VII": "title VII of the Civil Rights Act of 1964"
    },
    "currency": {
-    "kind": "as_enacted",
-    "date": "2022-04-13",
     "amended": {
-     "status": "no_record",
+     "evidence": [],
      "latest": null,
-     "evidence": []
-    }
+     "status": "no_record"
+    },
+    "date": "2022-04-13",
+    "kind": "as_enacted"
    },
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "unreviewed"
-   }
+    "status": "confirmed",
+    "subject": "Commemorative findings (Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal) that mention Title VII in passing (Ledbetter)",
+    "act_name": "Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal Act",
+    "mention": "passing"
+   },
+   "pipeline": {}
   },
   {
    "identifier": "/us/pl/103/305/tV/s526",
@@ -17230,19 +17433,23 @@
     "VII": "title VII of the Civil Rights Act of 1964"
    },
    "currency": {
-    "kind": "as_enacted",
-    "date": "1994-08-23",
     "amended": {
-     "status": "no_record",
+     "evidence": [],
      "latest": null,
-     "evidence": []
-    }
+     "status": "no_record"
+    },
+    "date": "1994-08-23",
+    "kind": "as_enacted"
    },
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "unreviewed"
-   }
+    "status": "confirmed",
+    "subject": "Sense of the Senate on EEOC's proposed guidelines on religious harassment under Title VII",
+    "note": "Senate findings and sense; found by the corpus search; not in the Code.",
+    "act_name": "Federal Aviation Administration Authorization Act of 1994"
+   },
+   "pipeline": {}
   }
  ],
  "links": [
@@ -18081,19 +18288,6 @@
    }
   },
   {
-   "statement": "/us/pl/109/136/s2",
-   "passage": "/us/usc/t42/s2000d",
-   "section": "/us/usc/t42/s2000d",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000d–1",
    "section": "/us/usc/t42/s2000d–1",
@@ -18134,19 +18328,6 @@
   },
   {
    "statement": "/us/pl/100/259/s2",
-   "passage": "/us/usc/t42/s2000d–1",
-   "section": "/us/usc/t42/s2000d–1",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
-   "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–1",
    "section": "/us/usc/t42/s2000d–1",
    "title": "VI",
@@ -18237,19 +18418,6 @@
    }
   },
   {
-   "statement": "/us/pl/109/136/s2",
-   "passage": "/us/usc/t42/s2000d–2",
-   "section": "/us/usc/t42/s2000d–2",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000d–3",
    "section": "/us/usc/t42/s2000d–3",
@@ -18315,19 +18483,6 @@
    }
   },
   {
-   "statement": "/us/pl/109/136/s2",
-   "passage": "/us/usc/t42/s2000d–3",
-   "section": "/us/usc/t42/s2000d–3",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000d–4",
    "section": "/us/usc/t42/s2000d–4",
@@ -18368,19 +18523,6 @@
   },
   {
    "statement": "/us/pl/100/259/s2",
-   "passage": "/us/usc/t42/s2000d–4",
-   "section": "/us/usc/t42/s2000d–4",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
-   "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–4",
    "section": "/us/usc/t42/s2000d–4",
    "title": "VI",
@@ -18499,19 +18641,6 @@
    }
   },
   {
-   "statement": "/us/pl/109/136/s2",
-   "passage": "/us/usc/t42/s2000d–4a",
-   "section": "/us/usc/t42/s2000d–4a",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
    "statement": "/us/pl/89/750",
    "passage": "/us/usc/t42/s2000d–5",
    "section": "/us/usc/t42/s2000d–5",
@@ -18567,19 +18696,6 @@
   },
   {
    "statement": "/us/pl/100/259/s2",
-   "passage": "/us/usc/t42/s2000d–5",
-   "section": "/us/usc/t42/s2000d–5",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
-   "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–5",
    "section": "/us/usc/t42/s2000d–5",
    "title": "VI",
@@ -18699,19 +18815,6 @@
    }
   },
   {
-   "statement": "/us/pl/109/136/s2",
-   "passage": "/us/usc/t42/s2000d–6",
-   "section": "/us/usc/t42/s2000d–6",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
    "statement": "/us/pl/91/230/s2",
    "passage": "/us/usc/t42/s2000d–6/a",
    "section": "/us/usc/t42/s2000d–6",
@@ -18885,19 +18988,6 @@
    }
   },
   {
-   "statement": "/us/pl/109/136/s2",
-   "passage": "/us/usc/t42/s2000d–7",
-   "section": "/us/usc/t42/s2000d–7",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-title",
-   "level": "title",
-   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
-   "review": {
-    "status": "unreviewed"
-   }
-  },
-  {
    "statement": "/us/pl/99/506",
    "passage": "/us/usc/t42/s2000d–7/a",
    "section": "/us/usc/t42/s2000d–7",
@@ -18924,7 +19014,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -18934,7 +19024,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "confirmed",
+    "note": "Section-level link kept for subsection (b)."
    }
   },
   {
@@ -19003,7 +19094,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/a",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19013,7 +19104,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19030,7 +19122,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/b",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19040,7 +19132,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "confirmed",
+    "note": "The proviso ended the 1964 definition of \"employer\"; struck in 1966."
    }
   },
   {
@@ -19057,7 +19150,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/c",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19067,7 +19160,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19084,7 +19178,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/d",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19094,7 +19188,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19111,7 +19206,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/e",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19121,7 +19216,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19138,7 +19234,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/f",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19148,7 +19244,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19208,7 +19305,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/g",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19218,7 +19315,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19235,7 +19333,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/h",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19245,7 +19343,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -19262,7 +19361,7 @@
    }
   },
   {
-   "statement": "/us/pl/88/352/tVII/s701/a",
+   "statement": "/us/pl/88/352/tVII/s701/b",
    "passage": "/us/usc/t42/s2000e/i",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -19272,7 +19371,8 @@
    "provision": "/us/pl/88/352/tVII/s701",
    "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)",
    "review": {
-    "status": "unreviewed"
+    "status": "rejected",
+    "note": "The proviso was part of § 701(b), the definition of \"employer\", now 2000e(b)."
    }
   },
   {
@@ -23555,7 +23655,7 @@
    },
    {
     "query": "title IX sense",
-    "status": 503,
+    "status": 0,
     "hits": 0
    },
    {
@@ -23614,7 +23714,7 @@
    },
    {
     "query": "title VII sense",
-    "status": 503,
+    "status": 0,
     "hits": 0
    },
    {
@@ -23633,7 +23733,8 @@
   ]
  },
  "log": [
-  "Statutes at Large site: section identifier /us/pl/88/352/tVII/s.706 has a stray period"
+  "Statutes at Large site: section identifier /us/pl/88/352/tVII/s.706 has a stray period",
+  "Code section not served: /us/usc/t5/s7201"
  ],
  "review": {
   "reviewer": "Claude (Opus 5.5), checked against the Statutes at Large site's text and the US Code site's notes; not yet reviewed by a person",
@@ -23724,6 +23825,12 @@
    "human": "—",
    "pipeline": "The Statutes at Large site's search answered 503 to every query of four or more words and to two three-word queries; 13 of 15 three-word queries answered. Recall of the sweep is limited to those.",
    "cause": "data"
+  },
+  {
+   "item": "Civil Rights Act of 1964 § 701(b) proviso, policy of equal employment opportunity for Federal employees",
+   "human": "Seen in the 1966 entry of the amendments note under 42 U.S.C. 2000e; the policy itself is now 5 U.S.C. 7151.",
+   "pipeline": "Missed on the first run: the formula list had \"It is the policy\" but not \"it shall be the policy\", and the cross-reference \"subsection (a) of section 716\" was read as the start of subsection (a). Both fixed. Lodging corrected on review: the pipeline reads § 701 as codified at 2000e, but the proviso was struck in 1966.",
+   "cause": "detection"
   }
  ]
 }
