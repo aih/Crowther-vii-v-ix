@@ -226,7 +226,7 @@
       .sort((a, b) => (a.enacted || "").localeCompare(b.enacted || ""));
     return `<h1>Crowther v. Board of Regents, No. 25-183</h1>
       <p>Statements of findings, purposes, policy, the sense of Congress and legislative history that Congress enacted and that bear on Title IX of the Education Amendments of 1972, Title VI of the Civil Rights Act of 1964 and Title VII of that Act. Choose a passage on the left.</p>
-      <div class="scroll"><table><thead><tr><th>Passage</th><th>What it is</th><th>Enacted with original passage</th><th>Amending Acts</th><th>Naming the title</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <div class="scroll"><table><thead><tr><th>Passage</th><th>Description</th><th>Enacted with original passage</th><th>Amending Acts</th><th>Naming the title</th></tr></thead><tbody>${rows}</tbody></table></div>
       <h2>Statements found</h2>
       <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${actName(s) ? ", " + esc(actName(s)) : ""} (${esc((s.enacted || "").slice(0, 4))})${s.review && s.review.subject ? `<br><span class="small meta">${esc(s.review.subject)}</span>` : ""}</li>`).join("")}</ul>
       <p class="small meta">Collected ${esc(date(D.generated))} from the two sites' APIs.${D.review && D.review.reviewer ? " Reviewed by " + esc(D.review.reviewer) + ", " + esc(date(D.review.date)) + "." : ""}</p>`;
