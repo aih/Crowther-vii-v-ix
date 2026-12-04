@@ -21668,7 +21668,7 @@
    },
    {
     "query": "title IX sense",
-    "status": 0,
+    "status": 503,
     "hits": 0
    },
    {
@@ -21727,7 +21727,7 @@
    },
    {
     "query": "title VII sense",
-    "status": 0,
+    "status": 503,
     "hits": 0
    },
    {
@@ -21746,7 +21746,6 @@
   ]
  },
  "log": [
-  "Statutes at Large site: section identifier /us/pl/88/352/tVII/s.706 has a stray period",
-  "Code section not served: /us/usc/t5/s7201"
+  "Statutes at Large site: section identifier /us/pl/88/352/tVII/s.706 has a stray period"
  ]
 }
