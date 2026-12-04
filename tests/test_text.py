@@ -62,3 +62,8 @@ class CodeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StrayPeriodTest(unittest.TestCase):
+    def test_s706(self):
+        self.assertEqual(olrc_href("/us/pl/88/352/tVII/s.706"), "/us/pl/88/352/s706")

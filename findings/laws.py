@@ -57,7 +57,7 @@ def load_law(client: Client, identifier: str) -> Law | None:
     for t in law.sections:
         segs = segments(t["identifier"])
         div = next((s[1:] for s in segs if unit_kind(s) == "division"), None)
-        law.by_num.setdefault((div, t["num"]), t["identifier"])
+        law.by_num.setdefault((div, (t["num"] or "").lstrip(". ")), t["identifier"])
     return law
 
 
@@ -115,9 +115,19 @@ def candidates(law: Law, touching: list[str]) -> dict[str, str]:
     return out
 
 
-def _scope(identifier: str, text: str) -> tuple[str, str, str]:
-    """(scope identifier, level, basis)."""
+def _scope(identifier: str, text: str, kinds: list[str], siblings: list[str],
+           section_heading_is_statement: bool) -> tuple[str, str, str]:
+    """(scope identifier, level, basis).
+
+    The unit the text names ("this Act", "this title"). Without such words: a statement that is a
+    subsection of an operative section speaks for that section; a section among the first three of
+    its unit speaks for the unit (findings and purposes open the unit they serve); any other
+    section speaks for itself."""
     words = scope_words(text)
+    sec = section_id(identifier)
+    below_section = sec != identifier
+    if below_section and not section_heading_is_statement and "legislative-history" not in kinds:
+        return sec, "section", "a subsection of an operative section; it speaks for that section"
     anc = ancestors(identifier)
     law = anc[0]
     for w in words:
@@ -128,10 +138,13 @@ def _scope(identifier: str, text: str) -> tuple[str, str, str]:
         for a in reversed(anc[1:]):
             if unit_kind(segments(a)[-1]) == level:
                 return a, level, f'the text says "this {w}"'
-    if len(anc) == 1:
-        return law, "law", "a section at the top level of the Act, no self-reference in the text"
-    parent = anc[-1]
-    return parent, unit_kind(segments(parent)[-1]) or "unit", "the unit that contains it, no self-reference in the text"
+    pos = siblings.index(sec) if sec in siblings else 99
+    if pos >= 3:
+        return sec, "section", "no self-reference in the text, and not among the first sections of its unit"
+    if len(anc) == 1 or (below_section and len(anc) == 2):
+        return law, "law", "an opening section of the Act, no self-reference in the text"
+    parent = ancestors(sec)[-1]
+    return parent, unit_kind(segments(parent)[-1]) or "unit", "an opening section of its unit, no self-reference in the text"
 
 
 def read_statements(client: Client, law: Law, ids: dict[str, str]) -> tuple[list[Statement], list[dict]]:
@@ -171,7 +184,10 @@ def read_statements(client: Client, law: Law, ids: dict[str, str]) -> tuple[list
             kinds = ["construction"]
         if not kinds:
             continue
-        scope, level, basis = _scope(target, stext)
+        sec = section_id(target)
+        parent = ancestors(sec)[-1]
+        siblings = [t["identifier"] for t in law.sections if ancestors(t["identifier"])[-1] == parent]
+        scope, level, basis = _scope(target, stext, kinds, siblings, by_heading)
         alt = next((a for a in j.get("alternatives") or [] if a.get("view") == "compiled"), None)
         statements.append(Statement(
             identifier=target, law=law.identifier, heading=heading, kinds=kinds,

@@ -33,7 +33,7 @@ def law_citation(identifier: str, law: Law | None = None) -> str:
     for p in parts:
         if p.startswith("d") and p[1:].isupper():
             out += f", div. {p[1:]}"
-        elif re.fullmatch(r"t[IVXLC]+", p):
+        elif re.fullmatch(r"t[IVXLC]+|t\d+", p):
             out += f", title {p[1:]}"
         elif re.fullmatch(r"s\d+\w*", p):
             out += f", § {p[1:]}"
@@ -107,8 +107,15 @@ class Pipeline:
             for sec in law.sections if law else []:
                 if not within(sec["identifier"], t["act"]):
                     continue
-                code = sorted({c["identifier"] for c in self.cited_by(olrc_href(sec["identifier"]))
-                               if any(r.get("context") == "source_credit" for r in c.get("refs", []))})
+                own = olrc_href(sec["identifier"])
+                if own == t["law"]:
+                    self.log.append(f"no section number in identifier {sec['identifier']}")
+                    continue
+                if (sec["num"] or "").startswith("."):
+                    self.log.append(f"Statutes at Large site: section identifier {sec['identifier']} has a stray period")
+                code = sorted({c["identifier"] for c in self.cited_by(own)
+                               if any(_is_credit(r) and within(olrc_href(r.get("href", "")), own)
+                                      for r in c.get("refs", []))})
                 act_sections.append({"identifier": sec["identifier"], "num": sec["num"],
                                      "heading": sec.get("heading"), "code": code})
             in_units = {s for s, k in sections.items() if k == key}
@@ -222,45 +229,47 @@ class Pipeline:
     def lodging(self, st: Statement) -> list[dict]:
         out = []
         href = st.olrc
-        cites = self.cited_by(href)
-        basis = "statement"
-        if not cites:
-            # a whole title described in a note: try the title of the law
-            m = re.match(r"(/us/pl/\d+/\d+)(?:/d[A-Z]+)?.*?/(t[IVXLC]+)/", st.identifier)
-            if m:
-                cites = self.cited_by(f"{m[1]}/{m[2]}")
-                basis = "enclosing title"
-        for c in cites:
+        sec = olrc_href(section_id(st.identifier) or st.identifier)
+
+        def related(r: dict) -> bool:
+            h = olrc_href(r.get("href", ""))
+            # a citation of the statement or of something inside it; for a statement that is a
+            # subsection, a credit citing its whole section (the section was codified with it)
+            return within(h, href) or (_is_credit(r) and h == sec and sec != href)
+
+        cites = [(c, [r for r in c.get("refs", []) if related(r)], "statement") for c in self.cited_by(sec)]
+        tm = re.match(r"(/us/pl/\d+/\d+)(?:/d[A-Z]+)?.*?/(t[IVXLC]+)/", st.identifier)
+        if not any(rs for _, rs, _ in cites) and tm:
+            # nothing cites the statement: a note may describe the whole title it sits in
+            title = f"{tm[1]}/{tm[2]}"
+            cites = [(c, [r for r in c.get("refs", []) if r.get("href") == title and not _is_credit(r)], "enclosing title")
+                     for c in self.cited_by(title)]
+        for c, refs, basis in cites:
+            if not refs:
+                continue
             usc = c["identifier"]
-            contexts = {r.get("context") for r in c.get("refs", []) if within(r.get("href", ""), href)
-                        or basis == "enclosing title"}
-            if "source_credit" in contexts:
-                out.append({"kind": "codified", "code": usc, "citation": usc_citation(usc),
-                            "basis": basis, "note": None})
-            if contexts & {"note", "text"}:
+            if any(_is_credit(r) for r in refs):
+                out.append({"kind": "codified", "code": usc, "citation": usc_citation(usc), "basis": basis, "note": None})
+            if any(not _is_credit(r) and r.get("context") != "text" for r in refs):
                 cs = self.code_section(usc)
+                title_href = refs[0]["href"] if basis == "enclosing title" else None
                 for n in (cs.notes if cs else []):
-                    origin = next((o for o in n.origins if within(href, o) or within(o, href)), None)
-                    if origin:
+                    origin = next((o for o in n.origins if within(href, olrc_href(o)) or within(olrc_href(o), href)), None)
+                    if origin and basis == "statement":
                         sim = similarity(n.quoted[origin], st.text)
                         out.append({"kind": "set-out", "code": usc, "citation": usc_citation(usc),
                                     "note": {"id": n.id, "heading": n.heading}, "basis": basis,
                                     "origin": origin, "similarity": round(sim, 3)})
-                    else:
-                        title_href = None
-                        tm = re.search(r"/(t[IVXLC]+)/", st.identifier)
-                        if basis == "enclosing title" and tm:
-                            title_href = f"{law_of(href)}/{tm[1]}"
-                        about = [r for r in n.refs if within(r, href) or r == title_href]
-                        if about:
-                            first = n.refs[0]
-                            kind = "described" if (within(first, href) or first == title_href) else "referenced"
-                            out.append({"kind": kind, "code": usc, "citation": usc_citation(usc),
-                                        "note": {"id": n.id, "heading": n.heading}, "basis": basis,
-                                        "excerpt": n.text[:400]})
-                if "text" in contexts:
-                    out.append({"kind": "cited-in-text", "code": usc, "citation": usc_citation(usc),
-                                "basis": basis, "note": None})
+                        continue
+                    about = [r for r in n.refs if (title_href and r == title_href) or (not title_href and within(olrc_href(r), href))]
+                    if about:
+                        first = n.refs[0]
+                        lead = first == title_href if title_href else within(olrc_href(first), href)
+                        out.append({"kind": "described" if lead else "referenced", "code": usc,
+                                    "citation": usc_citation(usc), "note": {"id": n.id, "heading": n.heading},
+                                    "basis": basis, "excerpt": n.text[:400]})
+            if any(r.get("context") == "text" for r in refs):
+                out.append({"kind": "cited-in-text", "code": usc, "citation": usc_citation(usc), "basis": basis, "note": None})
         return out
 
     # -- coverage ------------------------------------------------------------------------
@@ -370,6 +379,10 @@ class Pipeline:
             "scope_basis": st.scope_basis, "names": st.names, "currency": st.currency,
             "compiled": st.compiled, "lodging": lodging,
         }
+
+
+def _is_credit(ref: dict) -> bool:
+    return (ref.get("context") or "").replace("_", "").lower() == "sourcecredit"
 
 
 def _law_sort(lid: str):

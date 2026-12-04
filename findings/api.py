@@ -34,7 +34,9 @@ class NotCached(RuntimeError):
 
 class Client:
     def __init__(self, offline: bool | None = None, pace: float | None = None):
-        self.offline = os.environ.get("FINDINGS_OFFLINE") == "1" if offline is None else offline
+        env = os.environ.get("FINDINGS_OFFLINE")
+        self.offline = ("lenient" if env == "lenient" else env == "1") if offline is None else offline
+        self.missing: list[str] = []
         self.pace = pace
         self._last: dict[str, float] = {}
         self.fetched = 0
@@ -59,6 +61,9 @@ class Client:
             self.hits += 1
             rec = json.loads(gzip.decompress(f.read_bytes()))
             return rec["status"], rec["body"]
+        if self.offline == "lenient":
+            self.missing.append(self.url(site, path, params))
+            return 0, None
         if self.offline:
             raise NotCached(self.url(site, path, params))
         status, body = self._fetch(site, path, params)

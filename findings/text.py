@@ -25,7 +25,7 @@ def segments(identifier: str) -> list[str]:
 
 def unit_kind(seg: str) -> str | None:
     """`tII` → 'title', `dW` → 'division', `s105` → 'section', `a` → None (below a section)."""
-    if re.fullmatch(r"s\d+[A-Za-z0-9]*(?:[-–]\d+)?", seg):
+    if re.fullmatch(r"s\.?\d+[A-Za-z0-9]*(?:[-–]\d+)?", seg):
         return "section"
     for prefix, kind in config.UNIT_PREFIXES:
         if re.fullmatch(prefix + r"[A-Z0-9]+", seg):
@@ -56,7 +56,8 @@ def olrc_href(identifier: str) -> str:
     for seg in segments(identifier):
         kind = unit_kind(seg)
         if seen_section or kind in ("division", "section"):
-            out += "/" + seg
+            # the Statutes at Large site serves one section of Pub. L. 88-352 as `s.706`
+            out += "/" + (re.sub(r"^s\.", "s", seg) if kind == "section" else seg)
         if kind == "section":
             seen_section = True
     return out
@@ -81,16 +82,18 @@ def within(inner: str, outer: str) -> bool:
 def mask_quotes(text: str) -> str:
     """Text with everything inside curly double quotes blanked, positions kept. Amending
     sections quote the text they insert; a formula inside the quotation belongs to the host Act."""
-    out, depth = [], 0
+    # Not nested: in amendatory text every quoted paragraph opens with “ and only the last
+    # closes, so an opening mark inside a quotation does not deepen it.
+    out, inside = [], False
     for ch in text:
         if ch == "“":
-            depth += 1
+            inside = True
             out.append(" ")
-        elif ch == "”" and depth:
-            depth -= 1
+        elif ch == "”":
+            inside = False
             out.append(" ")
         else:
-            out.append(" " if depth else ch)
+            out.append(" " if inside else ch)
     return "".join(out)
 
 
