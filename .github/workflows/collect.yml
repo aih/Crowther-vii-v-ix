@@ -1,0 +1,35 @@
+name: collect
+# Runs the pipeline against the US Code and Statutes at Large sites, builds the site, and
+# commits data/ and site/ back to the branch that triggered it.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["findings/**", "data/review.json", ".github/workflows/collect.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: collect-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install lxml==6.0.2
+      - run: python -m unittest discover -s tests -t .
+      - name: Run the pipeline (cached responses are not fetched again)
+        run: python -m findings run
+      - run: python -m findings merge
+      - run: python -m findings site
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Collect: pipeline run $(date -u +%F)"
+          git push
