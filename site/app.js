@@ -18,11 +18,11 @@
     intent: "Statement of intent", "legislative-history": "Legislative history directive", whereas: "Preamble",
     construction: "Rule of construction", "long-title": "Long title" };
   const REL = {
-    "enacted-with": ["Enacted with this passage", "Statements in the Act that enacted this passage, whose scope includes the enacting provision."],
-    "amending-act": ["Enacted by Acts that amended this passage", "Statements in a later Act, whose scope includes the provision that amended this passage. They speak to that amendment, by a later Congress."],
-    "names-title": ["Statements that name this title", "Statements anywhere in the laws read whose text names the title this passage belongs to. They speak to the title generally."],
+    "enacted-with": ["Enacted with the original passage", "Statements in the Act that enacted this passage, whose scope includes the enacting provision."],
+    "amending-act": ["From Acts that amended this passage", "Statements in a later Act whose scope includes the amending provision. They speak to that amendment."],
+    "names-title": ["Statements that name this title", "Statements in any law read whose text names this passage's title. They speak to the title as a whole."],
     "names-passing": ["Statements that mention this title in passing", "Commemorative and other findings that mention the title while describing something else."],
-    "names-act": ["Statements that name the Civil Rights Act of 1964, not a title", "The text names the Act without naming Title VI or VII."],
+    "names-act": ["Statements that name the Civil Rights Act of 1964", "The text names the Act as a whole."],
   };
 
   const MONTHS = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
@@ -72,7 +72,7 @@
     }
     return c;
   }
-  const badge = (c) => `<span class="badges" title="${c.E} enacted with, ${c.A} from amending Acts, ${c.N} naming the title"><span class="sr">${c.E} enacted with, ${c.A} from amending Acts, ${c.N} naming the title</span><span aria-hidden="true"><b>E</b>${c.E} <b>A</b>${c.A} <b>N</b>${c.N}</span></span>`;
+  const badge = (c) => `<span class="badges" title="${c.E} enacted with the original passage, ${c.A} from amending Acts, ${c.N} naming the title"><span class="sr">${c.E} enacted with the original passage, ${c.A} from amending Acts, ${c.N} naming the title</span><span aria-hidden="true"><b>E</b>${c.E} <b>A</b>${c.A} <b>N</b>${c.N}</span></span>`;
 
   // tree
   function renderTree(filter) {
@@ -113,22 +113,22 @@
     return h;
   }
   function lodging(st) {
-    if (st.kind === "long-title") return "Precedes the enacting clause; printed with the Act in the Statutes at Large. The US Code prints a law's long title only in its notes, if at all.";
+    if (st.kind === "long-title") return "Printed with the Act in the Statutes at Large, before the enacting clause.";
     const L = st.lodging || [];
-    if (!L.length) return "No Code section cites it in the US Code site's citation index: <b>Statutes at Large only</b> (as far as the index shows).";
+    if (!L.length) return "<b>Statutes at Large only</b>, according to the US Code site's citation index.";
     return "<ul>" + L.map((x) => {
       const where = `<a href="${uscUrl(x.code, !!x.note)}">${esc(x.citation)}</a>`;
       const note = x.note ? ` (“${esc(x.note.heading)}”)` : "";
       const via = x.basis === "enclosing title" ? " — found through the enclosing title of the Act" : "";
       if (x.kind === "codified") return `<li>Codified in the Code's text at ${where}${via}</li>`;
       if (x.kind === "set-out") return `<li>Set out as a statutory note under ${where}${note}${x.similarity < 0.9 ? `; the note's text matches the enacted text at ${Math.round(x.similarity * 100)}%` : ""}${via}</li>`;
-      if (x.kind === "described") return `<li>Described, not quoted, in a note under ${where}${note}${via}</li>`;
+      if (x.kind === "described") return `<li>Summarized in a note under ${where}${note}${via}</li>`;
       if (x.kind === "referenced") return `<li>Referred to in a note under ${where}${note}${via}</li>`;
       return `<li>Cited in the text of ${where}${via}</li>`;
     }).join("") + "</ul>";
   }
   function reviewLine(r, what) {
-    if (!r || r.status === "unreviewed") return what === "link" ? "" : `<p class="review">${what === "link" ? "Link" : "Statement"} not checked.</p>`;
+    if (!r || r.status === "unreviewed") return what === "link" ? "" : `<p class="review">${what === "link" ? "Link" : "Statement"} awaiting review.</p>`;
     return `<p class="review ${esc(r.status)}">${what === "link" ? "Link" : "Statement"} ${esc(r.status)} on review${r.note ? ": " + esc(r.note) : ""}</p>`;
   }
   function card(st, link) {
@@ -136,7 +136,7 @@
     if (st.pdf) links.push(`<a href="${esc(st.pdf)}">page image (GovInfo)</a>`);
     if (st.compiled) links.push(`<a href="${esc(st.compiled)}">as amended (GPO compilation)</a>`);
     const cur = st.currency && st.currency.amended && st.currency.amended.status === "known_amended"
-      ? `The Act has been amended since; the latest amending law the site records for this part is ${esc(st.currency.amended.latest.label)}. The compiled text shows the section as amended.` : "";
+      ? `Amended since enactment. Latest amending law on record for this part: ${esc(st.currency.amended.latest.label)}. The GPO compilation shows the section as amended.` : "";
     const subject = st.review && st.review.subject ? `<dt>Subject</dt><dd>${esc(st.review.subject)}</dd>` : "";
     return `<article class="card">
       <header><span class="kind">${esc(KIND[st.kind] || st.kind)}</span>
@@ -149,7 +149,7 @@
         ${subject}
         <dt>In the Code</dt><dd>${lodging(st)}</dd>
         ${link ? `<dt>Link basis</dt><dd class="basis">${link.via ? "Through " + esc(link.via.citation) + ": " : ""}${esc(link.evidence)}${link.level ? " · level: " + esc(link.level) : ""}</dd>
-        <dt>From this section's notes</dt><dd>${(st.lodging || []).some((x) => x.kind === "codified" && x.code === link.section) ? "This statement is the text of this Code section." : link.findable_here ? "Yes, a note under this Code section points to it." : "No: nothing in this Code section's notes points to it."}</dd>` : ""}
+        <dt>From this section's notes</dt><dd>${(st.lodging || []).some((x) => x.kind === "codified" && x.code === link.section) ? "This statement is the text of this Code section." : link.findable_here ? "Yes, a note under this Code section points to it." : "Reached from the Code sections listed under In the Code."}</dd>` : ""}
         ${cur ? `<dt>Currency</dt><dd>${cur}</dd>` : ""}
         <dt>Originals</dt><dd>${links.join(" · ")}</dd>
       </dl>
@@ -186,7 +186,7 @@
     let html = `<p class="meta">${esc(t.name)}${s.related ? " · related section" : ""}</p>
       <h1>${esc(p.citation)} ${esc(p.heading)}</h1>
       <p class="meta"><a href="${uscUrl(pid)}">Read it on the US Code site</a> · Section enacted by ${enactedBy}${p.added_by ? ` · This subsection: ${esc(p.added_by)}` : ""} · Source credit: ${esc(s.credit)}</p>`;
-    if (s.part_of_title === false) html += `<p><span class="flag">Placed here by OLRC</span> This section is in the Code's ${esc(t.label)} unit but is not a section of ${esc(t.name)} as enacted.</p>`;
+    if (s.part_of_title === false) html += `<p><span class="flag">Placed here by OLRC</span> OLRC placed this section in the Code's ${esc(t.label)} unit; Congress enacted it outside ${esc(t.name)}.</p>`;
     for (const rel of ["enacted-with", "amending-act", "names-title", "names-passing", "names-act"]) {
       const passing = (l) => (statements.get(l.statement).review || {}).mention === "passing";
       const ls = all.filter((l) => (rel === "names-passing" ? l.relation === "names-title" && passing(l) : l.relation === rel && !(rel === "names-title" && passing(l)))
@@ -196,8 +196,8 @@
       html += `<h2>${esc(REL[rel][0])}</h2><p class="small meta">${esc(REL[rel][1])}</p>`;
       if (!uniq.length) {
         html += rel === "enacted-with"
-          ? `<p class="none">No findings or purposes were enacted with this passage. Searched: every section of the enacting law (or, for a law over 70 sections, its headings and the units holding the enacting provision) for the opening formulas listed under Method.</p>`
-          : `<p class="none">None found.</p>`;
+          ? `<p class="none">The enacting law has none. The search covered every section of the enacting law (for a law over 70 sections, its headings and the units holding the enacting provision), using the opening formulas listed under Method.</p>`
+          : `<p class="none">None in the laws read.</p>`;
       }
       uniq.sort((a, b) => (statements.get(a.statement).enacted || "").localeCompare(statements.get(b.statement).enacted || ""));
       for (const l of uniq) html += card(statements.get(l.statement), l);
@@ -205,7 +205,7 @@
     const lt = all.filter((l) => l.relation === "long-title" && live(l));
     const cons = all.filter((l) => statements.get(l.statement) && statements.get(l.statement).kind === "construction" && live(l));
     const rej = all.filter((l) => !live(l));
-    if (lt.length) html += `<details><summary>Long titles (${lt.length})</summary><p class="small">The long title precedes the enacting clause. Courts use it to resolve ambiguity; it is not a findings or purposes provision.</p>${dedupe(lt).map((l) => card(statements.get(l.statement), l)).join("")}</details>`;
+    if (lt.length) html += `<details><summary>Long titles (${lt.length})</summary><p class="small">The long title precedes the enacting clause. Courts consult it to resolve ambiguity.</p>${dedupe(lt).map((l) => card(statements.get(l.statement), l)).join("")}</details>`;
     if (cons.length) html += `<details><summary>Rules of construction (${cons.length})</summary>${dedupe(cons).map((l) => card(statements.get(l.statement), l)).join("")}</details>`;
     if (rej.length) html += `<details><summary>Proposed by the pipeline and rejected on review (${rej.length})</summary>${dedupe(rej).map((l) => card(statements.get(l.statement), l)).join("")}</details>`;
     if (p.level === "section") {
@@ -224,8 +224,8 @@
     const st = D.statements.filter((x) => isStatement(x) && linked(x))
       .sort((a, b) => (a.enacted || "").localeCompare(b.enacted || ""));
     return `<h1>Crowther v. Board of Regents, No. 25-183</h1>
-      <p>Statements of findings, purposes, policy, the sense of Congress and legislative history that Congress enacted and that bear on Title IX of the Education Amendments of 1972, Title VI of the Civil Rights Act of 1964 and Title VII of that Act. Choose a passage on the left, or one the case turns on below.</p>
-      <div class="scroll"><table><thead><tr><th>Passage</th><th>What it is</th><th>Enacted with</th><th>Amending Acts</th><th>Name the title</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <p>Statements of findings, purposes, policy, the sense of Congress and legislative history that Congress enacted and that bear on Title IX of the Education Amendments of 1972, Title VI of the Civil Rights Act of 1964 and Title VII of that Act. Choose a passage on the left.</p>
+      <div class="scroll"><table><thead><tr><th>Passage</th><th>What it is</th><th>Enacted with original passage</th><th>Amending Acts</th><th>Naming the title</th></tr></thead><tbody>${rows}</tbody></table></div>
       <h2>Statements found</h2>
       <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${actName(s) ? ", " + esc(actName(s)) : ""} (${esc((s.enacted || "").slice(0, 4))})${s.review && s.review.subject ? `<br><span class="small meta">${esc(s.review.subject)}</span>` : ""}</li>`).join("")}</ul>
       <p class="small meta">Collected ${esc(date(D.generated))} from the two sites' APIs.${D.review && D.review.reviewer ? " Reviewed by " + esc(D.review.reviewer) + ", " + esc(date(D.review.date)) + "." : ""}</p>`;
@@ -237,7 +237,7 @@
     const by = {};
     for (const l of ls) (by[l.relation] = by[l.relation] || []).push(l);
     let html = `<h1>${esc(st.citation)}</h1>${card(st)}<h2>Passages it covers</h2>`;
-    if (!ls.length) html += `<p class="none">No passage of the three titles, by the rules under Method.</p>`;
+    if (!ls.length) html += `<p class="none">Under the rules in Method, this statement covers none of the three titles' passages.</p>`;
     for (const [rel, arr] of Object.entries(by)) {
       html += `<h3>${esc((REL[rel] || ["Long title"])[0])}</h3><ul>${arr.map((l) => `<li><a href="#/p${enc(l.passage)}">${esc(passages.get(l.passage) ? passages.get(l.passage).citation : l.passage)}</a> <span class="basis">${esc(l.evidence)}</span></li>`).join("")}</ul>`;
     }
@@ -248,12 +248,12 @@
     const shown = D.statements.filter((st) => !rejected(st) && linked(st));
     const rest = D.statements.filter((st) => !shown.includes(st) && st.kind !== "long-title");
     for (const st of shown) (groups[st.kind] = groups[st.kind] || []).push(st);
-    let html = `<h1>Statements</h1><p>Every statement linked to at least one passage. Statements read and linked to none, or rejected on review, are listed at the end.</p>`;
+    let html = `<h1>Statements</h1><p>Every statement linked to a passage. The list at the end holds statements read without a link and statements rejected on review.</p>`;
     for (const k of Object.keys(KIND)) {
       if (!groups[k]) continue;
       html += `<h2>${esc(KIND[k])} (${groups[k].length})</h2><div class="scroll"><table><thead><tr><th>Provision</th><th>Act</th><th>In the Code</th><th>Passages</th></tr></thead><tbody>${groups[k].map((st) => `<tr><td><a href="#/s${enc(st.identifier)}">${esc(st.citation)}</a></td><td>${esc((st.short_titles || [])[0] || "")} ${esc(st.enacted || "")}</td><td>${esc([...new Set((st.lodging || []).map((x) => ({ codified: "Code text, ", "set-out": "note under ", described: "described in a note under ", referenced: "referred to under ", "cited-in-text": "cited in the text of " }[x.kind] || "") + x.citation))].join("; ") || (k === "long-title" ? "" : "Statutes at Large only"))}</td><td>${new Set((linksByStatement.get(st.identifier) || []).filter(live).map((l) => l.passage)).size}</td></tr>`).join("")}</tbody></table></div>`;
     }
-    html += `<details><summary>Read, not linked to any passage, or rejected (${rest.length})</summary><ul>${rest.map((st) => `<li><a href="#/s${enc(st.identifier)}">${esc(st.citation)}</a> — ${esc(KIND[st.kind] || st.kind)}: ${esc(st.heading)}${rejected(st) ? " <b>(rejected: " + esc(st.review.note || "") + ")</b>" : ""}</li>`).join("")}</ul></details>`;
+    html += `<details><summary>Read without a link, or rejected (${rest.length})</summary><ul>${rest.map((st) => `<li><a href="#/s${enc(st.identifier)}">${esc(st.citation)}</a> — ${esc(KIND[st.kind] || st.kind)}: ${esc(st.heading)}${rejected(st) ? " <b>(rejected: " + esc(st.review.note || "") + ")</b>" : ""}</li>`).join("")}</ul></details>`;
     return html;
   }
   function viewLaws() {
@@ -263,9 +263,9 @@
       const headingOnly = (law.read || []).filter((r) => r.result === "heading only, no formula in text");
       html += `<details><summary>${esc(law.label)}${law.short_titles[0] ? " — " + esc(law.short_titles[0]) : ""} (${esc(law.enacted)}, ${esc(law.citation)}): ${found.length} statement(s), ${(law.read || []).length} of ${law.sections} sections read</summary>
         <p class="small"><b>Long title:</b> ${esc(law.long_title)}</p>
-        <p class="small"><b>Provisions touching the passages:</b> ${law.touching.map((t) => `<a href="${statUrl(t)}">${esc(t)}</a>`).join(", ") || "none (from the corpus search)"}</p>
+        <p class="small"><b>Provisions touching the passages:</b> ${law.touching.map((t) => `<a href="${statUrl(t)}">${esc(t)}</a>`).join(", ") || "found by the corpus search"}</p>
         ${found.length ? `<p class="small"><b>Statements:</b> ${found.map((r) => `<a href="#/s${enc(r.statement)}">${esc(r.statement)}</a> (${esc(r.kinds.join(", "))})`).join("; ")}</p>` : ""}
-        ${headingOnly.length ? `<p class="small"><b>Heading matched, no opening formula in the text:</b> ${headingOnly.map((r) => esc(r.identifier + " " + (r.heading || ""))).join("; ")}</p>` : ""}
+        ${headingOnly.length ? `<p class="small"><b>Heading matched only:</b> ${headingOnly.map((r) => esc(r.identifier + " " + (r.heading || ""))).join("; ")}</p>` : ""}
       </details>`;
     }
     return html;
@@ -279,15 +279,15 @@
         <li>The passages: every section of 20 U.S.C. ch. 38 and 42 U.S.C. ch. 21 subch. V and VI, and each subsection; 42 U.S.C. 1981a as a related section.</li>
         <li>The laws: every law in those sections' source credits and amendment notes, and every law a statutory note under them sets out or describes.</li>
         <li>The statements: in each law, every section of a law of 70 sections or fewer, and for a larger law its top-level sections, the sections whose headings name findings, purposes, policy or the sense of Congress, and the sections in each unit that holds a provision touching a passage. A section is a statement when its text, outside quotation marks, opens a statement: "Congress finds", "The purposes of this Act are", "It is the policy of", "the sense of Congress", "It is the intent of Congress", "considered legislative history", "Whereas".</li>
-        <li>Scope: the unit the statement's own words name ("this Act", "this title"); without such words, the Act for a top-level section and the containing unit otherwise.</li>
-        <li>Links: enacted with (the enacting provision is within the statement's scope); amending Act (an amendment note names the subsection, or the source credit the section, and the amending provision is within scope); names the title (the text names it).</li>
+        <li>Scope: the unit the statement's own words name ("this Act", "this title", "this section"); otherwise its section for a subsection of an operative section, and for an opening section the Act or the unit that holds it.</li>
+        <li>Links: enacted with the original passage (the enacting provision is within the statement's scope); amending Act (an amendment note names the subsection, or the source credit the section, and the amending provision is within scope); names the title (the text names it).</li>
         <li>Lodging: the citation index's Code sections citing the statement; for a note, whether the note quotes the statement (set out) or describes it.</li>
         <li>A keyword search of the Statutes at Large site for statements that name a title in laws that never amended it:<ul>${sw}</ul></li>
       </ol>
-      <h2>Legal status of the Code placement</h2><p>Titles 20 and 42 of the Code are not positive law. Where OLRC places a provision, in the text or in a note, is editorial and does not change its force; the Statutes at Large are the law (1 U.S.C. 204(a)).</p>
+      <h2>Legal status of the Code placement</h2><p>Titles 20 and 42 of the Code are not positive law. Where OLRC places a provision, in the text or in a note, is editorial, and the Statutes at Large govern (1 U.S.C. 204(a)).</p>
       <h2>Person and program compared</h2>
-      ${cmp ? `<p class="small">The middle column is a read of the US Code site's notes and the Statutes at Large site's text the way a person would do it, done by Claude; no person has checked it yet.</p><div class="scroll"><table><thead><tr><th>Item</th><th>Reading the Code and Statutes at Large</th><th>The pipeline</th><th>Cause of a difference</th></tr></thead><tbody>${cmp}</tbody></table></div>` : "<p>No comparison recorded.</p>"}
-      <h2>Not searched</h2><p>Committee reports, floor statements and bills that were not enacted. Laws that neither amended these sections, nor are noted under them, nor came up in the keyword search.</p>
+      ${cmp ? `<p class="small">The middle column is a read of the US Code site's notes and the Statutes at Large site's text the way a person would do it, done by Claude and awaiting a person's check.</p><div class="scroll"><table><thead><tr><th>Item</th><th>Reading the Code and Statutes at Large</th><th>The pipeline</th><th>Cause of a difference</th></tr></thead><tbody>${cmp}</tbody></table></div>` : "<p>No comparison recorded.</p>"}
+      <h2>Scope of the search</h2><p>Enacted laws reached three ways: by amending these sections, by a note under them, or by the keyword search. Committee reports, floor statements and unenacted bills are outside it.</p>
       ${D.log && D.log.length ? `<h2>Pipeline log</h2><ul>${D.log.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}`;
   }
 
