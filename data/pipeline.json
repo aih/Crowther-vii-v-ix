@@ -16490,13 +16490,13 @@
     "IX": "20 U.S.C. 1681"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "2024-09-26",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/118/88/s2",
    "lodging": []
@@ -16531,13 +16531,13 @@
     "IX": "title IX of the Education Amendments of 1972"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "2010-10-18",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": null,
    "lodging": []
@@ -16572,20 +16572,20 @@
     "VI": "title VI of the Civil Rights Act of 1964"
    },
    "currency": {
+    "kind": "as_enacted",
+    "date": "2005-12-22",
     "amended": {
-     "evidence": [
-      "classification"
-     ],
+     "status": "known_amended",
      "latest": {
-      "enacted": "2008-10-14",
+      "pl": "110-411",
       "identifier": "/us/pl/110/411",
       "label": "Public Law 110-411",
-      "pl": "110-411"
+      "enacted": "2008-10-14"
      },
-     "status": "known_amended"
-    },
-    "date": "2005-12-22",
-    "kind": "as_enacted"
+     "evidence": [
+      "classification"
+     ]
+    }
    },
    "compiled": null,
    "lodging": [
@@ -16631,13 +16631,13 @@
     "VII": "title VII of the Civil Rights Act of 1964"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "2022-04-13",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": null,
    "lodging": []
@@ -16670,13 +16670,13 @@
     "VII": "title VII of the Civil Rights Act of 1964"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "1994-08-23",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": null,
    "lodging": []
@@ -21981,7 +21981,7 @@
    },
    {
     "query": "title IX sense",
-    "status": 0,
+    "status": 503,
     "hits": 0
    },
    {
@@ -22040,7 +22040,7 @@
    },
    {
     "query": "title VII sense",
-    "status": 0,
+    "status": 503,
     "hits": 0
    },
    {

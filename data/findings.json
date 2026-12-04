@@ -16944,10 +16944,8 @@
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "confirmed",
-    "subject": "Long title"
-   },
-   "pipeline": {}
+    "status": "unreviewed"
+   }
   },
   {
    "identifier": "/us/pl/118/88/s2",
@@ -16979,22 +16977,19 @@
     "IX": "20 U.S.C. 1681"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "2024-09-26",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/118/88/s2",
    "lodging": [],
    "review": {
-    "status": "confirmed",
-    "subject": "Commemorative findings (Billie Jean King Congressional Gold Medal) that describe Title IX in passing",
-    "note": "Describes Title IX as \"a law that mandates equal funding for women's and men's sports programs\"; a characterization by a later Congress, not a statement about the provision's purpose."
-   },
-   "pipeline": {}
+    "status": "unreviewed"
+   }
   },
   {
    "identifier": "/us/pl/111/284/s2",
@@ -17026,21 +17021,19 @@
     "IX": "title IX of the Education Amendments of 1972"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "2010-10-18",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "confirmed",
-    "subject": "Commemorative findings (Ted Stevens) that mention Title IX in passing"
-   },
-   "pipeline": {}
+    "status": "unreviewed"
+   }
   },
   {
    "identifier": "/us/pl/109/136/s2",
@@ -17072,20 +17065,20 @@
     "VI": "title VI of the Civil Rights Act of 1964"
    },
    "currency": {
+    "kind": "as_enacted",
+    "date": "2005-12-22",
     "amended": {
-     "evidence": [
-      "classification"
-     ],
+     "status": "known_amended",
      "latest": {
-      "enacted": "2008-10-14",
+      "pl": "110-411",
       "identifier": "/us/pl/110/411",
       "label": "Public Law 110-411",
-      "pl": "110-411"
+      "enacted": "2008-10-14"
      },
-     "status": "known_amended"
-    },
-    "date": "2005-12-22",
-    "kind": "as_enacted"
+     "evidence": [
+      "classification"
+     ]
+    }
    },
    "compiled": null,
    "lodging": [
@@ -17103,10 +17096,8 @@
     }
    ],
    "review": {
-    "status": "confirmed",
-    "subject": "Findings supporting an exemption from Title VI (and Title VIII of the 1968 Act) for an Indian housing preference"
-   },
-   "pipeline": {}
+    "status": "unreviewed"
+   }
   },
   {
    "identifier": "/us/pl/117/111/s1",
@@ -17136,21 +17127,19 @@
     "VII": "title VII of the Civil Rights Act of 1964"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "2022-04-13",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "confirmed",
-    "subject": "Commemorative findings (Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal) that mention Title VII in passing (Ledbetter)"
-   },
-   "pipeline": {}
+    "status": "unreviewed"
+   }
   },
   {
    "identifier": "/us/pl/103/305/tV/s526",
@@ -17180,22 +17169,19 @@
     "VII": "title VII of the Civil Rights Act of 1964"
    },
    "currency": {
-    "amended": {
-     "evidence": [],
-     "latest": null,
-     "status": "no_record"
-    },
+    "kind": "as_enacted",
     "date": "1994-08-23",
-    "kind": "as_enacted"
+    "amended": {
+     "status": "no_record",
+     "latest": null,
+     "evidence": []
+    }
    },
    "compiled": null,
    "lodging": [],
    "review": {
-    "status": "confirmed",
-    "subject": "Sense of the Senate on EEOC's proposed guidelines on religious harassment under Title VII",
-    "note": "Senate findings and sense; found by the corpus search; not in the Code."
-   },
-   "pipeline": {}
+    "status": "unreviewed"
+   }
   }
  ],
  "links": [
@@ -18062,6 +18048,19 @@
    }
   },
   {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d",
+   "section": "/us/usc/t42/s2000d",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
+   }
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000d–1",
    "section": "/us/usc/t42/s2000d–1",
@@ -18139,6 +18138,19 @@
    "review": {
     "status": "rejected",
     "note": "the statement was rejected"
+   }
+  },
+  {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–1",
+   "section": "/us/usc/t42/s2000d–1",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
    }
   },
   {
@@ -18248,6 +18260,19 @@
    }
   },
   {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–2",
+   "section": "/us/usc/t42/s2000d–2",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
+   }
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000d–3",
    "section": "/us/usc/t42/s2000d–3",
@@ -18341,6 +18366,19 @@
    }
   },
   {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–3",
+   "section": "/us/usc/t42/s2000d–3",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
+   }
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000d–4",
    "section": "/us/usc/t42/s2000d–4",
@@ -18418,6 +18456,19 @@
    "review": {
     "status": "rejected",
     "note": "the statement was rejected"
+   }
+  },
+  {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–4",
+   "section": "/us/usc/t42/s2000d–4",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
    }
   },
   {
@@ -18555,6 +18606,19 @@
    }
   },
   {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–4a",
+   "section": "/us/usc/t42/s2000d–4a",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
+   }
+  },
+  {
    "statement": "/us/pl/89/750",
    "passage": "/us/usc/t42/s2000d–5",
    "section": "/us/usc/t42/s2000d–5",
@@ -18647,6 +18711,19 @@
    "review": {
     "status": "rejected",
     "note": "the statement was rejected"
+   }
+  },
+  {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–5",
+   "section": "/us/usc/t42/s2000d–5",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
    }
   },
   {
@@ -18769,6 +18846,19 @@
    "review": {
     "status": "rejected",
     "note": "the statement was rejected"
+   }
+  },
+  {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–6",
+   "section": "/us/usc/t42/s2000d–6",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
    }
   },
   {
@@ -18970,6 +19060,19 @@
    "review": {
     "status": "rejected",
     "note": "the statement was rejected"
+   }
+  },
+  {
+   "statement": "/us/pl/109/136/s2",
+   "passage": "/us/usc/t42/s2000d–7",
+   "section": "/us/usc/t42/s2000d–7",
+   "title": "VI",
+   "findable_here": false,
+   "relation": "names-title",
+   "level": "title",
+   "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\"",
+   "review": {
+    "status": "unreviewed"
    }
   },
   {
@@ -24134,7 +24237,7 @@
    },
    {
     "query": "title IX sense",
-    "status": 0,
+    "status": 503,
     "hits": 0
    },
    {
@@ -24193,7 +24296,7 @@
    },
    {
     "query": "title VII sense",
-    "status": 0,
+    "status": 503,
     "hits": 0
    },
    {
