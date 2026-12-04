@@ -49,6 +49,8 @@ main { min-width:0; }
 .report { max-width: 46rem; line-height:1.55; }
 .report blockquote { font-family: Georgia, "Times New Roman", serif; margin:.6rem 0; padding-left:.8rem; border-left:3px solid var(--rule); }
 .report table { margin:.6rem 0; }
+.report td { vertical-align:top; }
+.report td:first-child { min-width:9rem; }
 .report h1 { font-size:1.6rem; }
 @media print {
   .top, .tree, .skip, .noprint { display:none !important; }
