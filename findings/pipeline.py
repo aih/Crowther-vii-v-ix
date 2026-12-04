@@ -301,7 +301,9 @@ class Pipeline:
                     law = self.laws.get(st.law)
                     if not law:
                         continue
-                    findable = any(within(r, st.olrc) or within(st.olrc, r) for r in note_refs) and st.kind != "long-title"
+                    st_sec = olrc_href(section_id(st.identifier) or st.identifier)
+                    findable = st.kind != "long-title" and any(
+                        within(olrc_href(r), st.olrc) or olrc_href(r) == st_sec for r in note_refs)
                     base = {"statement": st.identifier, "passage": p.identifier, "section": s, "title": key,
                             "findable_here": findable}
                     if st.kind == "long-title":
@@ -353,6 +355,7 @@ class Pipeline:
             "status": cs.status, "title": key, "related": s in config.RELATED,
             "part_of_title": part, "credit": cs.credit_text, "original": cs.original,
             "enacted_by": cs.enacted_by,
+            "enacted_by_citation": law_citation(cs.enacted_by) if cs.enacted_by else None,
             "passages": [{"identifier": p.identifier, "citation": usc_citation(p.identifier), "num": p.num,
                           "heading": p.heading, "level": p.level} for p in cs.passages],
             "notes": [{"id": n.id, "topic": n.topic, "heading": n.heading} for n in cs.notes

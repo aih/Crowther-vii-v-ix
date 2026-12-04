@@ -156,7 +156,7 @@
     if (!p) return `<h1>Not found</h1><p>No passage ${esc(pid)} in this data.</p>`;
     const t = D.titles[s.title];
     const all = linksFor(pid);
-    const enactedBy = s.enacted_by ? `<a href="${statUrl(s.enacted_by)}">${esc(s.enacted_by.replace("/us/pl/", "Pub. L. ").replace(/\/(\d+)\//, "-$1 ").replace(/\//g, " "))}</a>` : "—";
+    const enactedBy = s.enacted_by ? `<a href="${statUrl(s.enacted_by)}">${esc(s.enacted_by_citation || s.enacted_by)}</a>` : "—";
     let html = `<p class="meta">${esc(t.name)}${s.related ? " · related section" : ""}</p>
       <h1>${esc(p.citation)} ${esc(p.heading)}</h1>
       <p class="meta"><a href="${uscUrl(pid)}">Read it on the US Code site</a> · Section enacted by ${enactedBy} · Source credit: ${esc(s.credit)}</p>`;
