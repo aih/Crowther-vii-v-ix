@@ -62,6 +62,8 @@ class Client:
         if self.offline:
             raise NotCached(self.url(site, path, params))
         status, body = self._fetch(site, path, params)
+        if status >= 500:
+            return status, body                      # not cached: tried again on the next run
         f.parent.mkdir(parents=True, exist_ok=True)
         rec = {"url": self.url(site, path, params), "status": status, "body": body}
         f.write_bytes(gzip.compress(json.dumps(rec, ensure_ascii=False, sort_keys=True).encode(), mtime=0))
@@ -93,6 +95,9 @@ class Client:
                 if e.code in (429, 502, 503, 504) and attempt < 3:
                     time.sleep(float(e.headers.get("Retry-After") or 5 * (attempt + 1)))
                     continue
+                if e.code >= 500:
+                    self._last[site] = time.monotonic()
+                    return e.code, None
                 raise
         self._last[site] = time.monotonic()
         self.fetched += 1
