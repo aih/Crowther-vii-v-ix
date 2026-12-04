@@ -528,7 +528,7 @@
    "status": null,
    "title": "IX",
    "related": false,
-   "part_of_title": false,
+   "part_of_title": true,
    "credit": "(Pub. L. 92–318, title IX, § 908, as added Pub. L. 100–259, § 3(a), Mar. 22, 1988, 102 Stat. 28; amended Pub. L. 103–382, title III, § 391(g), Oct. 20, 1994, 108 Stat. 4023; Pub. L. 107–110, title X, § 1076(j), Jan. 8, 2002, 115 Stat. 2091; Pub. L. 114–95, title IX, § 9215(bb), Dec. 10, 2015, 129 Stat. 2173.)",
    "original": "/us/pl/92/318/tIX/s908",
    "enacted_by": "/us/pl/100/259/s3/a",
@@ -583,7 +583,7 @@
    "status": null,
    "title": "IX",
    "related": false,
-   "part_of_title": false,
+   "part_of_title": true,
    "credit": "(Pub. L. 92–318, title IX, § 909, as added Pub. L. 100–259, § 3(b), Mar. 22, 1988, 102 Stat. 29.)",
    "original": "/us/pl/92/318/tIX/s909",
    "enacted_by": "/us/pl/100/259/s3/b",
@@ -906,7 +906,7 @@
    "status": null,
    "title": "VI",
    "related": false,
-   "part_of_title": false,
+   "part_of_title": true,
    "credit": "(Pub. L. 88–352, title VI, § 606, as added Pub. L. 100–259, § 6, Mar. 22, 1988, 102 Stat. 31; amended Pub. L. 103–382, title III, § 391(q), Oct. 20, 1994, 108 Stat. 4024; Pub. L. 107–110, title X, § 1076(y), Jan. 8, 2002, 115 Stat. 2093; Pub. L. 114–95, title IX, § 9215(r), Dec. 10, 2015, 129 Stat. 2171.)",
    "original": "/us/pl/88/352/tVI/s606",
    "enacted_by": "/us/pl/100/259/s6",
@@ -2370,7 +2370,7 @@
    "status": null,
    "title": "VII",
    "related": false,
-   "part_of_title": false,
+   "part_of_title": true,
    "credit": "(Pub. L. 88–352, title VII, § 717, as added Pub. L. 92–261, § 11, Mar. 24, 1972, 86 Stat. 111; amended 1978 Reorg. Plan No. 1, § 3, eff. Jan. 1, 1979, 43 F.R. 19807, 92 Stat. 3781; Pub. L. 96–191, § 8(g), Feb. 15, 1980, 94 Stat. 34; Pub. L. 102–166, title I, § 114, Nov. 21, 1991, 105 Stat. 1079; Pub. L. 104–1, title II, § 201(c)(1), Jan. 23, 1995, 109 Stat. 8; Pub. L. 105–220, title III, § 341(a), Aug. 7, 1998, 112 Stat. 1092; Pub. L. 108–271, § 8(b), July 7, 2004, 118 Stat. 814; Pub. L. 109–435, title VI, § 604(f), Dec. 20, 2006, 120 Stat. 3242; Pub. L. 111–2, § 5(c)(2), Jan. 29, 2009, 123 Stat. 7; Pub. L. 113–235, div. H, title I, § 1301(b), Dec. 16, 2014, 128 Stat. 2537.)",
    "original": "/us/pl/88/352/tVII/s717",
    "enacted_by": "/us/pl/92/261/s11",
@@ -2672,7 +2672,7 @@
    "status": null,
    "title": "VII",
    "related": false,
-   "part_of_title": false,
+   "part_of_title": true,
    "credit": "(Pub. L. 88–352, title VII, § 718, as added Pub. L. 92–261, § 13, Mar. 24, 1972, 86 Stat. 113.)",
    "original": "/us/pl/88/352/tVII/s718",
    "enacted_by": "/us/pl/92/261/s13",
@@ -3009,7 +3009,11 @@
     {
      "identifier": "/us/pl/88/352/tVII/s701",
      "why": "whole law read",
-     "result": "no formula"
+     "result": "statement",
+     "statement": "/us/pl/88/352/tVII/s701/a",
+     "kinds": [
+      "policy"
+     ]
     },
     {
      "identifier": "/us/pl/88/352/tVII/s702",
@@ -6885,6 +6889,7 @@
      "result": "statement",
      "statement": "/us/pl/102/166/tIII/s318",
      "kinds": [
+      "sense-senate",
       "sense"
      ]
     },
@@ -7859,6 +7864,7 @@
      "result": "statement",
      "statement": "/us/pl/104/1/tV/s508",
      "kinds": [
+      "sense-senate",
       "sense"
      ]
     },
@@ -10785,6 +10791,59 @@
  },
  "statements": [
   {
+   "identifier": "/us/pl/88/352/tVII/s701/a",
+   "olrc": "/us/pl/88/352/s701/a",
+   "law": "/us/pl/88/352",
+   "citation": "Pub. L. 88-352, title VII, § 701(a)",
+   "stat": "78 Stat. 253",
+   "pdf": "https://www.govinfo.gov/link/statute/78/253",
+   "enacted": "1964-07-02",
+   "short_titles": [
+    "Civil Rights Act of 1964"
+   ],
+   "heading": "definitions",
+   "kind": "policy",
+   "kinds": [
+    "policy"
+   ],
+   "detected_by": [
+    "text"
+   ],
+   "formula": "it shall lie the policy of the United States",
+   "text": "(a) of section 716, persons having fewer than one hun-dred employees (and their agents) shall not be considered employers, and, during the second year after such date, persons having fewer than seventy-five employees (and their agents) shall not be considered employers, and, during the third year after such date, persons having fewer than fifty employees (and their agents) shall not be considered employers: Provided further, That it shall lie the policy of the United States to insure equal employment opportunities for Federal employees without discrimination because of race, color, religion, sex or national origin and the President shall utilize his existing authority to effectuate this policy. (c) The term “employment agency” means any person regularly undertaking with or without compensation to procure employees for an employer or to procure for employees opportunities to work for an employer and includes an agent of such a person; but shall not include an agency of the United States, or an agency of a State or political subdivision of a State, except that such term shall include the United States Employment Service and the system of State and local employment services receiving Federal assistance. (d) The term “labor organization” means a labor organization engaged in an industry affecting commerce, and any agent of such an organization, and includes any organization of any kind, any agency, or employee representation committee, group, association, or plan so engaged in which employees participate and which exists for the purpose, in whole or in part, of dealing with employers concerning grievances, labor disputes, wages, rates of pay, hours, or other terms or conditions of employment, and any conference, general committee, joint or system board, or joint council so engaged which is subordinate to a national or international labor organization. (e) A labor organization shall be deemed to be engaged in an industry affecting commerce if (1) it maintains or operates a hiring hall or hiring office which procures employees for an employer or procures for employees opportunity (o work for an employer, or (2) the number of its members (or, where it is a labor organization composed of other labor organizations or their representatives, if the aggregate number of the members of such other labor organization) is (A) one hundred or more during the first year after the effective date prescribed in subsection (a) of section 716, (B) seventy-five or more during the second year after such date or fifty or more during the third year, or (C) twenty-five or more thereafter, and such labor organization— (1) is the certified representative of employees under the provisions of the National Labor Relations Act, as amended, or the Railway Labor Act, as amended; (2) although not certified, is a national or international labor organization or a local labor organization recognized or acting as the representative of employees of an employer or employers engaged in an industry affecting commerce; or (3) has chartered a local labor organization or subsidiary body which is representing or actively seeking to represent employees of employers within the meaning of paragraph (1) or (2); or (4) has been chartered by a labor organization representing or actively seeking to represent employees within the meaning of paragraph (1) or (2) as the local or subordinate body through which such employees may enjoy membership or become affiliated with such labor organization; or (5) is a conference, general committee, joint or system board, or joint council subordinate to a national or international labor organization, which includes a labor organization engaged in an industry affecting commerce within the meaning of any of the Preceding paragraphs of this subsection. (f) The term “employee” means an individual employed by an employer. (g) The term “commerce” means trade, traffic, commerce, transportation, transmission, or communication among the several States; or between a State and any place outside thereof; or within the District of Columbia, or a possession of the United States; or between points in the same State but through a point outside thereof. (h) The term “industry affecting commerce” means any activity, business, or industry in commerce or in which a labor dispute would hinder or obstruct commerce or the free flow of commerce and includes any activity or industry “affecting commerce” within the meaning of the Labor-Management Reporting and Disclosure Act of 1959. (i) The term “State” includes a State of the United States, the District of Columbia, Puerto Rico, the Virgin Islands, American Samoa, Guam, Wake Island, the Canal Zone, and Outer Continental Shelf lands defined in the Outer Continental Shelf Lands Act.",
+   "scope": "/us/pl/88/352/tVII/s701",
+   "scope_level": "section",
+   "scope_basis": "a subsection of an operative section; it speaks for that section",
+   "names": {},
+   "currency": {
+    "amended": {
+     "evidence": [
+      "source_credit",
+      "compilation"
+     ],
+     "latest": {
+      "enacted": "2015-12-10",
+      "identifier": "/us/pl/114/95",
+      "label": "Public Law 114-95",
+      "pl": "114-95"
+     },
+     "status": "known_amended"
+    },
+    "date": "1964-07-02",
+    "kind": "as_enacted"
+   },
+   "compiled": "https://statutes.linkedlegislation.org/us/sComp/88/352/tVII/s701",
+   "lodging": [
+    {
+     "kind": "codified",
+     "code": "/us/usc/t42/s2000e",
+     "citation": "42 U.S.C. § 2000e",
+     "basis": "statement",
+     "note": null
+    }
+   ]
+  },
+  {
    "identifier": "/us/pl/88/352",
    "olrc": "/us/pl/88/352",
    "law": "/us/pl/88/352",
@@ -12719,7 +12778,7 @@
     "text"
    ],
    "formula": "The Congress finds",
-   "text": "united nations educational, scientific and cultural organization Sec. 108. (a) The Congress finds that— (1) a free press is vital to the functioning of free governments; (2) Article 19 of the Universal Declaration of Human Rights provides for the right to freedom of expression and to “seek, receive, and impart information and ideas through any media and regardless of frontiers”; (3) the Constitution of the United Nations Educational, Scientific and Cultural Organization provides for the promotion of “the free flow of ideas by word and image”; (4) the signatories of the Final Act of the Conference on Security and Cooperation in Europe (Helsinki, 1975) pledged themselves “to facilitate the freer and wider dissemination of information of all kinds, to encourage co-operation in the field of information and the exchange of information with other countries, and to improve the conditions under which journalists from one participating State exercise their profession in another participating State”; and (5) government censorship, domination, or suppression of a free press is a danger to free men and women everywhere. (b) Therefore, it is the sense of the Congress that the United Nations Educational, Scientific and Cultural Organization should cease efforts to attempt to regulate news content and to formulate rules and regulations for the operation of the world press. (c) The Congress opposes efforts by some countries to control access to and dissemination of news. (d) The President shall evaluate and, not later than six months after the date of enactment of this Act, shall report to the Congress his assessment of— (1) the extent to which United States financial contributions to the United Nations Educational, Scientific and Cultural Organization, and the extent to which the programs and activities of that Organization, serve the national interests of the United States; (2) the programs and activities of the United Nations Educational, Scientific and Cultural Organization, especially its programs and activities in the communications sector; and (3) the quality of United States participation in the United Nations Educational, Scientific and Cultural Organization, including the quality of United States diplomatic efforts with respect to that Organization, the quality of United States representation in the Secretariat of that Organization, and the quality of recruitment of United States citizens to be employed by that Organization. Such report should include the President’s recommendations regarding any improvements which should be made in the quality and substance of United States representation in the United Nations Educational, Scientific and Cultural Organization.",
+   "text": "(a) The Congress finds that— (1) a free press is vital to the functioning of free governments; (2) Article 19 of the Universal Declaration of Human Rights provides for the right to freedom of expression and to “seek, receive, and impart information and ideas through any media and regardless of frontiers”; (3) the Constitution of the United Nations Educational, Scientific and Cultural Organization provides for the promotion of “the free flow of ideas by word and image”; (4) the signatories of the Final Act of the Conference on Security and Cooperation in Europe (Helsinki, 1975) pledged themselves “to facilitate the freer and wider dissemination of information of all kinds, to encourage co-operation in the field of information and the exchange of information with other countries, and to improve the conditions under which journalists from one participating State exercise their profession in another participating State”; and (5) government censorship, domination, or suppression of a free press is a danger to free men and women everywhere.",
    "scope": "/us/pl/97/241/tI/s108",
    "scope_level": "section",
    "scope_basis": "a subsection of an operative section; it speaks for that section",
@@ -12760,10 +12819,10 @@
     "text"
    ],
    "formula": "The Congress finds",
-   "text": "international exchanges and national security Sec. 305. (a) The Congress finds that— (1) United States Government sponsorship of international exchange-of-persons activities has, during the postwar era, contributed significantly to United States national security interests; (2) during the 1970’s, while United States programs declined dramatically, Soviet exchange-of-persons activities increased steadily in pace with the Soviet military buildup; (3) as a consequence of these two trends, Soviet exchange-of-persons programs now far exceed those sponsored by the United States Government and thereby provide the Soviet Union an important means of extending its worldwide influence; (4) the importance of competing effectively in this area is reflected in the efforts of major United States allies, whose programs also represent far greater emphasis on exchange-of-persons activities than is demonstrated by the current United States effort; and (5) with the availability of increased resources, the United States exchange-of-persons program could be greatly strengthened, both qualitatively and quantitatively. (b) It is therefore the sense of the Congress that— (1) United States exchange-of-persons activities should be strengthened; (2) the allocation of resources necessary to accomplish this improvement would constitute a highly cost-effective means of enhancing the United States national security; and (3) because of the integral and continuing national security role of exchange-of-persons programs, such activities should be accorded a dependable source of long-term funding. (c) The amount obligated by the United States Information Agency each fiscal year for grants for exchange-of-persons activities shall be increased, through regular annual increases, so that by the fiscal year 1986 the amount obligated for such grants is at least double (in terms of constant dollars) the amount obligated for such grants for the fiscal year 1982. (d) (1) In furtherance of the purposes of subsection (c), the Congress directs that of the amount appropriated for the United States Information Agency for the fiscal year 1983— (A) $84,256,000 shall be available only for grants for the Fulbright Academic Exchange Programs and the International Visitor Program; and (B) $3,248,000 shall be available only for grants for the Humphrey Fellowship Program; and (C) $8,906,000 shall be available only for grants to private, not-for-profit organizations engaging in exchange-of-persons programs; subject to paragraphs (2) and (3) of this subsection. (2) If the amount appropriated for the United States Information Agency for the fiscal year 1983 is less than the amount authorized for the fiscal year 1983, then the amounts specified in subpara-graphs (A) through (C) of paragraph (1) shall each be deemed to be reduced to the amount which bears the same ratio to the specified amount as the amount appropriated bears to the amount authorized. For purposes of this paragraph— (A) the term “amount appropriated” means the amount appropriated under section 302 of this Act (less any rescissions), and does not include amounts appropriated under section 704 of the United States Information and Educational Exchange Act of 1948 (relating to nondiscretionary personnel costs and currency fluctuations) or under any other provision of law; and (B) the term “amount authorized” means the amount authorized to be appropriated by section 302 of this Act, less an amount equal to any amount which was withheld from appropriation (or was rescinded) in order to reduce the amount available for a particular program or activity. (3) The Director of the United States Information Agency may authorize up to 5 percent of the amount earmarked under subparagraph (A), (B), or (C) of paragraph (1) to be used for a purpose other than the exchange-of-persons activities specified in that subparagraph. Not less than 15 days prior to any such authorization, the Director shall submit to the Committee on Foreign Affairs of the House of Representatives, and to the Committee on Foreign Relations of the Senate, a justification for authorizing the use of earmarked funds for a purpose other than the specified exchange-of-persons activities.",
-   "scope": "/us/pl/97/241",
-   "scope_level": "law",
-   "scope_basis": "the text says \"this Act\"",
+   "text": "(a) The Congress finds that— (1) United States Government sponsorship of international exchange-of-persons activities has, during the postwar era, contributed significantly to United States national security interests; (2) during the 1970’s, while United States programs declined dramatically, Soviet exchange-of-persons activities increased steadily in pace with the Soviet military buildup; (3) as a consequence of these two trends, Soviet exchange-of-persons programs now far exceed those sponsored by the United States Government and thereby provide the Soviet Union an important means of extending its worldwide influence; (4) the importance of competing effectively in this area is reflected in the efforts of major United States allies, whose programs also represent far greater emphasis on exchange-of-persons activities than is demonstrated by the current United States effort; and (5) with the availability of increased resources, the United States exchange-of-persons program could be greatly strengthened, both qualitatively and quantitatively.",
+   "scope": "/us/pl/97/241/tIII/s305",
+   "scope_level": "section",
+   "scope_basis": "a subsection of an operative section; it speaks for that section",
    "names": {},
    "currency": {
     "amended": {
@@ -13283,13 +13342,11 @@
     "text"
    ],
    "formula": "considered legislative history",
-   "text": "SEC. 105. BURDEN OF PROOF IN DISPARATE IMPACT CASES. (a) Section 703 of the Civil Rights Act of 1964 (42 U.S.C. 2000e–2) is amended by adding at the end the following new subsection: “(k) (1) (A) An unlawful employment practice based on disparate impact is established under this title only if— “(i) a complaining party demonstrates that a respondent uses a particular employment practice that causes a disparate impact on the basis of race, color, religion, sex, or national origin and the respondent fails to demonstrate that the challenged practice is job related for the position in question and consistent with business necessity; or “(ii) the complaining party makes the demonstration described in subparagraph (C) with respect to an alternative employment practice and the respondent refuses to adopt such alternative employment practice. “(B) (i) With respect to demonstrating that a particular employment practice causes a disparate impact as described in subparagraph (A)(i), the complaining party shall demonstrate that each particular challenged employment practice causes a disparate impact, except that if the complaining party can demonstrate to the court that the elements of a respondent’s decisionmaking process are not capable of separation for analysis, the decisionmaking process may be analyzed as one employment practice. “(ii) If the respondent demonstrates that a specific employment practice does not cause the disparate impact, the respondent shall not be required to demonstrate that such practice is required by business necessity. “(C) The demonstration referred to by subparagraph (A)(ii) shall be in accordance with the law as it existed on June 4, 1989, with respect to the concept of ‘alternative employment practice’. “(2) A demonstration that an employment practice is required by business necessity may not be used as a defense against a claim of intentional discrimination under this title. “(3) Notwithstanding any other provision of this title, a rule barring the employment of an individual who currently and knowingly uses or possesses a controlled substance, as defined in schedules I and II of section 102(6) of the Controlled Substances Act (21 U.S.C. 802(6)), other than the use or possession of a drug taken under the supervision of a licensed health care professional, or any other use or possession authorized by the Controlled Substances Act or any other provision of Federal law, shall be considered an unlawful employment practice under this title only if such rule is adopted or applied with an intent to discriminate because of race, color, religion, sex, or national origin.”. (b) No statements other than the interpretive memorandum appearing at Vol. 137 Congressional Record S 15276 (daily ed. Oct. 25, 1991) shall be considered legislative history of, or relied upon in any way as legislative history in construing or applying, any provision of this Act that relates to Wards Cove—Business necessity/cumulation/alternative business practice.",
+   "text": "(b) No statements other than the interpretive memorandum appearing at Vol. 137 Congressional Record S 15276 (daily ed. Oct. 25, 1991) shall be considered legislative history of, or relied upon in any way as legislative history in construing or applying, any provision of this Act that relates to Wards Cove—Business necessity/cumulation/alternative business practice.",
    "scope": "/us/pl/102/166",
    "scope_level": "law",
    "scope_basis": "the text says \"this Act\"",
-   "names": {
-    "act": "Civil Rights Act of 1964"
-   },
+   "names": {},
    "currency": {
     "amended": {
      "evidence": [
@@ -13318,7 +13375,7 @@
      },
      "basis": "statement",
      "origin": "/us/pl/102/166/tI/s105/b",
-     "similarity": 0.217
+     "similarity": 0.995
     }
    ]
   },
@@ -13404,7 +13461,7 @@
     "text"
    ],
    "formula": "The purpose of this title is",
-   "text": "SEC. 301. GOVERNMENT EMPLOYEE RIGHTS ACT OF 1991. (a) Short Title.— This title may be cited as the “Government Employee Rights Act of 1991”. (b) Purpose.— The purpose of this title is to provide procedures to protect the right of Senate and other government employees, with respect to their public employment, to be free of discrimination on the basis of race, color, religion, sex, national origin, age, or disability— (c) Definitions.— For purposes of this title: (1) Senate employee.— The term “Senate employee” or “employee” means— (A) any employee whose pay is disbursed by the Secretary of the Senate; (B) any employee of the Architect of the Capitol who is assigned to the Senate Restaurants or to the Superintendent of the Senate Office Buildings; (C) any applicant for a position that will last 90 days or more and that is to be occupied by an individual described in subparagraph (A) or (B); or (D) any individual who was formerly an employee described in subparagraph (A) or (B) and whose claim of a violation arises out of the individual’s Senate employment. (2) Head of employing office.— The term “head of employing office” means the individual who has final authority to appoint, hire, discharge, and set the terms, conditions or privileges of the Senate employment of an employee. (3) Violation.— The term “violation” means a practice that violates section 302 of this title.",
+   "text": "(b) Purpose.— The purpose of this title is to provide procedures to protect the right of Senate and other government employees, with respect to their public employment, to be free of discrimination on the basis of race, color, religion, sex, national origin, age, or disability— (c) Definitions.— For purposes of this title: (1) Senate employee.— The term “Senate employee” or “employee” means— (A) any employee whose pay is disbursed by the Secretary of the Senate; (B) any employee of the Architect of the Capitol who is assigned to the Senate Restaurants or to the Superintendent of the Senate Office Buildings; (C) any applicant for a position that will last 90 days or more and that is to be occupied by an individual described in subparagraph (A) or (B); or (D) any individual who was formerly an employee described in subparagraph (A) or (B) and whose claim of a violation arises out of the individual’s Senate employment. (2) Head of employing office.— The term “head of employing office” means the individual who has final authority to appoint, hire, discharge, and set the terms, conditions or privileges of the Senate employment of an employee. (3) Violation.— The term “violation” means a practice that violates section 302 of this title.",
    "scope": "/us/pl/102/166/tIII",
    "scope_level": "title",
    "scope_basis": "the text says \"this title\"",
@@ -13451,8 +13508,9 @@
     "Government Employee Rights Act of 1991"
    ],
    "heading": "OTHER INSTRUMENTALITIES OF THE CONGRESS.",
-   "kind": "sense",
+   "kind": "sense-senate",
    "kinds": [
+    "sense-senate",
     "sense"
    ],
    "detected_by": [
@@ -13579,7 +13637,7 @@
     "text"
    ],
    "formula": "the sense of the Congress",
-   "text": "Sec. 308. (a) Purchase of American-Made Equipment and Products.— It is the sense of the Congress that, to the greatest extent practicable, all equipment and products purchased with funds made available in this Act should be American-made. (b) Notice to Grantees and Contractors.— In providing financial assistance to, or entering into any contract with, any entity using funds made available in this Act, the head of each Federal agency, to the greatest extent practicable, shall provide to such entity a notice describing the statement made in subsection (a) by the Congress.",
+   "text": "(a) Purchase of American-Made Equipment and Products.— It is the sense of the Congress that, to the greatest extent practicable, all equipment and products purchased with funds made available in this Act should be American-made.",
    "scope": "/us/pl/103/283",
    "scope_level": "law",
    "scope_basis": "the text says \"this Act\"",
@@ -13615,13 +13673,11 @@
     "text"
    ],
    "formula": "The Congress finds",
-   "text": "Sec. 312. Architect of the Capitol Human Resources Program.— (a) Short Title.— This section may be cited as the “Architect of the Capitol Human Resources Act”. (b) Finding and Purpose.— (1) Finding.— The Congress finds that the Office of the Architect of the Capitol should develop human resources management programs that are consistent with the practices common among other Federal and private sector organizations. (2) Purpose.— It is the purpose of this section to require the Architect of the Capitol to establish and maintain a personnel management system that incorporates fundamental principles that exist in other modem personnel systems. (c) Personnel Management System.— (1) Establishment.— The Architect of the Capitol shall establish and maintain a personnel management system. (2) Requirements.— The personnel management system shall at a minimum include the following: (A) A system which ensures that applicants for employment and employees of the Architect of the Capitol are appointed, promoted, and assigned on the basis of merit and fitness after fair and equitable consideration of all applicants and employees through open competition. (B) An equal employment opportunity program which includes an affirmative employment program for employees and applicants for employment, and procedures for monitoring progress by the Architect of the Capitol in ensuring a workforce reflective of the diverse labor force. (C) A system for the classification of positions which takes into account the difficulty, responsibility, and qualification requirements of the work performed, and which conforms to the principle of equal pay for substantially equal work. (D) A program for the training of Architect of the Capitol employees which has among its goals improved employee performance and opportunities for employee advancement. (E) A formal performance appraisal system which will permit the accurate evaluation of job performance on the basis of objective criteria for all Architect of the Capitol employees. (F) A fair and equitable system to address unacceptable conduct and performance by Architect of the Capitol employees, including a general statement of violations, sanctions, and procedures which shall be made known to all employees, and a formal grievance procedure. (G) A program to provide services to deal with mental health, alcohol abuse, drug abuse, and other employee problems, and which ensures employee confidentiality. (H) A formal policy statement regarding the use and accrual of sick and annual leave which shall be made known to all employees, and which is consistent with the other requirements of this section. (d) Implementation of Personnel Management System.— (1) Development of Plan.— The Architect of the Capitol shall— (A) develop a plan for the establishment and maintenance of a personnel management system designed to achieve the requirements of subsection (c); (B) submit the plan to the Speaker of the House of Representatives, the House Office Building Commission, the Committee on Rules and Administration of the Senate, the Joint Committee on the Library, and the Committees on Appropriations of the Senate and the House of Representatives not later than 12 months after the date of enactment of this Act; and (C) implement the plan not later than 90 days after the plan is submitted to the Speaker of the House of Representatives, the House Office Building Commission, the Committee on Rules and Administration of the Senate, the Joint Committee on the Library, and the Committees on Appropriations of the Senate and the House of Representatives, as specified in subparagraph (B). (2) Evaluation and Reporting.— The Architect of the Capitol shall develop a system of oversight and evaluation to ensure that the personnel management system of the Architect of the Capitol achieves the requirements of subsection (c) and complies with all other relevant laws, rules and regulations. The Architect of the Capitol shall report to the Speaker of the House of Representatives, the House Office Building Commission, the Committee on Rules and Administration of the Senate, and the Joint Committee on the Library on an annual basis the results of its evaluation under this subsection. (3) Application of Laws.— Nothing in this section shall be construed to alter or supersede any other provision of law otherwise applicable to the Architect of the Capitol or its employees, unless expressly provided in this section. (e) Discrimination Complaint Processing.— (1) Definitions.— For purposes of this subsection: (A) The term “employee of the Architect of the Capitol” or “employee” means— (i) any employee of the Architect of the Capitol, the Botanic Garden, or the Senate Restaurants; (ii) any applicant for a position that is to be occupied by an individual described in clause (i); or (iii) within 180 days after the termination of employment with the Architect of the Capitol, any individual who was formerly an employee described in clause (i) and whose claim of a violation arises out of the individual’s employment with the Architect of the Capitol. (B) The term “violation” means a practice that violates paragraph (2) of this subsection. (C) Notwithstanding subparagraph (A), the terms “employee of the Architect of the Capitol” and “employee” do not include any individual referred to in clause (i), (ii), or (iii) of such subparagraph who is a House of Representatives garage or parking lot attendant (including the Superintendent), with respect to whom supervision and all other employee-related matters are transferred to the Sergeant at Arms of the House of Representatives pursuant to direction of the Committee on Appropriations of the House of Representatives in House Report 103–517 of the One Hundred Third Congress. (2) Discriminatory practices prohibited.— (A) In general.— All personnel actions affecting employees of the Architect of the Capitol shall be made free from any discrimination based on— (i) race, color, religion, sex, or national origin, within the meaning of section 717 of the Civil Rights Act of 1964 (42 U.S.C. 2000e-16); (ii) age, within the meaning of section 15 of the Age Discrimination in Employment Act of 1967 (29 U.S.C. 633a); or (iii) handicap or disability, within the meaning of section 501 of the Rehabilitation Act of 1973 (29 U.S.C. 791) and sections 102 through 104 of the Americans with Disabilities Act of 1990 (42 U.S.C. 12112-14). (B) Intimidation prohibited.— Any intimidation of, or reprisal against, any employee by the Architect of the Capitol, or by any employee of the Architect of the Capitol, because of the exercise of a right under this section constitutes an unlawful employment practice, which may be remedied in the same manner as are other violations described in subparagraph (A). (3) Procedure for consideration of alleged violations.— (A) Any employee of the Architect of the Capitol alleging a violation of paragraph (2) may file a charge with the General Accounting Office Personnel Appeals Board in accordance with the General Accounting Office Personnel Act of 1980 (31 U.S.C. 751–55). Such a charge may be filed only after the employee has filed a complaint with the Architect of the Capitol in accordance with require-ments prescribed by the Architect of the Capitol and has exhausted all remedies pursuant to such requirements. (B) The Architect of the Capitol shall carry out any action within its authority that the Board orders under section 4 of the General Accounting Office Personnel Act of 1980 (31 U.S.C. 753). (C) The Architect of the Capitol shall reimburse the General Accounting Office for costs incurred by the Board in considering charges filed under this subsection. (4) Amendments to the general accounting office personnel act of 1980.— (A) Section 751(a)(1) of title 31, United States Code, is amended by inserting “or of the Architect of the Capitol, the Botanic Garden, or the Senate Restaurants,” after “Office”. (B) Section 753(a) of title 31, United States Code, is amended— (i) in paragraph (7) by striking “and” at the end of the paragraph; (ii) in paragraph (8) by striking the period and inserting “; and”; and (iii) by inserting at the end thereof the following: “(9) an action involving discrimination prohibited under section 312(e)(2) of the Architect of the Capitol Human Resources Act.” (C) Section 755 of title 31, United States Code, is amended— (i) in subsection (a), by striking “or (7)” and inserting “, (7) or (9)”; and (ii) in subsection (b)— (I) by striking “or applicant for employment” and inserting “applicant for employment, or employee of the Architect of the Capitol, the Botanic Garden, or the Senate Restaurants”; and (II) by inserting “or under section 312(e)(2) of the Architect of the Capitol Human Resources Act” after “of this title”. (f) Conforming Amendments.— (1) Section 301(c) of Public Law 102–166 is amended— (A) by striking subparagraph (B); (B) by striking “or (B)” in subparagraphs (C) and (D); and (C) by redesignating subparagraphs (C) and (D) as subparagraphs (B) and (C), respectively. (2) Section 305(c) of Public Law 102–166 is amended to read as follows: “(c) Employees of the Capitol Police.— In the case of an employee who is a member of the Capitol Police, the Director may refer the employee to the Capitol Police Board for resolution of the employee’s complaint through the internal grievance procedures of the Capitol Police Board for a specific period of time, which shall not count against the time available for counseling or mediation under this title.”. (3) Section 312 of Public Law 102–166 is amended by striking “or by the Architect of the Capitol, or anyone employed by the Architect of the Capitol,”. (4) Section 501(h)(2) of the Family and Medical Leave Act of 1993 is amended by striking “or (B)”. This Act may be cited as the “Legislative Branch Appropriations Act, 1995”.",
+   "text": "(b) Finding and Purpose.— (1) Finding.— The Congress finds that the Office of the Architect of the Capitol should develop human resources management programs that are consistent with the practices common among other Federal and private sector organizations. (2) Purpose.— It is the purpose of this section to require the Architect of the Capitol to establish and maintain a personnel management system that incorporates fundamental principles that exist in other modem personnel systems.",
    "scope": "/us/pl/103/283/tIII/s312",
    "scope_level": "section",
    "scope_basis": "the text says \"this section\"",
-   "names": {
-    "act": "Civil Rights Act of 1964"
-   },
+   "names": {},
    "currency": {
     "amended": {
      "evidence": [
@@ -13753,7 +13809,7 @@
     "text"
    ],
    "formula": "the sense of the Congress",
-   "text": "Sec. 607. (a) Purchase of American-Made Equipment and Products.— It is the sense of the Congress that, to the greatest extent practicable, all equipment and products purchased with funds made available in this Act should be American-made. (b) Notice Requirement.— In providing financial assistance to, or entering into any contract with, any entity using funds made available in this Act, the head of each Federal agency, to the greatest extent practicable, shall provide to such entity a notice describing the statement made in subsection (a) by the Congress.",
+   "text": "(a) Purchase of American-Made Equipment and Products.— It is the sense of the Congress that, to the greatest extent practicable, all equipment and products purchased with funds made available in this Act should be American-made.",
    "scope": "/us/pl/103/317",
    "scope_level": "law",
    "scope_basis": "the text says \"this Act\"",
@@ -13788,10 +13844,10 @@
     "text"
    ],
    "formula": "The Congress finds",
-   "text": "Sec. 610. RELIGIOUS LIBERTY. (a) Findings.— The Congress finds that— (1) the liberties protected by our Constitution include religious liberty protected by the first amendment; (2) citizens of the United States profess the beliefs of almost every conceivable religion; (3) Congress has historically protected religious expression even from governmental action not intended to be hostile to religion; (4) the Supreme Court has written that “the free exercise of religion means, first and foremost, the right to believe and profess whatever religious doctrine one desires”; (5) the Supreme Court has firmly settled that under our Constitution the public expression of ideas may not be prohibited merely because the content of the ideas is offensive to some; (6) Congress enacted the Religious Freedom Restoration Act of 1993 to restate and make clear again our intent and position that religious liberty is and should forever be granted protection from unwarranted and unjustified government intrusions and burdens; (7) the Equal Employment Opportunity Commission has written proposed guidelines to title VII of the Civil Rights Act of 1964, published in the Federal Register on October 1, 1993, that expand the definition of religious harassment beyond established legal standards set forth by the Supreme Court, and that may result in the infringement of religious liberty; (8) such guidelines do not appropriately resolve issues related to religious liberty and religious expression in the workplace; (9) properly drawn guidelines for the determination of religious harassment should provide appropriate guidance to employers and employees and assist in the continued preservation of religious liberty as guaranteed by the first amendment; (10) the Commission states in its proposed guidelines that it retains wholly separate guidelines for the determination of sexual harassment because the Commission believes that sexual harassment raises issues about human interaction that are to some extent unique; and (11) the subject of religious harassment also raises issues about human interaction that are to some extent unique in comparison to other harassment. (b) Category of Religious Harassment in Proposed Guidelines.— For purposes of issuing final regulations under title VII of the Civil Rights Act of 1964 in connection with the proposed guidelines published by the Equal Employment Opportunity Commission on October 1, 1993 (58 Fed. Reg. 51266), the Chairperson of the Equal Employment Opportunity Commission shall ensure that— (1) the category of religion shall be withdrawn from the proposed guidelines at this time; (2) any new guidelines for the determination of religious harassment shall be drafted so as to make explicitly clear that symbols or expressions of religious belief consistent with the first amendment and the Religious Freedom Restoration Act of 1993 are not to be restricted and do not constitute proof of harassment; (3) the Commission shall hold public hearings on such new proposed guidelines; and (4) the Commission shall receive additional public comment before issuing similar new regulations. Titles I through VI of this Act may be cited as the “Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 1995”.",
-   "scope": "/us/pl/103/317",
-   "scope_level": "law",
-   "scope_basis": "the text says \"this Act\"",
+   "text": "(a) Findings.— The Congress finds that— (1) the liberties protected by our Constitution include religious liberty protected by the first amendment; (2) citizens of the United States profess the beliefs of almost every conceivable religion; (3) Congress has historically protected religious expression even from governmental action not intended to be hostile to religion; (4) the Supreme Court has written that “the free exercise of religion means, first and foremost, the right to believe and profess whatever religious doctrine one desires”; (5) the Supreme Court has firmly settled that under our Constitution the public expression of ideas may not be prohibited merely because the content of the ideas is offensive to some; (6) Congress enacted the Religious Freedom Restoration Act of 1993 to restate and make clear again our intent and position that religious liberty is and should forever be granted protection from unwarranted and unjustified government intrusions and burdens; (7) the Equal Employment Opportunity Commission has written proposed guidelines to title VII of the Civil Rights Act of 1964, published in the Federal Register on October 1, 1993, that expand the definition of religious harassment beyond established legal standards set forth by the Supreme Court, and that may result in the infringement of religious liberty; (8) such guidelines do not appropriately resolve issues related to religious liberty and religious expression in the workplace; (9) properly drawn guidelines for the determination of religious harassment should provide appropriate guidance to employers and employees and assist in the continued preservation of religious liberty as guaranteed by the first amendment; (10) the Commission states in its proposed guidelines that it retains wholly separate guidelines for the determination of sexual harassment because the Commission believes that sexual harassment raises issues about human interaction that are to some extent unique; and (11) the subject of religious harassment also raises issues about human interaction that are to some extent unique in comparison to other harassment.",
+   "scope": "/us/pl/103/317/tVI/s610",
+   "scope_level": "section",
+   "scope_basis": "a subsection of an operative section; it speaks for that section",
    "names": {
     "VII": "title VII of the Civil Rights Act of 1964"
    },
@@ -14357,8 +14413,9 @@
     "Congressional Accountability Act of 1995"
    ],
    "heading": "SENSE OF SENATE REGARDING ADOPTION OF SIMPUFIED AND STREAMLINED ACQUISITION PROCEDURES FOR SENATE ACQUISITIONS.",
-   "kind": "sense",
+   "kind": "sense-senate",
    "kinds": [
+    "sense-senate",
     "sense"
    ],
    "detected_by": [
@@ -14891,10 +14948,10 @@
     "text"
    ],
    "formula": "Congress finds",
-   "text": "SEC. 302. POSTAL SERVICE PLAN. (a) In General.— Within 6 months after the establishment of the service standards under section 3691 of title 39, United States Code, as added by this Act, the Postal Service shall, in consultation with the Postal Regulatory Commission, develop and submit to Congress a plan for meeting those standards. (b) Contents.— The plan under this section shall— (1) establish performance goals; (2) describe any changes to the Postal Service’s processing, transportation, delivery, and retail networks necessary to allow the Postal Service to meet the performance goals; (3) describe any changes to planning and performance management documents previously submitted to Congress to reflect new performance goals; and (4) describe the long-term vision of the Postal Service for rationalizing its infrastructure and workforce, and how the Postal Service intends to implement that vision. (c) Postal Facilities.— (1) Findings.— Congress finds that— (A) the Postal Service has more than 400 logistics facilities, separate from its post office network; (B) as noted by the President’s Commission on the United States Postal Service, the Postal Service has more facilities than it needs and the streamlining of this distribution network can pave the way for the potential consolidation of sorting facilities and the elimination of excess costs; (C) the Postal Service has always revised its distribution network to meet changing conditions and is best suited to address its operational needs; and (D) Congress strongly encourages the Postal Service to— (i) expeditiously move forward in its streamlining efforts; and (ii) keep unions, management associations, and local elected officials informed as an essential part of this effort and abide by any procedural requirements contained in the national bargaining agreements. (2) In general.— The Postal Service plan shall include a description of— (A) the long-term vision of the Postal Service for rationalizing its infrastructure and workforce; and (B) how the Postal Service intends to implement that vision. (3) Content of facilities plan.— The plan under this subsection shall include— (A) a strategy for how the Postal Service intends to rationalize the postal facilities network and remove excess processing capacity and space from the network, including estimated timeframes, criteria, and processes to be used for making changes to the facilities network, and the process for engaging policy makers and the public in related decisions; (B) a discussion of what impact any facility changes may have on the postal workforce and whether the Postal Service has sufficient flexibility to make needed workforce changes; (C) an identification of anticipated costs, cost savings, and other benefits associated with the infrastructure rationalization alternatives discussed in the plan; and (D) procedures that the Postal Service will use to— (i) provide adequate public notice to communities potentially affected by a proposed rationalization decision; (ii) make available information regarding any service changes in the affected communities, any other effects on customers, any effects on postal employees, and any cost savings; (iii) afford affected persons ample opportunity to provide input on the proposed decision; and (iv) take such comments into account in making a final decision. (4) Annual reports.— (A) In general.— Not later than 90 days after the end of each fiscal year, the Postal Service shall prepare and submit a report to Congress on how postal decisions have impacted or will impact rationalization plans. (B) Contents.— Each report under this paragraph shall include— (i) an account of actions taken during the preceding fiscal year to improve the efficiency and effectiveness of its processing, transportation, and distribution networks while preserving the timely delivery of postal services, including overall estimated costs and cost savings; (ii) an account of actions taken to identify any excess capacity within its processing, transportation, and distribution networks and implement savings through realignment or consolidation of facilities including overall estimated costs and cost savings; (iii) an estimate of how postal decisions related to mail changes, security, automation initiatives, worksharing, information technology systems, excess capacity, consolidating and closing facilities, and other areas will impact rationalization plans; (iv) identification of any statutory or regulatory obstacles that prevented or will prevent or hinder the Postal Service from taking action to realign or consolidate facilities; and (v) such additional topics and recommendations as the Postal Service considers appropriate. (5) Existing efforts.— Effective on the date of enactment of this Act, the Postal Service may not close or consolidate any processing or logistics facilities without using procedures for public notice and input consistent with those described under paragraph (3)(D). (d) Alternate Retail Options.— The Postal Service plan shall include plans to expand and market retail access to postal services, in addition to post offices, including— (1) vending machines; (2) the Internet; (3) postage meters; (4) Stamps by Mail; (5) Postal Service employees on delivery routes; (6) retail facilities in which overhead costs are shared with private businesses and other government agencies; (7) postal kiosks; or (8) any other nonpost office access channel providing market retail access to postal services. (e) Reemployment Assistance and Retirement Benefits.— The Postal Service plan shall include— (1) a comprehensive plan under which reemployment assistance shall be afforded to employees displaced as a result of automation of any of its functions, the closing and consolidation of any of its facilities, or such other reasons as the Postal Service may determine; and (2) a plan, developed in consultation with the Office of Personnel Management, to offer early retirement benefits. (f) Continued Authority.— Nothing in this section shall be construed to prohibit the Postal Service from implementing any change to its processing, transportation, delivery, and retail networks under any authority granted to the Postal Service for those purposes.",
-   "scope": "/us/pl/109/435",
-   "scope_level": "law",
-   "scope_basis": "the text says \"this Act\"",
+   "text": "(c) Postal Facilities.— (1) Findings.— Congress finds that— (A) the Postal Service has more than 400 logistics facilities, separate from its post office network; (B) as noted by the President’s Commission on the United States Postal Service, the Postal Service has more facilities than it needs and the streamlining of this distribution network can pave the way for the potential consolidation of sorting facilities and the elimination of excess costs; (C) the Postal Service has always revised its distribution network to meet changing conditions and is best suited to address its operational needs; and (D) Congress strongly encourages the Postal Service to— (i) expeditiously move forward in its streamlining efforts; and (ii) keep unions, management associations, and local elected officials informed as an essential part of this effort and abide by any procedural requirements contained in the national bargaining agreements. (2) In general.— The Postal Service plan shall include a description of— (A) the long-term vision of the Postal Service for rationalizing its infrastructure and workforce; and (B) how the Postal Service intends to implement that vision. (3) Content of facilities plan.— The plan under this subsection shall include— (A) a strategy for how the Postal Service intends to rationalize the postal facilities network and remove excess processing capacity and space from the network, including estimated timeframes, criteria, and processes to be used for making changes to the facilities network, and the process for engaging policy makers and the public in related decisions; (B) a discussion of what impact any facility changes may have on the postal workforce and whether the Postal Service has sufficient flexibility to make needed workforce changes; (C) an identification of anticipated costs, cost savings, and other benefits associated with the infrastructure rationalization alternatives discussed in the plan; and (D) procedures that the Postal Service will use to— (i) provide adequate public notice to communities potentially affected by a proposed rationalization decision; (ii) make available information regarding any service changes in the affected communities, any other effects on customers, any effects on postal employees, and any cost savings; (iii) afford affected persons ample opportunity to provide input on the proposed decision; and (iv) take such comments into account in making a final decision. (4) Annual reports.— (A) In general.— Not later than 90 days after the end of each fiscal year, the Postal Service shall prepare and submit a report to Congress on how postal decisions have impacted or will impact rationalization plans. (B) Contents.— Each report under this paragraph shall include— (i) an account of actions taken during the preceding fiscal year to improve the efficiency and effectiveness of its processing, transportation, and distribution networks while preserving the timely delivery of postal services, including overall estimated costs and cost savings; (ii) an account of actions taken to identify any excess capacity within its processing, transportation, and distribution networks and implement savings through realignment or consolidation of facilities including overall estimated costs and cost savings; (iii) an estimate of how postal decisions related to mail changes, security, automation initiatives, worksharing, information technology systems, excess capacity, consolidating and closing facilities, and other areas will impact rationalization plans; (iv) identification of any statutory or regulatory obstacles that prevented or will prevent or hinder the Postal Service from taking action to realign or consolidate facilities; and (v) such additional topics and recommendations as the Postal Service considers appropriate. (5) Existing efforts.— Effective on the date of enactment of this Act, the Postal Service may not close or consolidate any processing or logistics facilities without using procedures for public notice and input consistent with those described under paragraph (3)(D).",
+   "scope": "/us/pl/109/435/tIII/s302",
+   "scope_level": "section",
+   "scope_basis": "a subsection of an operative section; it speaks for that section",
    "names": {},
    "currency": {
     "amended": {
@@ -15370,7 +15427,7 @@
     "text"
    ],
    "formula": "Congress finds",
-   "text": "SEC. 9206. POSTHUMOUS PARDON. (a) Findings.— Congress finds the following: (1) John Arthur “Jack” Johnson was a flamboyant, defiant, and controversial figure in the history of the United States who challenged racial biases. (2) Jack Johnson was born in Galveston, Texas, in 1878 to parents who were former slaves. (3) Jack Johnson became a professional boxer and traveled throughout the United States, fighting White and African-American heavyweights. (4) After being denied (on purely racial grounds) the opportunity to fight 2 White champions, in 1908, Jack Johnson was granted an opportunity by an Australian promoter to fight the reigning White title-holder, Tommy Burns. (5) Jack Johnson defeated Tommy Burns to become the first African-American to hold the title of Heavyweight Champion of the World. (6) The victory by Jack Johnson over Tommy Burns prompted a search for a White boxer who could beat Jack Johnson, a recruitment effort that was dubbed the search for the “great white hope”. (7) In 1910, a White former champion named Jim Jeffries left retirement to fight Jack Johnson in Reno, Nevada. (8) Jim Jeffries lost to Jack Johnson in what was deemed the “Battle of the Century”. (9) The defeat of Jim Jeffries by Jack Johnson led to rioting, aggression against African-Americans, and the racially-motivated murder of African-Americans throughout the United States. (10) The relationships of Jack Johnson with White women compounded the resentment felt toward him by many Whites. (11) Between 1901 and 1910, 754 African-Americans were lynched, some simply for being “too familiar” with White women. (12) In 1910, Congress passed the Act of June 25, 1910 (commonly known as the “White Slave Traffic Act” or the “Mann Act”) (18 U.S.C. 2421 et seq.), which outlawed the transportation of women in interstate or foreign commerce “for the purpose of prostitution or debauchery, or for any other immoral purpose”. (13) In October 1912, Jack Johnson became involved with a White woman whose mother disapproved of their relationship and sought action from the Department of Justice, claiming that Jack Johnson had abducted her daughter. (14) Jack Johnson was arrested by Federal marshals on October 18, 1912, for transporting the woman across State lines for an “immoral purpose” in violation of the Mann Act. (15) The Mann Act charges against Jack Johnson were dropped when the woman refused to cooperate with Federal authorities, and then married Jack Johnson. (16) Federal authorities persisted and summoned a White woman named Belle Schreiber, who testified that Jack Johnson had transported her across State lines for the purpose of “prostitution and debauchery”. (17) In 1913, Jack Johnson was convicted of violating the Mann Act and sentenced to 1 year and 1 day in Federal prison. (18) Jack Johnson fled the United States to Canada and various European and South American countries. (19) Jack Johnson lost the Heavyweight Championship title to Jess Willard in Cuba in 1915. (20) Jack Johnson returned to the United States in July 1920, surrendered to authorities, and served nearly a year in the Federal penitentiary in Leavenworth, Kansas. (21) Jack Johnson subsequently fought in boxing matches, but never regained the Heavyweight Championship title. (22) Jack Johnson served the United States during World War II by encouraging citizens to buy war bonds and participating in exhibition boxing matches to promote the war bond cause. (23) Jack Johnson died in an automobile accident in 1946. (24) In 1954, Jack Johnson was inducted into the Boxing Hall of Fame. (25) Senate Concurrent Resolution 29, 111th Congress, agreed to July 29, 2009, expressed the sense of the 111th Congress that Jack Johnson should receive a posthumous pardon for his racially-motivated 1913 conviction. (b) Recommendations.— It remains the sense of Congress that Jack Johnson should receive a posthumous pardon— (1) to expunge a racially-motivated abuse of the prosecutorial authority of the Federal Government from the annals of criminal justice in the United States; and (2) in recognition of the athletic and cultural contributions of Jack Johnson to society.",
+   "text": "(a) Findings.— Congress finds the following: (1) John Arthur “Jack” Johnson was a flamboyant, defiant, and controversial figure in the history of the United States who challenged racial biases. (2) Jack Johnson was born in Galveston, Texas, in 1878 to parents who were former slaves. (3) Jack Johnson became a professional boxer and traveled throughout the United States, fighting White and African-American heavyweights. (4) After being denied (on purely racial grounds) the opportunity to fight 2 White champions, in 1908, Jack Johnson was granted an opportunity by an Australian promoter to fight the reigning White title-holder, Tommy Burns. (5) Jack Johnson defeated Tommy Burns to become the first African-American to hold the title of Heavyweight Champion of the World. (6) The victory by Jack Johnson over Tommy Burns prompted a search for a White boxer who could beat Jack Johnson, a recruitment effort that was dubbed the search for the “great white hope”. (7) In 1910, a White former champion named Jim Jeffries left retirement to fight Jack Johnson in Reno, Nevada. (8) Jim Jeffries lost to Jack Johnson in what was deemed the “Battle of the Century”. (9) The defeat of Jim Jeffries by Jack Johnson led to rioting, aggression against African-Americans, and the racially-motivated murder of African-Americans throughout the United States. (10) The relationships of Jack Johnson with White women compounded the resentment felt toward him by many Whites. (11) Between 1901 and 1910, 754 African-Americans were lynched, some simply for being “too familiar” with White women. (12) In 1910, Congress passed the Act of June 25, 1910 (commonly known as the “White Slave Traffic Act” or the “Mann Act”) (18 U.S.C. 2421 et seq.), which outlawed the transportation of women in interstate or foreign commerce “for the purpose of prostitution or debauchery, or for any other immoral purpose”. (13) In October 1912, Jack Johnson became involved with a White woman whose mother disapproved of their relationship and sought action from the Department of Justice, claiming that Jack Johnson had abducted her daughter. (14) Jack Johnson was arrested by Federal marshals on October 18, 1912, for transporting the woman across State lines for an “immoral purpose” in violation of the Mann Act. (15) The Mann Act charges against Jack Johnson were dropped when the woman refused to cooperate with Federal authorities, and then married Jack Johnson. (16) Federal authorities persisted and summoned a White woman named Belle Schreiber, who testified that Jack Johnson had transported her across State lines for the purpose of “prostitution and debauchery”. (17) In 1913, Jack Johnson was convicted of violating the Mann Act and sentenced to 1 year and 1 day in Federal prison. (18) Jack Johnson fled the United States to Canada and various European and South American countries. (19) Jack Johnson lost the Heavyweight Championship title to Jess Willard in Cuba in 1915. (20) Jack Johnson returned to the United States in July 1920, surrendered to authorities, and served nearly a year in the Federal penitentiary in Leavenworth, Kansas. (21) Jack Johnson subsequently fought in boxing matches, but never regained the Heavyweight Championship title. (22) Jack Johnson served the United States during World War II by encouraging citizens to buy war bonds and participating in exhibition boxing matches to promote the war bond cause. (23) Jack Johnson died in an automobile accident in 1946. (24) In 1954, Jack Johnson was inducted into the Boxing Hall of Fame. (25) Senate Concurrent Resolution 29, 111th Congress, agreed to July 29, 2009, expressed the sense of the 111th Congress that Jack Johnson should receive a posthumous pardon for his racially-motivated 1913 conviction.",
    "scope": "/us/pl/114/95/tIX/ptB/s9206",
    "scope_level": "section",
    "scope_basis": "a subsection of an operative section; it speaks for that section",
@@ -15419,10 +15476,10 @@
     "text"
    ],
    "formula": "Congress finds",
-   "text": "SEC. 9211. STUDY ON THE TITLE I FORMULA. (a) Findings.— Congress finds the following: (1) Part A of title I of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 6311 et seq.) provides funding to local educational agencies through four separate formulas that have been added to the law over time, and which have “distinct allocation patterns, providing varying shares of allocated funds to different types of local educational agencies or States,” according to a 2015 report from the Congressional Research Service. (2) Minimal effort has been made by the Federal Government to determine if the four formulas are adequately delivering funds to local educational agencies with the highest districtwide poverty averages. (3) The formulas for distributing Targeted Grants and Education Finance Incentive grants use two weighting systems, one based on the percentage of children included in the determination of grants to local educational agencies (percentage weighting), and another based on the absolute number of such children (number weighting). Both weighting systems have five quintiles with a roughly equal number of children in each quintile. Whichever of these weighting systems results in the highest total weighted formula child count for a local educational agency is the weighting system used for that agency in the final allocation of Targeted and Education Finance Incentive Grant funds. (4) The Congressional Research Service has also said the number weighting alternative is generally more favorable to large local educational agencies with much larger geographic boundaries and larger counts of eligible children than smaller local educational agencies with smaller counts, but potentially higher percentages, of eligible children, because large local educational agencies have many more children in the higher weighted quintiles. (5) In local educational agencies that are classified by the National Center for Education Statistics as “Large City”, 47 percent of all students attend schools with 75 percent or higher poverty. (b) Study.— (1) In general.— Not later than 18 months after the date of enactment of this Act, the Director of the Institute of Education Sciences shall complete a study on the effectiveness of the four part A of title I formulas, described in subsection (a), to deliver funds to the most economically disadvantaged communities. (2) Contents.— The study described in paragraph (1) shall include— (A) an analysis of the distribution of part A of title I funds under the four formulas; (B) an analysis of how part A of title I funds are distributed among local educational agencies in each of the 12 locale types classified by the National Center on Education Statistics. (C) the extent to which the four formulas unduly benefit or unduly disadvantage any of the local educational agencies described in subparagraph (B); (D) the extent to which the four formulas unduly benefit or unduly disadvantage high-poverty eligible school attendance areas in the local educational agencies described in subparagraph (B); (E) the extent to which the four formulas unduly benefit or unduly disadvantage lower population local educational agencies with relatively high percentages of districtwide poverty; (F) the impact of number weighting and percentage weighting in the formulas for distributing Targeted Grants and Education Finance Incentive Grants on each of the local educational agencies described in subparagraph (B); (G) the impact of number weighting and percentage weighting on targeting part A of title I funds to eligible school attendance areas with the highest concentrations of poverty in local educational agencies described in subparagraph (B), and local educational agencies described in subparagraph (B) with higher percentages of districtwide poverty; (H) an analysis of other studies and reports produced by public and non-public entities examining the distribution of part A of title I funds under the four formulas; and (I) recommendations, as appropriate, for amending or consolidating the formulas to better target part A of title I funds to the most economically disadvantaged communities and most economically disadvantaged eligible school attendance areas. (3) Public dissemination.— The Director of the Institute of Education Sciences shall widely disseminate the findings of the study conducted under this section— (A) in a timely fashion; (B) to— (i) the public; and (ii) the Committee on Education and the Workforce of the House of Representatives and the Committee on Health, Education, Labor, and Pensions of the Senate; and (C) through electronic transfer and other means, such as posting to the website of the Institute of Education Sciences or the Department of Education.",
+   "text": "(a) Findings.— Congress finds the following: (1) Part A of title I of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 6311 et seq.) provides funding to local educational agencies through four separate formulas that have been added to the law over time, and which have “distinct allocation patterns, providing varying shares of allocated funds to different types of local educational agencies or States,” according to a 2015 report from the Congressional Research Service. (2) Minimal effort has been made by the Federal Government to determine if the four formulas are adequately delivering funds to local educational agencies with the highest districtwide poverty averages. (3) The formulas for distributing Targeted Grants and Education Finance Incentive grants use two weighting systems, one based on the percentage of children included in the determination of grants to local educational agencies (percentage weighting), and another based on the absolute number of such children (number weighting). Both weighting systems have five quintiles with a roughly equal number of children in each quintile. Whichever of these weighting systems results in the highest total weighted formula child count for a local educational agency is the weighting system used for that agency in the final allocation of Targeted and Education Finance Incentive Grant funds. (4) The Congressional Research Service has also said the number weighting alternative is generally more favorable to large local educational agencies with much larger geographic boundaries and larger counts of eligible children than smaller local educational agencies with smaller counts, but potentially higher percentages, of eligible children, because large local educational agencies have many more children in the higher weighted quintiles. (5) In local educational agencies that are classified by the National Center for Education Statistics as “Large City”, 47 percent of all students attend schools with 75 percent or higher poverty.",
    "scope": "/us/pl/114/95/tIX/ptB/s9211",
    "scope_level": "section",
-   "scope_basis": "the text says \"this section\"",
+   "scope_basis": "a subsection of an operative section; it speaks for that section",
    "names": {},
    "currency": {
     "amended": {
@@ -15468,7 +15525,7 @@
     "text"
    ],
    "formula": "The purposes of this section are",
-   "text": "SEC. 9212. PRESCHOOL DEVELOPMENT GRANTS. (a) Purposes.— The purposes of this section are— (1) to assist States to develop, update, or implement a strategic plan that facilitates collaboration and coordination among existing programs of early childhood care and education in a mixed delivery system across the State designed to prepare low-income and disadvantaged children to enter kindergarten and to improve transitions from such system into the local educational agency or elementary school that enrolls such children, by— (A) more efficiently using existing Federal, State, local, and non-governmental resources to align and strengthen the delivery of existing programs; (B) coordinating the delivery models and funding streams existing in the State’s mixed delivery system; and (C) developing recommendations to better use existing resources in order to improve— (i) the overall participation of children in a mixed delivery system of Federal, State, and local early childhood education programs; (ii) program quality while maintaining availability of services; (iii) parental choice among existing programs; and (iv) school readiness for children from low-income and disadvantaged families, including during such children’s transition into elementary school; (2) to encourage partnerships among Head Start providers, State and local governments, Indian tribes and tribal organizations, private entities (including faith- and community-based entities), and local educational agencies, to improve coordination, program quality, and delivery of services; and (3) to maximize parental choice among a mixed delivery system of early childhood education program providers. (b) Definitions.— In this section: (1) ESEA definitions.— The terms “elementary school”, “local educational agency”, and “State” have the meanings given the terms in section 8101 of the Elementary and Secondary Education Act of 1965. (2) Center of excellence in early childhood.— The term “Center of Excellence in Early Childhood” means a Center of Excellence in Early Childhood designated under section 657B(b) of the Head Start Act (42 U.S.C. 9852b(b)). (3) Early childhood education program.— The term “early childhood education program” has the meaning given the term in section 103 of the Higher Education Act of 1965 (20 U.S.C. 1003). (4) Existing program.— The term “existing program” means a Federal, State, local, or privately-funded early childhood education program that— (A) was operating in the State on the day before the date of enactment of this Act; or (B) began operating in the State at any time on or after the date of enactment of this Act through funds that were not provided by a grant under this section. (5) Mixed delivery system.— The term “mixed delivery system” means a system— (A) of early childhood education services that are delivered through a combination of programs, providers, and settings (such as Head Start, licensed family and center-based child care programs, public schools, and community-based organizations); and (B) that is supported with a combination of public funds and private funds. (6) Secretary.— The term “Secretary” means the Secretary of Health and Human Services. (7) State advisory council.— The term “State Advisory Council” means a State Advisory Council on Early Childhood Education and Care designated or established under section 642B(b)(1)(A) of the Head Start Act (42 U.S.C. 9837b(b)(1)(A)). (c) Grants Authorized.— (1) In general.— From amounts made available under subsection (k), the Secretary, jointly with the Secretary of Education, shall award grants to States to enable the States to carry out the activities described in subsection (f). (2) Award basis.— Grants under this subsection shall be awarded— (A) on a competitive basis; and (B) with priority for States that meet the requirements of subsection (e)(3). (3) Duration of grants.— A grant awarded under paragraph (1) shall be for a period of not more than 1 year and may be renewed by the Secretary, jointly with the Secretary of Education, under subsection (g). (4) Matching requirement.— Each State that receives a grant under this section shall provide funds from non-Federal sources (which may be provided in cash or in kind) to carry out the activities supported by the grant, in an amount equal to not less than 30 percent of the amount of such grant. (d) Initial Application.— A State desiring a grant under subsection (c)(1) shall submit an application at such time and in such manner as the Secretary may reasonably require. The application shall contain— (1) an identification of the State entity that the Governor of the State has appointed to be responsible for duties under this section; (2) a description of how such State entity proposes to accomplish the activities described in subsection (f) and meet the purposes of this section described in subsection (a), including— (A) a timeline for strategic planning activities; and (B) a description of how the strategic planning activities and the proposed activities described in subsection (f) will increase participation of children from low-income and disadvantaged families in high-quality early childhood education and preschool programs as a result of the grant; (3) a description of the Federal, State, and local existing programs in the State for which such State entity proposes to facilitate activities described in subsection (f), including— (A) programs carried out under the Head Start Act (42 U.S.C. 9801 et seq.), including the Early Head Start programs carried out under such Act; (B) child care programs carried out under the Child Care and Development Block Grant Act of 1990 (42 U.S.C. 9858 et seq.) or section 418 of the Social Security Act (42 U.S.C. 618); and (C) other Federal, State, and local programs of early learning and development, early childhood education, and child care, operating in the State (including programs operated by Indian tribes and tribal organizations and private entities, including faith- and community-based entities), as of the date of the application for the grant; (4) a description of how the State entity, in collaboration with Centers of Excellence in Early Childhood, if appropriate, will provide technical assistance and disseminate best practices; (5) a description of how the State plans to sustain the activities described in, and carried out in accordance with, subsection (f) with non-Federal sources after grant funds under this section are no longer available, if the State plans to continue such activities after such time; and (6) a description of how the State entity will work with the State Advisory Council and Head Start collaboration offices. (e) Review Process.— The Secretary shall review the applications submitted under subsection (d) to— (1) determine which applications satisfy the requirements of such subsection; (2) confirm that each State submitting an application has, as of the date of the application, a mixed delivery system in place; and (3) determine if a priority is merited in accordance with subsection (c)(2)(B) because the State has never received— (A) a grant under subsection (c); or (B) a preschool development grant for development or expansion under such program as it existed on the day before the date of enactment of this Act. (f) Use of Funds.— A State, acting through the State entity appointed under subsection (d)(1), that receives a grant under subsection (c)(1) shall use the grant funds for all of the following activities: (1) Conducting a periodic statewide needs assessment of— (A) the availability and quality of existing programs in the State, including such programs serving the most vulnerable or underserved populations and children in rural areas; (B) to the extent practicable, the unduplicated number of children being served in existing programs; and (C) to the extent practicable, the unduplicated number of children awaiting service in such programs. (2) Developing a strategic plan that recommends collaboration, coordination, and quality improvement activities (including activities to improve children’s transition from early childhood education programs into elementary schools) among existing programs in the State and local educational agencies. Such plan shall include information that— (A) identifies opportunities for, and barriers to, collaboration and coordination among existing programs in the State, including among State, local, and tribal (if applicable) agencies responsible for administering such programs; (B) recommends partnership opportunities among Head Start providers, local educational agencies, State and local governments, Indian tribes and tribal organizations, and private entities (including faith- and community-based entities) that would improve coordination, program quality, and delivery of services; (C) builds on existing plans and goals with respect to early childhood education programs, including improving coordination and collaboration among such programs, of the State Advisory Council while incorporating new or updated Federal, State, and local statutory requirements, including— (i) the requirements of the Child Care and Development Block Grant Act of 1990 (42 U.S.C. 9858 et seq.); and (ii) when appropriate, information found in the report required under section 13 of the Child Care and Development Block Grant Act of 2014 (Public Law 113–186; 128 Stat. 2002); and (D) describes how accomplishing the activities described in subparagraphs (A) through (C) will better serve children and families in existing programs and how such activities will increase the overall participation of children in the State. (3) Maximizing parental choice and knowledge about the State’s mixed delivery system of existing programs and providers by— (A) ensuring that parents are provided information about the variety of early childhood education programs for children from birth to kindergarten entry in the State’s mixed delivery system; and (B) promoting and increasing involvement by parents and family members, including families of low-income and disadvantaged children, in the development of their children and the transition of such children from an early childhood education program into an elementary school. (4) Sharing best practices among early childhood education program providers in the State to increase collaboration and efficiency of services, including to improve transitions from such programs to elementary school. (5) After activities described in paragraphs (1) and (2) have been completed, improving the overall quality of early childhood education programs in the State, including by developing and implementing evidence-based practices that meet the requirements of section 8101(21)(A)(i) of the Elementary and Secondary Education Act of 1965, to improve professional development for early childhood education providers and educational opportunities for children. (g) Renewal Grants.— (1) In general.— The Secretary, jointly with the Secretary of Education, may use funds available under subsection (k) to award renewal grants to States described in paragraph (2) to enable such States to continue activities described in subsection (f) and to carry out additional activities described in paragraph (6). (2) Eligible states.— A State shall be eligible for a grant under paragraph (1) if— (A) the State has received a grant under subsection (c)(1) and the grant period has concluded; or (B) (i) the State has received a preschool development grant for development or expansion under such program as it existed on the day before the date of enactment of this Act, and the grant period for such grant has concluded; and (ii) the Secretary allows such State to apply directly for a renewal grant under this subsection, rather than an initial grant under subsection (c)(1), and the State submits with its application the needs assessment completed under the preschool development grant (updated as necessary to reflect the needs of the State as of the time of the application) in place of the activity described in subsection (f)(1). (3) Duration of grants.— A grant awarded under this subsection shall be for a period of not more than 3 years and shall not be renewed. (4) Matching requirement.— Each State that receives a grant under this subsection shall provide funds from non-Federal sources (which may be provided in cash or in kind) to carry out the activities supported by the grant, in an amount equal to not less than 30 percent of the amount of the grant. (5) Application.— A State described in paragraph (2) that desires a grant under this subsection shall submit an application for renewal at such time and in such manner as the Secretary may reasonably require. The application shall contain— (A) applicable information required in the application described in subsection (d), and in the case of a State described in paragraph (2)(A), updated as the State determines necessary; (B) in the case of a State described in paragraph (2)(A), a description of how funds were used for the activities described in subsection (f) in the initial grant period and the extent to which such activities will continue to be supported in the renewal period; (C) in the case of a State described in paragraph (2)(B), how a needs assessment completed prior to the date of the application, such as the needs assessment completed under the preschool development grant program (as such program existed prior to the date of enactment of this Act), and updated as necessary in accordance with paragraph (2)(B)(ii), will be sufficient information to inform the use of funds under this subsection, and a copy of such needs assessment; (D) a description of how funds will be used for the activities described in paragraph (6) during the renewal grant period, if the State proposes to use grant funds for such activities; and (E) in the case of a State that proposes to carry out activities described in paragraph (6) and to continue such activities after grant funds under this subsection are no longer available, a description of how such activities will be sustained with non-Federal sources after such time. (6) Additional activities.— (A) In general.— Each State that receives a grant under this subsection may use grant funds to award subgrants to programs in a mixed delivery system across the State designed to benefit low-income and disadvantaged children prior to entering kindergarten, to— (i) (I) enable programs to implement activities addressing areas in need of improvement as determined by the State, through the use of funds for the activities described in paragraph (5)(C) or subsection (f), as applicable; and (II) as determined through the activities described in paragraph (5)(C) or subsection (f), as applicable, expand access to such existing programs; or (ii) develop new programs to address the needs of children and families eligible for, but not served by, such programs, if the State ensures that— (I) the distribution of subgrants under this subparagraph supports a mixed delivery system; and (II) funds made available under this subparagraph will be used to supplement, and not supplant, any other Federal, State, or local funds that would otherwise be available to carry out the activities assisted under this section. (B) Priority.— In awarding subgrants under subparagraph (A), a State shall prioritize activities to improve areas in which there are State-identified needs that would improve services for low-income and disadvantaged children living in rural areas. (C) Special rule.— A State receiving a renewal grant under this subsection that elects to award subgrants under subparagraph (A) shall not— (i) for the first year of the renewal grant, use more than 60 percent of the grant funds available for such year to award such subgrants; and (ii) for each of the second and third years of the renewal grant, use more than 75 percent of the grant funds available for such year to award such subgrants. (h) State Reporting.— (1) Initial grants.— A State that receives an initial grant under subsection (c)(1) shall submit a final report to the Secretary not later than 6 months after the end of the grant period. The report shall include a description of— (A) how, and to what extent, the grant funds were utilized for activities described in subsection (f), and any other activities through which funds were used to meet the purposes of this section, as described in subsection (a); (B) strategies undertaken at the State level and, if applicable, local or program level, to implement recommendations in the strategic plan developed under subsection (f)(2); (C) (i) any new partnerships among Head Start providers, State and local governments, Indian tribes and tribal organizations, and private entities (including faith- and community-based entities); and (ii) how these partnerships improve coordination and delivery of services; (D) if applicable, the degree to which the State used information from the report required under section 13 of the Child Care and Development Block Grant Act of 2014 to inform activities under this section, and how this information was useful in coordinating, and collaborating among, programs and funding sources; (E) the extent to which activities funded by the initial grant led to the blending or braiding of other public and private funding; (F) how information about available existing programs for children from birth to kindergarten entry was disseminated to parents and families, and how involvement by parents and family was improved; and (G) other State-determined and voluntarily provided information to share best practices regarding early childhood education programs and the coordination of such programs. (2) Renewal grants.— A State receiving a renewal grant under subsection (g) shall submit a follow-up report to the Secretary not later than 6 months after the end of the grant period that includes— (A) information described in subparagraphs (A) through (G) of paragraph (1), as applicable and updated for the period covered by the renewal grant; and (B) if applicable, information on how the State was better able to serve children through the distribution of funds in accordance with subsection (g)(5), through— (i) a description of the activities conducted through the use of subgrant funds, including, where appropriate, measurable areas of program improvement and better use of existing resources; and (ii) best practices from the use of subgrant funds, including how to better serve the most vulnerable, underserved, and rural populations. (i) Rules of Construction.— (1) Limitations on federal interference.— Nothing in this section shall be construed to authorize the Secretary or the Secretary of Education to establish any criterion for grants made under this section that specifies, defines, or prescribes— (A) early learning and development guidelines, standards, or specific assessments, including the standards or measures that States use to develop, implement, or improve such guidelines, standards, or assessments; (B) specific measures or indicators of quality early learning and care, including— (i) the systems that States use to assess the quality of early childhood education programs and providers, school readiness, and achievement; and (ii) the term “high-quality” as it relates to early learning, development, or care; (C) early learning or preschool curriculum, programs of instruction, or instructional content; (D) teacher and staff qualifications and salaries; (E) class sizes and ratios of children to instructional staff; (F) any new requirement that an early childhood education program is required to meet that is not explicitly authorized in this section; (G) the scope of programs, including length of program day and length of program year; and (H) any aspect or parameter of a teacher, principal, other school leader, or staff evaluation system within a State, local educational agency, or early childhood education program. (2) Limitation on governmental requirements.— Nothing in this section shall be construed to authorize the Secretary, Secretary of Education, the State, or any other governmental agency to alter requirements for existing programs for which coordination and alignment activities are recommended under this section, or to force programs to adhere to any recommendations developed through this program. The Secretary, Secretary of Education, State, or other governmental agency may only take an action described in the preceding sentence as otherwise authorized under Federal, State, or local law. (3) Secretary of education.— Nothing in this section shall be construed to authorize the Secretary of Education to have sole decision-making or regulatory authority in carrying out the program authorized under this section. (j) Planning and Transition.— (1) In general.— The recipient of an award for a preschool development grant for development or expansion under such program as it existed on the day before the date of enactment of this Act may continue to receive funds in accordance with the terms of such existing award. (2) Transition.— The Secretary, jointly with the Secretary of Education, shall take such steps as are necessary to ensure an orderly transition to, and implementation of, the program under this section from the preschool development grants for development or expansion program as such program was operating prior to the date of enactment of this Act, in accordance with subsection (k). (k) Authorization of Appropriations.— There are authorized to be appropriated to the Secretary of Health and Human Services to carry out this section $250,000,000 for each of fiscal years 2017 through 2020.",
+   "text": "(a) Purposes.— The purposes of this section are— (1) to assist States to develop, update, or implement a strategic plan that facilitates collaboration and coordination among existing programs of early childhood care and education in a mixed delivery system across the State designed to prepare low-income and disadvantaged children to enter kindergarten and to improve transitions from such system into the local educational agency or elementary school that enrolls such children, by— (A) more efficiently using existing Federal, State, local, and non-governmental resources to align and strengthen the delivery of existing programs; (B) coordinating the delivery models and funding streams existing in the State’s mixed delivery system; and (C) developing recommendations to better use existing resources in order to improve— (i) the overall participation of children in a mixed delivery system of Federal, State, and local early childhood education programs; (ii) program quality while maintaining availability of services; (iii) parental choice among existing programs; and (iv) school readiness for children from low-income and disadvantaged families, including during such children’s transition into elementary school; (2) to encourage partnerships among Head Start providers, State and local governments, Indian tribes and tribal organizations, private entities (including faith- and community-based entities), and local educational agencies, to improve coordination, program quality, and delivery of services; and (3) to maximize parental choice among a mixed delivery system of early childhood education program providers.",
    "scope": "/us/pl/114/95/tIX/ptB/s9212",
    "scope_level": "section",
    "scope_basis": "the text says \"this section\"",
@@ -16652,8 +16709,9 @@
    "enacted": "1994-08-23",
    "short_titles": [],
    "heading": "SENSE OF SENATE ON FINAL REGULATIONS UNDER CIVIL RIGHTS ACT OF 1964.",
-   "kind": "sense",
+   "kind": "sense-senate",
    "kinds": [
+    "sense-senate",
     "sense"
    ],
    "detected_by": [
@@ -17318,26 +17376,6 @@
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d",
-   "section": "/us/usc/t42/s2000d",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d",
-   "section": "/us/usc/t42/s2000d",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d",
    "section": "/us/usc/t42/s2000d",
@@ -17386,26 +17424,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–1",
-   "section": "/us/usc/t42/s2000d–1",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–1",
-   "section": "/us/usc/t42/s2000d–1",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/109/136/s2",
@@ -17458,26 +17476,6 @@
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–2",
-   "section": "/us/usc/t42/s2000d–2",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–2",
-   "section": "/us/usc/t42/s2000d–2",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–2",
    "section": "/us/usc/t42/s2000d–2",
@@ -17528,26 +17526,6 @@
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–3",
-   "section": "/us/usc/t42/s2000d–3",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–3",
-   "section": "/us/usc/t42/s2000d–3",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–3",
    "section": "/us/usc/t42/s2000d–3",
@@ -17596,26 +17574,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–4",
-   "section": "/us/usc/t42/s2000d–4",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–4",
-   "section": "/us/usc/t42/s2000d–4",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/109/136/s2",
@@ -17690,26 +17648,6 @@
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VI, § 606, as added Pub. L. 100–259, § 6, Mar. 22, 1988, 102 Stat. 31; amended Pub. L. 103–382, title III, § 391(q), Oct. 20, 1994, 108 Stat. 4024; Pub. L. 107–110, title X, § 1076(y), Jan. 8, 2002, 115 Stat. 2093; Pub. L. 114–95, title IX, § 9215(r), Dec. 10, 2015, 129 Stat. 2171.)"
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–4a",
-   "section": "/us/usc/t42/s2000d–4a",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–4a",
-   "section": "/us/usc/t42/s2000d–4a",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–4a",
    "section": "/us/usc/t42/s2000d–4a",
@@ -17769,26 +17707,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–5",
-   "section": "/us/usc/t42/s2000d–5",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–5",
-   "section": "/us/usc/t42/s2000d–5",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/109/136/s2",
@@ -17863,26 +17781,6 @@
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–6",
-   "section": "/us/usc/t42/s2000d–6",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–6",
-   "section": "/us/usc/t42/s2000d–6",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–6",
    "section": "/us/usc/t42/s2000d–6",
@@ -18017,26 +17915,6 @@
    "evidence": "the text names it: \"title VI of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000d–7",
-   "section": "/us/usc/t42/s2000d–7",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000d–7",
-   "section": "/us/usc/t42/s2000d–7",
-   "title": "VI",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/109/136/s2",
    "passage": "/us/usc/t42/s2000d–7",
    "section": "/us/usc/t42/s2000d–7",
@@ -18067,6 +17945,17 @@
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 99–506, title X, § 1003, Oct. 21, 1986, 100 Stat. 1845.)"
   },
   {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "section",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000e",
    "section": "/us/usc/t42/s2000e",
@@ -18085,26 +17974,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e",
-   "section": "/us/usc/t42/s2000e",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e",
-   "section": "/us/usc/t42/s2000e",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -18137,6 +18006,17 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/a",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000e/a",
    "section": "/us/usc/t42/s2000e",
@@ -18145,6 +18025,17 @@
    "relation": "long-title",
    "level": "subsection",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/b",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
    "statement": "/us/pl/88/352",
@@ -18157,6 +18048,17 @@
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/c",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000e/c",
    "section": "/us/usc/t42/s2000e",
@@ -18165,6 +18067,17 @@
    "relation": "long-title",
    "level": "subsection",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/d",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
    "statement": "/us/pl/88/352",
@@ -18177,6 +18090,17 @@
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/e",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000e/e",
    "section": "/us/usc/t42/s2000e",
@@ -18185,6 +18109,17 @@
    "relation": "long-title",
    "level": "subsection",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/f",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
    "statement": "/us/pl/88/352",
@@ -18230,6 +18165,17 @@
    "evidence": "amendment note: 1991—Subsec. (f). Pub. L. 102–166, § 109(a), inserted at end “With respect to employment in a foreign country, such term includes an individual who is a citizen of the United States.”"
   },
   {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/g",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000e/g",
    "section": "/us/usc/t42/s2000e",
@@ -18240,6 +18186,17 @@
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/h",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
    "statement": "/us/pl/88/352",
    "passage": "/us/usc/t42/s2000e/h",
    "section": "/us/usc/t42/s2000e",
@@ -18248,6 +18205,17 @@
    "relation": "long-title",
    "level": "subsection",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
+  },
+  {
+   "statement": "/us/pl/88/352/tVII/s701/a",
+   "passage": "/us/usc/t42/s2000e/i",
+   "section": "/us/usc/t42/s2000e",
+   "title": "VII",
+   "findable_here": false,
+   "relation": "enacted-with",
+   "level": "subsection",
+   "provision": "/us/pl/88/352/tVII/s701",
+   "evidence": "source credit: (Pub. L. 88–352, title VII, § 701, July 2, 1964, 78 Stat. 253; Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 662; Pub. L. 92–261, § 2, Mar. 24, 1972, 86 Stat. 103; Pub. L. 95–555, § 1, Oct. 31, 1978, 92 Stat. 2076; Pub. L. 95–598, title III, § 330, Nov. 6, 1978, 92 Stat. 2679; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–166, title I, §§ 104, 109(a), Nov. 21, 1991, 105 Stat. 1074, 1077.)"
   },
   {
    "statement": "/us/pl/88/352",
@@ -18462,26 +18430,6 @@
    "evidence": "amendment note: 1991—Pub. L. 102–166 designated existing provisions as subsec. (a) and added subsecs. (b) and (c)."
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–1",
-   "section": "/us/usc/t42/s2000e–1",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–1",
-   "section": "/us/usc/t42/s2000e–1",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–1",
    "section": "/us/usc/t42/s2000e–1",
@@ -18560,26 +18508,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–2",
-   "section": "/us/usc/t42/s2000e–2",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–2",
-   "section": "/us/usc/t42/s2000e–2",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -18904,26 +18832,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–3",
-   "section": "/us/usc/t42/s2000e–3",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–3",
-   "section": "/us/usc/t42/s2000e–3",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–3",
    "section": "/us/usc/t42/s2000e–3",
@@ -18992,26 +18900,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–4",
-   "section": "/us/usc/t42/s2000e–4",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–4",
-   "section": "/us/usc/t42/s2000e–4",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -19238,26 +19126,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–5",
-   "section": "/us/usc/t42/s2000e–5",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–5",
-   "section": "/us/usc/t42/s2000e–5",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -19540,26 +19408,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–6",
-   "section": "/us/usc/t42/s2000e–6",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–6",
-   "section": "/us/usc/t42/s2000e–6",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–6",
    "section": "/us/usc/t42/s2000e–6",
@@ -19660,26 +19508,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–7",
-   "section": "/us/usc/t42/s2000e–7",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–7",
-   "section": "/us/usc/t42/s2000e–7",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–7",
    "section": "/us/usc/t42/s2000e–7",
@@ -19728,26 +19556,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–8",
-   "section": "/us/usc/t42/s2000e–8",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–8",
-   "section": "/us/usc/t42/s2000e–8",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -19850,26 +19658,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–9",
-   "section": "/us/usc/t42/s2000e–9",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–9",
-   "section": "/us/usc/t42/s2000e–9",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–9",
    "section": "/us/usc/t42/s2000e–9",
@@ -19918,26 +19706,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–10",
-   "section": "/us/usc/t42/s2000e–10",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–10",
-   "section": "/us/usc/t42/s2000e–10",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -20010,26 +19778,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–11",
-   "section": "/us/usc/t42/s2000e–11",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–11",
-   "section": "/us/usc/t42/s2000e–11",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–11",
    "section": "/us/usc/t42/s2000e–11",
@@ -20078,26 +19826,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–12",
-   "section": "/us/usc/t42/s2000e–12",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–12",
-   "section": "/us/usc/t42/s2000e–12",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -20170,26 +19898,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–13",
-   "section": "/us/usc/t42/s2000e–13",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–13",
-   "section": "/us/usc/t42/s2000e–13",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–13",
    "section": "/us/usc/t42/s2000e–13",
@@ -20238,26 +19946,6 @@
    "relation": "names-title",
    "level": "title",
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–14",
-   "section": "/us/usc/t42/s2000e–14",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–14",
-   "section": "/us/usc/t42/s2000e–14",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -20310,26 +19998,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–15",
-   "section": "/us/usc/t42/s2000e–15",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–15",
-   "section": "/us/usc/t42/s2000e–15",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–15",
    "section": "/us/usc/t42/s2000e–15",
@@ -20380,26 +20048,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–16",
-   "section": "/us/usc/t42/s2000e–16",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–16",
-   "section": "/us/usc/t42/s2000e–16",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–16",
    "section": "/us/usc/t42/s2000e–16",
@@ -20438,17 +20086,6 @@
    "relation": "long-title",
    "level": "subsection",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 88–352, title VII, § 717, as added Pub. L. 92–261, § 11, Mar. 24, 1972, 86 Stat. 111; amended 1978 Reorg. Plan No. 1, § 3, eff. Jan. 1, 1979, 43 F.R. 19807, 92 Stat. 3781; Pub. L. 96–191, § 8(g), Feb. 15, 1980, 94 Stat. 34; Pub. L. 102–166, title I, § 114, Nov. 21, 1991, 105 Stat. 1079; Pub. L. 104–1, title II, § 201(c)(1), Jan. 23, 1995, 109 Stat. 8; Pub. L. 105–220, title III, § 341(a), Aug. 7, 1998, 112 Stat. 1092; Pub. L. 108–271, § 8(b), July 7, 2004, 118 Stat. 814; Pub. L. 109–435, title VI, § 604(f), Dec. 20, 2006, 120 Stat. 3242; Pub. L. 111–2, § 5(c)(2), Jan. 29, 2009, 123 Stat. 7; Pub. L. 113–235, div. H, title I, § 1301(b), Dec. 16, 2014, 128 Stat. 2537.)"
-  },
-  {
-   "statement": "/us/pl/109/435/tIII/s302/c",
-   "passage": "/us/usc/t42/s2000e–16/a",
-   "section": "/us/usc/t42/s2000e–16",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "amending-act",
-   "level": "subsection",
-   "provision": "/us/pl/109/435",
-   "evidence": "amendment note: 2006—Subsec. (a). Pub. L. 109–435 substituted “Postal Regulatory Commission” for “Postal Rate Commission”."
   },
   {
    "statement": "/us/pl/92/261",
@@ -20621,16 +20258,6 @@
    "evidence": "source credit: (Pub. L. 102–166, title III, § 301, Nov. 21, 1991, 105 Stat. 1088; Pub. L. 103–283, title III, § 312(f)(1), July 22, 1994, 108 Stat. 1446; Pub. L. 104–1, title V, § 504(a)(1), Jan. 23, 1995, 109 Stat. 40.)"
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–16a",
-   "section": "/us/usc/t42/s2000e–16a",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/102/166/tIII/s301/b",
    "passage": "/us/usc/t42/s2000e–16a",
    "section": "/us/usc/t42/s2000e–16a",
@@ -20674,16 +20301,6 @@
    "evidence": "amendment note: 1994—Subsec. (c)(1)(B) to (D). Pub. L. 103–283, which directed the amendment of subsec. (c) by striking out subpar. (B), redesignating subpars. (C) and (D) as (B) and (C), respectively, and striking out “or (B)” after “described in subparagraph (A)” in subpars. (B) and (C), was executed by making the amendment to subsec. (c)(1) to reflect the probable intent of Congress. Prior to amendment, subpar. (B) read as follows: “any employee of the Architect of the Capitol who is assigned to the Senate Restaurants or to the Superintendent of the Senate Office Buildings;”."
   },
   {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–16a",
-   "section": "/us/usc/t42/s2000e–16a",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–16a",
    "section": "/us/usc/t42/s2000e–16a",
@@ -20952,16 +20569,6 @@
    "evidence": "source credit: (Pub. L. 102–166, title III, § 302, Nov. 21, 1991, 105 Stat. 1088; Pub. L. 104–1, title V, § 504(a)(1), Jan. 23, 1995, 109 Stat. 40.)"
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–16b",
-   "section": "/us/usc/t42/s2000e–16b",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/102/166/tIII/s301/b",
    "passage": "/us/usc/t42/s2000e–16b",
    "section": "/us/usc/t42/s2000e–16b",
@@ -20992,16 +20599,6 @@
    "relation": "long-title",
    "level": "section",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 102–166, title III, § 302, Nov. 21, 1991, 105 Stat. 1088; Pub. L. 104–1, title V, § 504(a)(1), Jan. 23, 1995, 109 Stat. 40.)"
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–16b",
-   "section": "/us/usc/t42/s2000e–16b",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -21205,16 +20802,6 @@
    "level": "section",
    "provision": "/us/pl/102/166/tIII/s304",
    "evidence": "source credit: (Pub. L. 102–166, title III, § 304, formerly § 321, Nov. 21, 1991, 105 Stat. 1097; renumbered § 304 and amended Pub. L. 104–1, title V, § 504(a)(3), (4), Jan. 23, 1995, 109 Stat. 41.)"
-  },
-  {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–16c",
-   "section": "/us/usc/t42/s2000e–16c",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/102/166/tIII/s301/b",
@@ -21247,16 +20834,6 @@
    "relation": "long-title",
    "level": "section",
    "evidence": "the Act that enacted this passage: source credit: (Pub. L. 102–166, title III, § 304, formerly § 321, Nov. 21, 1991, 105 Stat. 1097; renumbered § 304 and amended Pub. L. 104–1, title V, § 504(a)(3), (4), Jan. 23, 1995, 109 Stat. 41.)"
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–16c",
-   "section": "/us/usc/t42/s2000e–16c",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
@@ -21634,26 +21211,6 @@
    "evidence": "the text names it: \"title VII of the Civil Rights Act of 1964\""
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s2000e–17",
-   "section": "/us/usc/t42/s2000e–17",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s2000e–17",
-   "section": "/us/usc/t42/s2000e–17",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/103/317/tVI/s610/a",
    "passage": "/us/usc/t42/s2000e–17",
    "section": "/us/usc/t42/s2000e–17",
@@ -21727,16 +21284,6 @@
    "evidence": "source credit: (R.S. § 1977A, as added Pub. L. 102–166, title I, § 102, Nov. 21, 1991, 105 Stat. 1072.)"
   },
   {
-   "statement": "/us/pl/102/166/tI/s105/b",
-   "passage": "/us/usc/t42/s1981a",
-   "section": "/us/usc/t42/s1981a",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
-  },
-  {
    "statement": "/us/pl/102/166",
    "passage": "/us/usc/t42/s1981a",
    "section": "/us/usc/t42/s1981a",
@@ -21745,16 +21292,6 @@
    "relation": "long-title",
    "level": "section",
    "evidence": "the Act that enacted this passage: source credit: (R.S. § 1977A, as added Pub. L. 102–166, title I, § 102, Nov. 21, 1991, 105 Stat. 1072.)"
-  },
-  {
-   "statement": "/us/pl/103/283/tIII/s312/b",
-   "passage": "/us/usc/t42/s1981a",
-   "section": "/us/usc/t42/s1981a",
-   "title": "VII",
-   "findable_here": false,
-   "relation": "names-act",
-   "level": "act",
-   "evidence": "the text names the Act, not a title: \"Civil Rights Act of 1964\""
   },
   {
    "statement": "/us/pl/103/317/tVI/s610/a",
