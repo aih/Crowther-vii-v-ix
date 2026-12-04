@@ -191,7 +191,9 @@
      "identifier": "/us/pl/88/352/tVII/s.706",
      "num": ".706",
      "heading": "prevention of unlawful employment practices",
-     "code": []
+     "code": [
+      "/us/usc/t42/s2000e–5"
+     ]
     },
     {
      "identifier": "/us/pl/88/352/tVII/s707",
@@ -6269,7 +6271,7 @@
      "identifier": "/us/pl/102/166/tI/s105",
      "why": "whole law read",
      "result": "statement",
-     "statement": "/us/pl/102/166/tI/s105",
+     "statement": "/us/pl/102/166/tI/s105/b",
      "kinds": [
       "legislative-history"
      ]
@@ -9789,6 +9791,17 @@
    "lodging": [
     {
      "kind": "described",
+     "code": "/us/usc/t20/s1201...1201b",
+     "citation": "20 U.S.C. § 1201...1201b",
+     "note": {
+      "id": "idc057d349-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "A prior section 1201, Pub. L. 89–750, title III, § 302, Nov. 3, 1966, 80 Stat. 1216; Pub. L. 91–230, title III, § 301, Apr. 13, 1970, 84 Stat. 159; Pub. L. 95–561, title XIII, § 1301, Nov. 1, 1978, 92 Stat. 2356; Pub. L. 98–511, title I, § 101, Oct. 19, 1984, 98 Stat. 2366, related to Congressional declaration of purpose of chapter, prior to the general amendment of this chapter by Pub. L. 100–297"
+    },
+    {
+     "kind": "described",
      "code": "/us/usc/t20/s1201 to 1201b",
      "citation": "20 U.S.C. § 1201 to 1201b",
      "note": {
@@ -9874,6 +9887,17 @@
    "lodging": [
     {
      "kind": "referenced",
+     "code": "/us/usc/t20/s631...647",
+     "citation": "20 U.S.C. § 631...647",
+     "note": {
+      "id": "idbf0784f9-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 644, act Sept. 23, 1950, ch. 995, § 14, as added Aug. 12, 1958, Pub. L. 85–620, title I, § 101, 72 Stat. 555; amended Oct. 3, 1961, Pub. L. 87–344, title I, § 101(b), 75 Stat. 759; Dec. 18, 1963, Pub. L. 88–210, title III, § 301(b), formerly § 31(b), 77 Stat. 419, renumbered Oct. 16, 1968, Pub. L. 90–576, title I, § 101(a)(1), 82 Stat. 1064; Oct. 16, 1964, Pub. L. 88–665, title XI, § 1101("
+    },
+    {
+     "kind": "referenced",
      "code": "/us/usc/t20/s631 to 647",
      "citation": "20 U.S.C. § 631 to 647",
      "note": {
@@ -9924,6 +9948,17 @@
    },
    "compiled": null,
    "lodging": [
+    {
+     "kind": "referenced",
+     "code": "/us/usc/t20/s631...647",
+     "citation": "20 U.S.C. § 631...647",
+     "note": {
+      "id": "idbf0784fb-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 646, act Sept. 23, 1950, ch. 995, § 16, as added Nov. 1, 1965, Pub. L. 89–313, § 1, 79 Stat. 1158; amended Jan. 2, 1968, Pub. L. 90–247, title II, § 217, 81 Stat. 810; Oct. 21, 1968, Pub. L. 90–608, ch. IV, § 402, 82 Stat. 1194; Apr. 13, 1970, Pub. L. 91–230, title II, § 201(c), 84 Stat. 154; Dec. 31, 1970, Pub. L. 91–606, title III, § 301(f), 84 Stat. 1759; 1973 Reorg. Plan No. 1, §§ 1, 3"
+    },
     {
      "kind": "referenced",
      "code": "/us/usc/t20/s631 to 647",
@@ -10174,7 +10209,19 @@
     "kind": "as_enacted"
    },
    "compiled": null,
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "referenced",
+     "code": "/us/usc/t20/s1141",
+     "citation": "20 U.S.C. § 1141",
+     "note": {
+      "id": "id88a14901-4e86-11ef-8795-d6c340cedfe7",
+      "heading": "Prior Provisions"
+     },
+     "basis": "statement",
+     "excerpt": "A prior section 1141, Pub. L. 89–329, title XII, § 1201, formerly title VIII, § 801, Nov. 8, 1965, 79 Stat. 1269; renumbered title XII, § 1201, and amended Pub. L. 90–575, title II, §§ 251, 293, 294, Oct. 16, 1968, 82 Stat. 1042, 1050, 1051; Pub. L. 91–230, title VIII, § 806(b), Apr. 13, 1970, 84 Stat. 192; Pub. L. 92–318, title I, § 131(d)(1), June 23, 1972, 86 Stat. 260; Pub. L. 94–482, title I,"
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -10219,6 +10266,17 @@
    },
    "compiled": null,
    "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t20/s1601...1619",
+     "citation": "20 U.S.C. § 1601...1619",
+     "note": {
+      "id": "idc082b38a-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 1601, Pub. L. 92–318, title VII, § 702, June 23, 1972, 86 Stat. 354, related to Congressional findings and purpose with respect to this chapter."
+    },
     {
      "kind": "described",
      "code": "/us/usc/t20/s1601 to 1619",
@@ -10276,6 +10334,17 @@
    },
    "compiled": null,
    "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t20/s1601...1619",
+     "citation": "20 U.S.C. § 1601...1619",
+     "note": {
+      "id": "idc082b38b-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 1602, Pub. L. 92–318, title VII, § 703, June 23, 1972, 86 Stat. 354, related to policy of the United States with respect to application of certain provisions of Federal laws."
+    },
     {
      "kind": "described",
      "code": "/us/usc/t20/s1601 to 1619",
@@ -10533,7 +10602,19 @@
     "kind": "as_enacted"
    },
    "compiled": null,
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t20/s1901",
+     "citation": "20 U.S.C. § 1901",
+     "note": {
+      "id": "idc0876dfa-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section, Pub. L. 93–380, title VII, § 701, Aug. 21, 1974, 88 Stat. 588, set forth statement of purpose for provisions respecting national reading improvement program."
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -10580,6 +10661,17 @@
    },
    "compiled": null,
    "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t20/s1941...1944",
+     "citation": "20 U.S.C. § 1941...1944",
+     "note": {
+      "id": "idc0876e06-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 1941, Pub. L. 93–380, title VII, § 711, Aug. 21, 1974, 88 Stat. 591, set forth provisions respecting statement of purpose for State reading improvement programs."
+    },
     {
      "kind": "described",
      "code": "/us/usc/t20/s1941 to 1944",
@@ -10637,7 +10729,20 @@
     "kind": "as_enacted"
    },
    "compiled": null,
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "set-out",
+     "code": "/us/usc/t20/s1223",
+     "citation": "20 U.S.C. § 1223",
+     "note": {
+      "id": "idc05c8e2c-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": "National Policy With Respect to Advance Funding of Education Programs"
+     },
+     "basis": "statement",
+     "origin": "/us/pl/93/380/tVIII/s802",
+     "similarity": 0.916
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -10739,6 +10844,17 @@
    "lodging": [
     {
      "kind": "referenced",
+     "code": "/us/usc/t20/s1241...1244",
+     "citation": "20 U.S.C. § 1241...1244",
+     "note": {
+      "id": "idc0687499-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": "Codification"
+     },
+     "basis": "statement",
+     "excerpt": "Section 1241, Pub. L. 88–210, title I, § 101, as added Pub. L. 90–576, title I, § 101(b), Oct. 16, 1968, 82 Stat. 1064, set forth Congressional declaration of purpose for vocational education assistance by Federal government. Section 1242, Pub. L. 88–210, title I, § 102, as added Pub. L. 90–576, title I, § 101(b), Oct. 16, 1968, 82 Stat. 1064; amended Pub. L. 91–230, title VII, § 701, Apr. 13, 197"
+    },
+    {
+     "kind": "referenced",
      "code": "/us/usc/t20/s1241 to 1244",
      "citation": "20 U.S.C. § 1241 to 1244",
      "note": {
@@ -10750,6 +10866,17 @@
     },
     {
      "kind": "referenced",
+     "code": "/us/usc/t20/s1247...1393f",
+     "citation": "20 U.S.C. § 1247...1393f",
+     "note": {
+      "id": "idc06874a0-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": "Codification"
+     },
+     "basis": "statement",
+     "excerpt": "Section 1247, Pub. L. 88–210, title I, § 107, as added Pub. L. 90–576, title I, § 101(b), Oct. 16, 1968, 82 Stat. 1069, set forth limitations on payments for vocational education assistance. Section 1248, Pub. L. 88–210, title I, § 108, as added Pub. L. 90–576, title I, § 101(b), Oct. 16, 1968, 82 Stat. 1069; amended Pub. L. 92–318, title II, § 202, June 23, 1972, 86 Stat. 325; Pub. L. 93–380, tit"
+    },
+    {
+     "kind": "referenced",
      "code": "/us/usc/t20/s1247 to 1393f",
      "citation": "20 U.S.C. § 1247 to 1393f",
      "note": {
@@ -10758,6 +10885,17 @@
      },
      "basis": "statement",
      "excerpt": "Section 1247, Pub. L. 88–210, title I, § 107, as added Pub. L. 90–576, title I, § 101(b), Oct. 16, 1968, 82 Stat. 1069, set forth limitations on payments for vocational education assistance. Section 1248, Pub. L. 88–210, title I, § 108, as added Pub. L. 90–576, title I, § 101(b), Oct. 16, 1968, 82 Stat. 1069; amended Pub. L. 92–318, title II, § 202, June 23, 1972, 86 Stat. 325; Pub. L. 93–380, tit"
+    },
+    {
+     "kind": "referenced",
+     "code": "/us/usc/t20/s351...351g",
+     "citation": "20 U.S.C. § 351...351g",
+     "note": {
+      "id": "idbf02ca13-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 351d, act June 19, 1956, ch. 407, § 6, as added Dec. 30, 1970, Pub. L. 91–600, § 2(b), 84 Stat. 1663; amended May 3, 1973, Pub. L. 93–29, title VIII, § 801(c), 87 Stat. 59; Aug. 21, 1974, Pub. L. 93–380, title VIII, § 841(b), 88 Stat. 609; Oct. 17, 1984, Pub. L. 98–480, title I, §§ 103(b), 106, 98 Stat. 2237, 2239; Nov. 22, 1985, Pub. L. 99–159, title III, § 302(b), 99 Stat. 903; Mar. 15, "
     },
     {
      "kind": "referenced",
@@ -11526,7 +11664,19 @@
     "kind": "as_enacted"
    },
    "compiled": null,
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "referenced",
+     "code": "/us/usc/t29/s724",
+     "citation": "29 U.S.C. § 724",
+     "note": {
+      "id": "id87beb520-7057-11eb-b79d-b5a8168d24c1",
+      "heading": "Prior Provisions"
+     },
+     "basis": "statement",
+     "excerpt": "A prior section 724, Pub. L. 93–112, title I, § 104, Sept. 26, 1973, 87 Stat. 370; Pub. L. 95–602, title I, § 122(b)(1), Nov. 6, 1978, 92 Stat. 2987; Pub. L. 99–506, title II, § 205, Oct. 21, 1986, 100 Stat. 1817; Pub. L. 102–569, title I, § 125, Oct. 29, 1992, 106 Stat. 4381, related to non-Federal share for construction, prior to the general amendment of this subchapter by Pub. L. 105–220."
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -11564,7 +11714,19 @@
     "kind": "as_enacted"
    },
    "compiled": null,
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "referenced",
+     "code": "/us/usc/t29/s771",
+     "citation": "29 U.S.C. § 771",
+     "note": {
+      "id": "id87cd0d0d-7057-11eb-b79d-b5a8168d24c1",
+      "heading": "Prior Provisions"
+     },
+     "basis": "statement",
+     "excerpt": "A prior section 771, Pub. L. 93–112, title III, § 301, Sept. 26, 1973, 87 Stat. 377; Pub. L. 93–516, title I, § 104, Dec. 7, 1974, 88 Stat. 1618; Pub. L. 93–651, title I, § 104, Nov. 21, 1974, 89 Stat. 2–4; Pub. L. 94–230, §§ 4, 11(b)(7), Mar. 15, 1976, 90 Stat. 211, 213; Pub. L. 94–273, § 3(18), Apr. 21, 1976, 90 Stat. 377; Pub. L. 95–602, title I, §§ 112(a), 122(c)(2), Nov. 6, 1978, 92 Stat. 296"
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -11949,10 +12111,10 @@
    }
   },
   {
-   "identifier": "/us/pl/102/166/tI/s105",
-   "olrc": "/us/pl/102/166/s105",
+   "identifier": "/us/pl/102/166/tI/s105/b",
+   "olrc": "/us/pl/102/166/s105/b",
    "law": "/us/pl/102/166",
-   "citation": "Pub. L. 102-166, title I, § 105",
+   "citation": "Pub. L. 102-166, title I, § 105(b)",
    "stat": "105 Stat. 1074",
    "pdf": "https://www.govinfo.gov/link/statute/105/1074",
    "enacted": "1991-11-21",
@@ -11994,7 +12156,20 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/102/166/tI/s105",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "set-out",
+     "code": "/us/usc/t42/s1981",
+     "citation": "42 U.S.C. § 1981",
+     "note": {
+      "id": "idfdca6402-56c8-11ec-9566-911c4a08b7c9",
+      "heading": "Legislative History for 1991 Amendment"
+     },
+     "basis": "statement",
+     "origin": "/us/pl/102/166/tI/s105/b",
+     "similarity": 0.217
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -12107,7 +12282,15 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/102/166/tIII/s301",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "codified",
+     "code": "/us/usc/t42/s2000e–16a",
+     "citation": "42 U.S.C. § 2000e–16a",
+     "basis": "statement",
+     "note": null
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -12326,7 +12509,15 @@
     "kind": "as_enacted"
    },
    "compiled": null,
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "codified",
+     "code": "/us/usc/t2/s1831",
+     "citation": "2 U.S.C. § 1831",
+     "basis": "statement",
+     "note": null
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -12576,6 +12767,17 @@
    },
    "compiled": null,
    "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t20/s9001...9009",
+     "citation": "20 U.S.C. § 9001...9009",
+     "note": {
+      "id": "idc1358954-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 9001, Pub. L. 103–382, title IV, § 402, Oct. 20, 1994, 108 Stat. 4029; Pub. L. 105–244, title I, § 102(a)(6)(L), Oct. 7, 1998, 112 Stat. 1619; Pub. L. 107–110, title X, § 1076(r), Jan. 8, 2002, 115 Stat. 2092, set forth findings and purpose and defined terms."
+    },
     {
      "kind": "described",
      "code": "/us/usc/t20/s9001 to 9009",
@@ -13224,7 +13426,19 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/105/220/tI/stB/s106",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "described",
+     "code": "/us/usc/t29/s2811",
+     "citation": "29 U.S.C. § 2811",
+     "note": {
+      "id": "id88a878ed-7057-11eb-b79d-b5a8168d24c1",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section, Pub. L. 105–220, title I, § 106, Aug. 7, 1998, 112 Stat. 945, stated purpose of this subchapter."
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -13282,6 +13496,17 @@
      "citation": "29 U.S.C. § 2881",
      "basis": "statement",
      "note": null
+    },
+    {
+     "kind": "described",
+     "code": "/us/usc/t29/s2881...2883",
+     "citation": "29 U.S.C. § 2881...2883",
+     "note": {
+      "id": "id88a87923-7057-11eb-b79d-b5a8168d24c1",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 2881, Pub. L. 105–220, title I, § 141, Aug. 7, 1998, 112 Stat. 1006, stated purposes of Job Corps program. See section 3191 of this title."
     }
    ],
    "review": {
@@ -13341,6 +13566,17 @@
      "citation": "20 U.S.C. § 9201",
      "basis": "statement",
      "note": null
+    },
+    {
+     "kind": "described",
+     "code": "/us/usc/t20/s9201...9204",
+     "citation": "20 U.S.C. § 9201...9204",
+     "note": {
+      "id": "idc13cb49a-2d05-11ec-8b4a-f9e3955cf8cf",
+      "heading": ""
+     },
+     "basis": "statement",
+     "excerpt": "Section 9201, Pub. L. 105–220, title II, § 202, Aug. 7, 1998, 112 Stat. 1059, related to the purpose of this subchapter."
     }
    ],
    "review": {
@@ -13876,7 +14112,20 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/113/235/dB/tVII/s702",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "set-out",
+     "code": "/us/usc/t15/s278s",
+     "citation": "15 U.S.C. § 278s",
+     "note": {
+      "id": "id628d927b-2930-11f1-81d6-d28d77c82ce6",
+      "heading": "Findings"
+     },
+     "basis": "statement",
+     "origin": "/us/pl/113/235/dB/tVII/s702",
+     "similarity": 0.995
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -14326,7 +14575,20 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/117/103/dI/tII/s202",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "set-out",
+     "code": "/us/usc/t15/s2090",
+     "citation": "15 U.S.C. § 2090",
+     "note": {
+      "id": "idb05bc202-ac5f-11f1-a0c4-851e7201c505",
+      "heading": "Findings and Sense of Congress"
+     },
+     "basis": "statement",
+     "origin": "/us/pl/117/103/dQ/tII/s202",
+     "similarity": 0.983
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -14381,7 +14643,20 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/117/103/dP/tIII/stA/s302",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "set-out",
+     "code": "/us/usc/t21/s2001",
+     "citation": "21 U.S.C. § 2001",
+     "note": {
+      "id": "id0de67023-66fd-11f0-b5e6-b887b5797a43",
+      "heading": "Findings"
+     },
+     "basis": "statement",
+     "origin": "/us/pl/117/103/dQ/tIII/s302",
+     "similarity": 0.997
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -15172,7 +15447,20 @@
     "kind": "as_enacted"
    },
    "compiled": "https://statutes.linkedlegislation.org/us/sComp/117/103/dI/tII/s202",
-   "lodging": [],
+   "lodging": [
+    {
+     "kind": "set-out",
+     "code": "/us/usc/t51/s20145",
+     "citation": "51 U.S.C. § 20145",
+     "note": {
+      "id": "idebd9beef-3a70-11f1-9081-fe88c1712d53",
+      "heading": "Findings"
+     },
+     "basis": "statement",
+     "origin": "/us/pl/117/103/dHH/tII/s202",
+     "similarity": 0.995
+    }
+   ],
    "review": {
     "status": "unreviewed"
    }
@@ -15805,7 +16093,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d",
    "section": "/us/usc/t42/s2000d",
    "title": "VI",
@@ -15883,7 +16171,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–1",
    "section": "/us/usc/t42/s2000d–1",
    "title": "VI",
@@ -15961,7 +16249,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–2",
    "section": "/us/usc/t42/s2000d–2",
    "title": "VI",
@@ -16039,7 +16327,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–3",
    "section": "/us/usc/t42/s2000d–3",
    "title": "VI",
@@ -16117,7 +16405,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–4",
    "section": "/us/usc/t42/s2000d–4",
    "title": "VI",
@@ -16223,7 +16511,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–4a",
    "section": "/us/usc/t42/s2000d–4a",
    "title": "VI",
@@ -16315,7 +16603,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–5",
    "section": "/us/usc/t42/s2000d–5",
    "title": "VI",
@@ -16421,7 +16709,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–6",
    "section": "/us/usc/t42/s2000d–6",
    "title": "VI",
@@ -16607,7 +16895,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000d–7",
    "section": "/us/usc/t42/s2000d–7",
    "title": "VI",
@@ -16685,7 +16973,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -16830,7 +17118,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e/f",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -16937,7 +17225,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e/l",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -16992,7 +17280,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e/m",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -17047,7 +17335,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e/n",
    "section": "/us/usc/t42/s2000e",
    "title": "VII",
@@ -17128,7 +17416,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–1",
    "section": "/us/usc/t42/s2000e–1",
    "title": "VII",
@@ -17142,7 +17430,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–1",
    "section": "/us/usc/t42/s2000e–1",
    "title": "VII",
@@ -17246,7 +17534,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–2",
    "section": "/us/usc/t42/s2000e–2",
    "title": "VII",
@@ -17443,7 +17731,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–2/k",
    "section": "/us/usc/t42/s2000e–2",
    "title": "VII",
@@ -17498,7 +17786,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–2/l",
    "section": "/us/usc/t42/s2000e–2",
    "title": "VII",
@@ -17553,7 +17841,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–2/m",
    "section": "/us/usc/t42/s2000e–2",
    "title": "VII",
@@ -17608,7 +17896,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–2/n",
    "section": "/us/usc/t42/s2000e–2",
    "title": "VII",
@@ -17661,7 +17949,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–3",
    "section": "/us/usc/t42/s2000e–3",
    "title": "VII",
@@ -17752,7 +18040,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–4",
    "section": "/us/usc/t42/s2000e–4",
    "title": "VII",
@@ -17923,7 +18211,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–4/h",
    "section": "/us/usc/t42/s2000e–4",
    "title": "VII",
@@ -17978,7 +18266,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–4/j",
    "section": "/us/usc/t42/s2000e–4",
    "title": "VII",
@@ -18044,7 +18332,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–5",
    "section": "/us/usc/t42/s2000e–5",
    "title": "VII",
@@ -18176,7 +18464,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–5/e",
    "section": "/us/usc/t42/s2000e–5",
    "title": "VII",
@@ -18271,7 +18559,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–5/g",
    "section": "/us/usc/t42/s2000e–5",
    "title": "VII",
@@ -18365,7 +18653,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–5/k",
    "section": "/us/usc/t42/s2000e–5",
    "title": "VII",
@@ -18405,7 +18693,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–6",
    "section": "/us/usc/t42/s2000e–6",
    "title": "VII",
@@ -18535,7 +18823,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–7",
    "section": "/us/usc/t42/s2000e–7",
    "title": "VII",
@@ -18600,7 +18888,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–8",
    "section": "/us/usc/t42/s2000e–8",
    "title": "VII",
@@ -18730,7 +19018,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–9",
    "section": "/us/usc/t42/s2000e–9",
    "title": "VII",
@@ -18795,7 +19083,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–10",
    "section": "/us/usc/t42/s2000e–10",
    "title": "VII",
@@ -18886,7 +19174,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–11",
    "section": "/us/usc/t42/s2000e–11",
    "title": "VII",
@@ -18951,7 +19239,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–12",
    "section": "/us/usc/t42/s2000e–12",
    "title": "VII",
@@ -19042,7 +19330,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–13",
    "section": "/us/usc/t42/s2000e–13",
    "title": "VII",
@@ -19107,7 +19395,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–14",
    "section": "/us/usc/t42/s2000e–14",
    "title": "VII",
@@ -19172,7 +19460,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–15",
    "section": "/us/usc/t42/s2000e–15",
    "title": "VII",
@@ -19237,7 +19525,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16",
    "section": "/us/usc/t42/s2000e–16",
    "title": "VII",
@@ -19357,7 +19645,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16/c",
    "section": "/us/usc/t42/s2000e–16",
    "title": "VII",
@@ -19412,7 +19700,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16/d",
    "section": "/us/usc/t42/s2000e–16",
    "title": "VII",
@@ -19507,7 +19795,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16a",
    "section": "/us/usc/t42/s2000e–16a",
    "title": "VII",
@@ -19521,7 +19809,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16a",
    "section": "/us/usc/t42/s2000e–16a",
    "title": "VII",
@@ -19643,7 +19931,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16a/a",
    "section": "/us/usc/t42/s2000e–16a",
    "title": "VII",
@@ -19726,7 +20014,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16a/b",
    "section": "/us/usc/t42/s2000e–16a",
    "title": "VII",
@@ -19809,7 +20097,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16a/c",
    "section": "/us/usc/t42/s2000e–16a",
    "title": "VII",
@@ -19905,7 +20193,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16b",
    "section": "/us/usc/t42/s2000e–16b",
    "title": "VII",
@@ -19919,7 +20207,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16b",
    "section": "/us/usc/t42/s2000e–16b",
    "title": "VII",
@@ -20027,7 +20315,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16b/a",
    "section": "/us/usc/t42/s2000e–16b",
    "title": "VII",
@@ -20110,7 +20398,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16b/b",
    "section": "/us/usc/t42/s2000e–16b",
    "title": "VII",
@@ -20206,7 +20494,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20220,7 +20508,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20328,7 +20616,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c/a",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20411,7 +20699,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c/b",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20494,7 +20782,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c/c",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20577,7 +20865,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c/d",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20660,7 +20948,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–16c/e",
    "section": "/us/usc/t42/s2000e–16c",
    "title": "VII",
@@ -20741,7 +21029,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s2000e–17",
    "section": "/us/usc/t42/s2000e–17",
    "title": "VII",
@@ -20821,7 +21109,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s1981a",
    "section": "/us/usc/t42/s1981a",
    "title": "VII",
@@ -20835,7 +21123,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s1981a",
    "section": "/us/usc/t42/s1981a",
    "title": "VII",
@@ -20915,7 +21203,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s1981a/a",
    "section": "/us/usc/t42/s1981a",
    "title": "VII",
@@ -20970,7 +21258,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s1981a/b",
    "section": "/us/usc/t42/s1981a",
    "title": "VII",
@@ -21025,7 +21313,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s1981a/c",
    "section": "/us/usc/t42/s1981a",
    "title": "VII",
@@ -21080,7 +21368,7 @@
    }
   },
   {
-   "statement": "/us/pl/102/166/tI/s105",
+   "statement": "/us/pl/102/166/tI/s105/b",
    "passage": "/us/usc/t42/s1981a/d",
    "section": "/us/usc/t42/s1981a",
    "title": "VII",
@@ -21188,29 +21476,7 @@
   "found": []
  },
  "log": [
-  "Statutes at Large site: section identifier /us/pl/88/352/tVII/s.706 has a stray period",
-  "Code section not served: /us/usc/t20/s1201...1201b",
-  "Code section not served: /us/usc/t20/s631...647",
-  "Code section not served: /us/usc/t20/s631...647",
-  "Code section not served: /us/usc/t20/s1141",
-  "Code section not served: /us/usc/t20/s1601...1619",
-  "Code section not served: /us/usc/t20/s1601...1619",
-  "Code section not served: /us/usc/t20/s1901",
-  "Code section not served: /us/usc/t20/s1941...1944",
-  "Code section not served: /us/usc/t20/s1223",
-  "Code section not served: /us/usc/t20/s1241...1244",
-  "Code section not served: /us/usc/t20/s1247...1393f",
-  "Code section not served: /us/usc/t20/s351...351g",
-  "Code section not served: /us/usc/t29/s724",
-  "Code section not served: /us/usc/t29/s771",
-  "Code section not served: /us/usc/t20/s9001...9009",
-  "Code section not served: /us/usc/t29/s2811",
-  "Code section not served: /us/usc/t29/s2881...2883",
-  "Code section not served: /us/usc/t20/s9201...9204",
-  "Code section not served: /us/usc/t15/s278s",
-  "Code section not served: /us/usc/t15/s2090",
-  "Code section not served: /us/usc/t21/s2001",
-  "Code section not served: /us/usc/t51/s20145"
+  "Statutes at Large site: section identifier /us/pl/88/352/tVII/s.706 has a stray period"
  ],
  "review": {
   "reviewer": null,
