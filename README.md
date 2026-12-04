@@ -25,3 +25,8 @@ python3 -m findings site       # build site/
 python3 -m findings all        # the three in order
 python3 -m unittest discover -s tests -t .
 ```
+
+## GitHub Pages
+
+`.github/workflows/pages.yml` publishes `site/` on every push to `main` that changes it. It
+needs Settings → Pages → Source set to **GitHub Actions** once.
