@@ -33,4 +33,5 @@ jobs:
           git add data site
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "Collect: pipeline run $(date -u +%F)"
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || true
           git push
