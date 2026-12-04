@@ -126,8 +126,6 @@ def _scope(identifier: str, text: str, kinds: list[str], siblings: list[str],
     words = scope_words(text)
     sec = section_id(identifier)
     below_section = sec != identifier
-    if below_section and not section_heading_is_statement and "legislative-history" not in kinds:
-        return sec, "section", "a subsection of an operative section; it speaks for that section"
     anc = ancestors(identifier)
     law = anc[0]
     for w in words:
@@ -135,9 +133,13 @@ def _scope(identifier: str, text: str, kinds: list[str], siblings: list[str],
         if level == "law":
             # "this Act" inside a division is often the division's own Act: say so, keep the law.
             return law, "law", 'the text says "this Act"'
+        if level == "section":
+            return sec, "section", 'the text says "this section"'
         for a in reversed(anc[1:]):
             if unit_kind(segments(a)[-1]) == level:
                 return a, level, f'the text says "this {w}"'
+    if below_section and not section_heading_is_statement and "legislative-history" not in kinds:
+        return sec, "section", "a subsection of an operative section; it speaks for that section"
     pos = siblings.index(sec) if sec in siblings else 99
     if pos >= 3:
         return sec, "section", "no self-reference in the text, and not among the first sections of its unit"

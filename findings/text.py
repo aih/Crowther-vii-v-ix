@@ -111,9 +111,11 @@ def scope_words(text: str) -> list[str]:
     """`this Act`, `this title`, … outside quotations, in order of appearance, deduplicated."""
     masked = mask_quotes(text)
     out = []
-    for m in re.finditer(r"\bthis (Act|title|part|subtitle|division|chapter|subchapter|subpart)\b",
+    for m in re.finditer(r"\bthis (Act|title|part|subtitle|division|chapter|subchapter|subpart|section)\b",
                          masked, re.I):
         w = m[1].lower()
+        if re.search(r"(?:enactment|effective date) of $", masked[max(0, m.start() - 25):m.start()]):
+            continue
         if w not in out:
             out.append(w)
     return out
