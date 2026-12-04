@@ -3,7 +3,8 @@ output (`data/pipeline.json`), writing `data/findings.json`.
 
 review.json:
   reviewer, date, basis          who reviewed, when, against what
-  statements: {id: {status, subject, note, kind?, scope?, scope_level?, lodging?}}
+  statements: {id: {status, subject, note, kind?, scope?, scope_level?, lodging?, text?, stat?,
+                     survival?: {status, by?, note?}, keep_links?: [passage, …]}}
       status: confirmed | corrected | rejected
   links: [{statement, passage, relation, status, note}]
       status: confirmed | rejected | added (added links need relation and level)
@@ -22,6 +23,9 @@ REVIEW = ROOT / "data" / "review.json"
 OUT = ROOT / "data" / "findings.json"
 
 
+OVERRIDES = ("kind", "scope", "scope_level", "lodging", "text", "stat", "survival")
+
+
 def merge() -> dict:
     data = json.loads(PIPELINE.read_text())
     review = json.loads(REVIEW.read_text()) if REVIEW.exists() else {}
@@ -30,8 +34,8 @@ def merge() -> dict:
         r = rs.get(st["identifier"])
         st["review"] = r or {"status": "unreviewed"}
         if r:
-            st["pipeline"] = {k: st[k] for k in ("kind", "scope", "scope_level", "lodging") if k in r}
-            for k in ("kind", "scope", "scope_level", "lodging"):
+            st["pipeline"] = {k: st.get(k) for k in OVERRIDES if k in r and k != "survival"}
+            for k in OVERRIDES:
                 if k in r:
                     st[k] = r[k]
     for added in review.get("added_statements", []):
@@ -48,6 +52,23 @@ def merge() -> dict:
                                   "findable_here": lr.get("findable_here", False)})
         elif key in by_key:
             by_key[key]["review"] = {"status": lr["status"], "note": lr.get("note", "")}
+    # a statement reviewed down to named passages: its other links are rejected
+    keep = {i: set(r["keep_links"]) for i, r in rs.items() if r.get("keep_links")}
+    for l in data["links"]:
+        if l["statement"] in keep and l["passage"] not in keep[l["statement"]] and "review" not in l:
+            l["review"] = {"status": "rejected", "note": "outside the passages this statement concerns"}
+    # a statement that names a title does not reach a section placed in the title's Code unit
+    # but enacted outside the title
+    outside = {x["identifier"] for x in data["sections"] if x.get("part_of_title") is False and not x.get("related")}
+    for l in data["links"]:
+        if l["relation"] in ("names-title", "names-act") and l["section"] in outside and "review" not in l:
+            l["review"] = {"status": "rejected", "note": "this Code section was enacted outside the title"}
+    # a corrected long title is the law's long title
+    for st in data["statements"]:
+        if st["kind"] == "long-title" and "text" in (rs.get(st["identifier"]) or {}):
+            law = data["laws"].get(st["identifier"]) if isinstance(data["laws"], dict) else None
+            if law:
+                law["long_title"] = st["text"]
     rejected = {st["identifier"] for st in data["statements"] if st["review"].get("status") == "rejected"}
     for l in data["links"]:
         l.setdefault("review", {"status": "unreviewed"})

@@ -150,7 +150,8 @@
         <dt>In the Code</dt><dd>${lodging(st)}</dd>
         ${link ? `<dt>Link basis</dt><dd class="basis">${link.via ? "Through " + esc(link.via.citation) + ": " : ""}${esc(link.evidence)}${link.level ? " · level: " + esc(link.level) : ""}</dd>
         <dt>From this section's notes</dt><dd>${(st.lodging || []).some((x) => x.kind === "codified" && x.code === link.section) ? "This statement is the text of this Code section." : link.findable_here ? "Yes, a note under this Code section points to it." : "Reached from the Code sections listed under In the Code."}</dd>` : ""}
-        ${cur ? `<dt>Currency</dt><dd>${cur}</dd>` : ""}
+        ${st.survival ? `<dt>Status today</dt><dd>${esc(st.survival.status)}${st.survival.by ? " (" + esc(st.survival.by) + ")" : ""}${st.survival.note ? ". " + esc(st.survival.note) : ""}</dd>` : ""}
+        ${cur && !st.survival ? `<dt>Currency</dt><dd>${cur}</dd>` : ""}
         <dt>Originals</dt><dd>${links.join(" · ")}</dd>
       </dl>
       ${reviewLine(st.review, "statement")}${link ? reviewLine(link.review, "link") : ""}
@@ -230,6 +231,9 @@
       <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${actName(s) ? ", " + esc(actName(s)) : ""} (${esc((s.enacted || "").slice(0, 4))})${s.review && s.review.subject ? `<br><span class="small meta">${esc(s.review.subject)}</span>` : ""}</li>`).join("")}</ul>
       <p class="small meta">Collected ${esc(date(D.generated))} from the two sites' APIs.${D.review && D.review.reviewer ? " Reviewed by " + esc(D.review.reviewer) + ", " + esc(date(D.review.date)) + "." : ""}</p>`;
   }
+  function viewReport() {
+    return `<p class="noprint"><a class="button" href="report.pdf" download>Download PDF</a></p><div class="report">${window.REPORT_HTML || "<p>The report is in docs/report.md.</p>"}</div>`;
+  }
   function viewStatement(sid) {
     const st = statements.get(sid);
     if (!st) return `<h1>Not found</h1>`;
@@ -297,6 +301,7 @@
     let html;
     if (h.startsWith("#/p/")) html = viewPassage(h.slice(3));
     else if (h.startsWith("#/s/")) html = viewStatement(h.slice(3));
+    else if (h === "#/report") html = viewReport();
     else if (h === "#/statements") html = viewStatements();
     else if (h === "#/laws") html = viewLaws();
     else if (h === "#/method") html = viewMethod();
