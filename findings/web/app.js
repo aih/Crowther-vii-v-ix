@@ -40,7 +40,9 @@
     linksByStatement.get(l.statement).push(l);
   }
   const live = (l) => !["rejected"].includes((l.review || {}).status);
-  const isStatement = (st) => st && !["long-title", "construction"].includes(st.kind);
+  const rejected = (st) => ((st || {}).review || {}).status === "rejected";
+  const isStatement = (st) => st && !rejected(st) && !["long-title", "construction"].includes(st.kind);
+  const linked = (st) => (linksByStatement.get(st.identifier) || []).some(live);
 
   function linksFor(pid) {
     const own = (linksByPassage.get(pid) || []);
@@ -92,6 +94,8 @@
 
   // pieces
   function highlight(text, st) {
+    // the site's text repeats the heading before "Sec. N."; drop that copy
+    if (st.heading && text.toLowerCase().startsWith(st.heading.toLowerCase() + " sec")) text = text.slice(st.heading.length + 1);
     let h = esc(text);
     const phrases = Object.values(st.names || {}).concat(st.formula ? [st.formula] : []);
     for (const ph of phrases) {
@@ -193,12 +197,13 @@
       const c = counts(id);
       return `<tr><td><a href="#/p${enc(id)}">${esc(passages.get(id).citation)}</a></td><td>${esc(why)}</td><td>${c.E}</td><td>${c.A}</td><td>${c.N}</td></tr>`;
     }).join("");
-    const st = D.statements.filter(isStatement);
+    const st = D.statements.filter((x) => isStatement(x) && linked(x))
+      .sort((a, b) => (a.enacted || "").localeCompare(b.enacted || ""));
     return `<h1>Crowther v. Board of Regents, No. 25-183</h1>
       <p>Statements of findings, purposes, policy, the sense of Congress and legislative history that Congress enacted and that bear on Title IX of the Education Amendments of 1972, Title VI of the Civil Rights Act of 1964 and Title VII of that Act. Choose a passage on the left, or one the case turns on below.</p>
       <table><thead><tr><th>Passage</th><th>What it is</th><th>Enacted with</th><th>Amending Acts</th><th>Name the title</th></tr></thead><tbody>${rows}</tbody></table>
       <h2>Statements found</h2>
-      <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${(s.short_titles || [])[0] ? ", " + esc(s.short_titles[0]) : ""} (${esc((s.enacted || "").slice(0, 4))})</li>`).join("")}</ul>
+      <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${(s.short_titles || [])[0] ? ", " + esc(s.short_titles[0]) : ""} (${esc((s.enacted || "").slice(0, 4))})${s.review && s.review.subject ? `<br><span class="small meta">${esc(s.review.subject)}</span>` : ""}</li>`).join("")}</ul>
       <p class="small meta">Data: US Code site ${esc(JSON.stringify(D.usc_status || {}).slice(0, 120))}; collected ${esc(D.generated)}.${D.review && D.review.reviewer ? " Reviewed by " + esc(D.review.reviewer) + ", " + esc(D.review.date) + "." : ""}</p>`;
   }
   function viewStatement(sid) {
@@ -216,12 +221,15 @@
   }
   function viewStatements() {
     const groups = {};
-    for (const st of D.statements) (groups[st.kind] = groups[st.kind] || []).push(st);
-    let html = `<h1>Statements</h1>`;
+    const shown = D.statements.filter((st) => !rejected(st) && linked(st));
+    const rest = D.statements.filter((st) => !shown.includes(st) && st.kind !== "long-title");
+    for (const st of shown) (groups[st.kind] = groups[st.kind] || []).push(st);
+    let html = `<h1>Statements</h1><p>Every statement linked to at least one passage. Statements read and linked to none, or rejected on review, are listed at the end.</p>`;
     for (const k of Object.keys(KIND)) {
       if (!groups[k]) continue;
       html += `<h2>${esc(KIND[k])} (${groups[k].length})</h2><table><thead><tr><th>Provision</th><th>Act</th><th>In the Code</th><th>Passages</th></tr></thead><tbody>${groups[k].map((st) => `<tr><td><a href="#/s${enc(st.identifier)}">${esc(st.citation)}</a></td><td>${esc((st.short_titles || [])[0] || "")} ${esc(st.enacted || "")}</td><td>${esc((st.lodging || []).map((x) => x.kind + " " + x.citation).join("; ") || (k === "long-title" ? "" : "Statutes at Large only"))}</td><td>${new Set((linksByStatement.get(st.identifier) || []).filter(live).map((l) => l.passage)).size}</td></tr>`).join("")}</tbody></table>`;
     }
+    html += `<details><summary>Read, not linked to any passage, or rejected (${rest.length})</summary><ul>${rest.map((st) => `<li><a href="#/s${enc(st.identifier)}">${esc(st.citation)}</a> — ${esc(KIND[st.kind] || st.kind)}: ${esc(st.heading)}${rejected(st) ? " <b>(rejected: " + esc(st.review.note || "") + ")</b>" : ""}</li>`).join("")}</ul></details>`;
     return html;
   }
   function viewLaws() {

@@ -1,0 +1,807 @@
+{
+ "reviewer": "Claude (Opus 5.5), checked against the Statutes at Large site's text and the US Code site's notes; not yet reviewed by a person",
+ "date": "2026-12-03",
+ "basis": "each confirmed statement's text read in full; each rejected link with its reason",
+ "statements": {
+  "/us/pl/100/259/s2": {
+   "status": "confirmed",
+   "subject": "Supreme Court decisions (Grove City College v. Bell) that narrowed institution-wide coverage of Title IX, section 504, the Age Discrimination Act and Title VI; restoring the prior executive-branch interpretation",
+   "note": "Set out under 20 U.S.C. 1687 only. Title VI's counterpart definition, 42 U.S.C. 2000d-4a, carries notes pointing to §§ 7 and 8 of this Act but not to § 2."
+  },
+  "/us/pl/100/259/s7": {
+   "status": "confirmed",
+   "subject": "Coverage not extended to ultimate beneficiaries"
+  },
+  "/us/pl/102/166/s2": {
+   "status": "confirmed",
+   "subject": "Remedies for workplace harassment and intentional discrimination; Wards Cove; protections against employment discrimination",
+   "note": "Set out under 42 U.S.C. 1981, not under any Title VII section. The Statutes at Large site's text reads \"Atono\" (OCR); the Code note reads \"Atonio\"."
+  },
+  "/us/pl/102/166/s3": {
+   "status": "confirmed",
+   "subject": "Remedies for intentional discrimination; codifying business necessity and job relatedness (Griggs); disparate impact under Title VII; responding to recent Supreme Court decisions",
+   "note": "Set out under 42 U.S.C. 1981."
+  },
+  "/us/pl/102/166/tI/s105/b": {
+   "status": "confirmed",
+   "subject": "Restricts the legislative history that may be used to construe the Act's provisions relating to Wards Cove (business necessity, cumulation, alternative business practice), that is, 42 U.S.C. 2000e-2(k)",
+   "note": "Its scope is the Act, but its subject is the Wards Cove provisions; links to other passages are rejected below."
+  },
+  "/us/pl/102/166/tIII/s301/b": {
+   "status": "confirmed",
+   "subject": "Procedures protecting Senate and other government employees from discrimination (Government Employee Rights Act of 1991)"
+  },
+  "/us/pl/102/166/tIII/s318": {
+   "status": "confirmed",
+   "subject": "Sense of the Senate that comparable rights should reach other instrumentalities of Congress"
+  },
+  "/us/pl/111/2/s2": {
+   "status": "confirmed",
+   "subject": "Ledbetter v. Goodyear; the time for challenging discriminatory compensation decisions"
+  },
+  "/us/pl/91/230/s2": {
+   "status": "confirmed",
+   "subject": "Uniform national application of Title VI desegregation guidelines, de jure and de facto",
+   "note": "Codified in the Code's text as 42 U.S.C. 2000d-6, a section OLRC placed in Title VI's subchapter; it is not a section of Title VI as enacted."
+  },
+  "/us/pl/92/318/tVII/s703": {
+   "status": "confirmed",
+   "subject": "Uniform application of desegregation guidelines under the Emergency School Aid Act (subsection (a)) and under Title VI (subsection (b))",
+   "note": "In the same Act as Title IX (title VII of Pub. L. 92-318), and speaks to Title VI, not Title IX. The Statutes at Large site's text reads \"lie applied\" (OCR for \"be applied\")."
+  },
+  "/us/pl/92/318/tIX/s907": {
+   "status": "confirmed",
+   "subject": "Separate living facilities for the different sexes"
+  },
+  "/us/pl/103/317/tVI/s610/a": {
+   "status": "confirmed",
+   "subject": "EEOC's proposed guidelines on religious harassment under Title VII (58 Fed. Reg., Oct. 1, 1993)",
+   "note": "Appropriations Act findings; not in the Code."
+  },
+  "/us/pl/103/305/tV/s526": {
+   "status": "confirmed",
+   "subject": "Sense of the Senate on EEOC's proposed guidelines on religious harassment under Title VII",
+   "note": "Senate findings and sense; found by the corpus search; not in the Code."
+  },
+  "/us/pl/118/88/s2": {
+   "status": "confirmed",
+   "subject": "Commemorative findings (Billie Jean King Congressional Gold Medal) that describe Title IX in passing",
+   "note": "Describes Title IX as \"a law that mandates equal funding for women's and men's sports programs\"; a characterization by a later Congress, not a statement about the provision's purpose."
+  },
+  "/us/pl/111/284/s2": {
+   "status": "confirmed",
+   "subject": "Commemorative findings (Ted Stevens) that mention Title IX in passing"
+  },
+  "/us/pl/117/111/s1": {
+   "status": "confirmed",
+   "subject": "Commemorative findings (Sandra Day O'Connor and Ruth Bader Ginsburg Congressional Gold Medal) that mention Title VII in passing (Ledbetter)"
+  },
+  "/us/pl/109/136/s2": {
+   "status": "confirmed",
+   "subject": "Findings supporting an exemption from Title VI (and Title VIII of the 1968 Act) for an Indian housing preference"
+  },
+  "/us/pl/96/88/tI/s102": {
+   "status": "rejected",
+   "subject": "Purposes of the Department of Education Organization Act",
+   "note": "The Act amended these sections only to transfer functions to the new Department; its purposes do not address Title IX or Title VI."
+  },
+  "/us/pl/103/283/tIII/s308/a": {
+   "status": "rejected",
+   "subject": "Buy-American sense of Congress in an appropriations Act",
+   "note": "Unrelated to Title VII; linked only because the Act amended 42 U.S.C. 2000e-16a."
+  },
+  "/us/pl/103/283/tIII/s312/b": {
+   "status": "rejected",
+   "subject": "Architect of the Capitol personnel system",
+   "note": "Names the Civil Rights Act of 1964 only in passing."
+  },
+  "/us/pl/109/435/tIII/s302/c": {
+   "status": "rejected",
+   "subject": "Postal Service plan",
+   "note": "Unrelated to Title VII; linked only because the Act amended 42 U.S.C. 2000e-16."
+  },
+  "/us/pl/88/352": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/89/554": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/89/601": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/89/750": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/90/247": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/91/230": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/92/261": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/92/318": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/93/380": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/93/568": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/93/608": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/94/273": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/94/482": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/95/251": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/95/454": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/95/555": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/95/598": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/96/88": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/96/191": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/97/241": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/99/506": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/99/514": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/100/259": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/102/166": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/102/411": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/103/283": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/103/317": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/103/382": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/104/1": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/104/66": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/105/220": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/107/110": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/107/255": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/108/271": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/109/435": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/111/2": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/112/55": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/113/235": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/114/95": {
+   "status": "confirmed",
+   "subject": "Long title"
+  },
+  "/us/pl/117/103": {
+   "status": "confirmed",
+   "subject": "Long title"
+  }
+ },
+ "links": [
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–1",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–2",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–3",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–4",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–4a",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–5",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–6",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000d–7",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e/f",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e/l",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e/m",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e/n",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–1",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–1",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–2",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–2/k",
+   "relation": "enacted-with",
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–2/l",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–2/m",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–2/n",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–3",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–4",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–4/h",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–4/j",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–5",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–5/e",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–5/g",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–5/k",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–6",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–7",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–8",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–9",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–10",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–11",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–12",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–13",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–14",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–15",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16/c",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16/d",
+   "relation": "amending-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16a",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16a/a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16a/b",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16a/c",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16b",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16b",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16b/a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16b/b",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c/a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c/b",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c/c",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c/d",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–16c/e",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s2000e–17",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s1981a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s1981a",
+   "relation": "names-act",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s1981a/a",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s1981a/b",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s1981a/c",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  },
+  {
+   "statement": "/us/pl/102/166/tI/s105/b",
+   "passage": "/us/usc/t42/s1981a/d",
+   "relation": "enacted-with",
+   "status": "rejected",
+   "note": "The directive's subject is the Wards Cove provisions, 42 U.S.C. 2000e-2(k)."
+  }
+ ],
+ "comparison": [
+  {
+   "item": "Civil Rights Restoration Act of 1987 § 2 findings (Title IX and Title VI)",
+   "human": "Found in the notes to 20 U.S.C. 1687 (\"Findings of Congress\"). A reader starting from Title VI (42 U.S.C. 2000d-4a) sees notes pointing to §§ 7 and 8 of the Act, not to § 2, and would have to know to look in Title 20.",
+   "pipeline": "Found: the Act enacted 20 U.S.C. 1687 and 42 U.S.C. 2000d-4a; the text names Title IX and Title VI; lodging from the citation index. Records that only 1687's notes point to it.",
+   "cause": "none"
+  },
+  {
+   "item": "Civil Rights Act of 1991 §§ 2, 3 findings and purposes (Title VII)",
+   "human": "Found under 42 U.S.C. 1981 (\"Congressional Findings\", \"Purposes of 1991 Amendment\"), a section outside Title VII. From a Title VII section a reader sees only \"Effective Date of 1991 Amendment\" notes pointing to § 402 under 1981.",
+   "pipeline": "Found through the amendment notes (\"Subsec. (k). Pub. L. 102-166, § 105(a), added subsec. (k).\") and the Act's table of contents; lodging from the citation index.",
+   "cause": "none"
+  },
+  {
+   "item": "Civil Rights Act of 1991 § 105(b), exclusive legislative history for the Wards Cove provisions",
+   "human": "Found under 42 U.S.C. 1981 (\"Legislative History for 1991 Amendment\").",
+   "pipeline": "Missed on the first run: § 105(a) quotes the new subsection (k) with an opening quotation mark on each paragraph and one closing mark, and the quotation masking treated the rest of the section, (b) included, as quoted. Fixed; found on the second run.",
+   "cause": "detection"
+  },
+  {
+   "item": "Lilly Ledbetter Fair Pay Act of 2009 § 2 findings",
+   "human": "Found under 42 U.S.C. 2000e-5 (\"Findings\").",
+   "pipeline": "Found.",
+   "cause": "none"
+  },
+  {
+   "item": "Pub. L. 91-230 § 2, policy on Title VI desegregation guidelines",
+   "human": "Visible in the Code's text as 42 U.S.C. 2000d-6, \"Policy of United States as to application of nondiscrimination provisions\".",
+   "pipeline": "Found; records that the section is placed in Title VI's subchapter but is not part of Title VI as enacted.",
+   "cause": "none"
+  },
+  {
+   "item": "Pub. L. 92-318 § 703(b), policy naming Title VI, in the Act that enacted Title IX",
+   "human": "Not found from the Title IX or Title VI sections; the Code describes title VII of Pub. L. 92-318 only in a note under the repealed 20 U.S.C. 1601-1619.",
+   "pipeline": "Found: read as part of the enacting law, linked because its text names Title VI.",
+   "cause": "pipeline only"
+  },
+  {
+   "item": "Glass Ceiling Act of 1991 (title II of Pub. L. 102-166) § 202 findings and purpose",
+   "human": "The note \"Glass Ceiling\" under 42 U.S.C. 2000e summarizes the title; the findings' text is not in the Code.",
+   "pipeline": "Found and lodged as described in that note (through the enclosing title). Not linked to any Title VII passage: title II amended no Title VII section.",
+   "cause": "none"
+  },
+  {
+   "item": "Religious-harassment findings naming Title VII: Pub. L. 103-317 § 610(a) and Pub. L. 103-305 § 526",
+   "human": "Not found: neither is in the Code.",
+   "pipeline": "Found: § 610 because the Act is noted under a Title VII section; § 526 by the corpus search.",
+   "cause": "pipeline only"
+  },
+  {
+   "item": "Commemorative findings naming Title IX or Title VII (Billie Jean King, Ted Stevens, O'Connor and Ginsburg medals)",
+   "human": "Not found.",
+   "pipeline": "Found by the corpus search.",
+   "cause": "pipeline only"
+  },
+  {
+   "item": "Pub. L. 109-136 § 2, findings for an exemption from Title VI",
+   "human": "Not found from Title VI; set out under 25 U.S.C. 4101.",
+   "pipeline": "Found by the corpus search.",
+   "cause": "pipeline only"
+  },
+  {
+   "item": "Unrelated statements in amending Acts (Department of Education Organization Act § 102; Pub. L. 103-283 §§ 308(a), 312(b); Pub. L. 109-435 § 302(c))",
+   "human": "Not candidates.",
+   "pipeline": "Linked by rule (an amending Act's statement whose scope includes the amendment, or a bare mention of the 1964 Act); rejected on review.",
+   "cause": "link"
+  },
+  {
+   "item": "Section 706 of the Civil Rights Act of 1964 (42 U.S.C. 2000e-5)",
+   "human": "—",
+   "pipeline": "The Statutes at Large site serves it as /us/pl/88/352/tVII/s.706 (a stray period in the section number); handled in the pipeline and logged.",
+   "cause": "data"
+  },
+  {
+   "item": "Title IX's amendments outside 20 U.S.C. ch. 38 (Pub. L. 92-318 § 906: the Equal Pay Act extension and the 1964 Act amendments)",
+   "human": "Not seen from chapter 38.",
+   "pipeline": "Listed per title as Code sections enacted or amended by the title outside its Code unit: 29 U.S.C. 203, 213; 42 U.S.C. 2000c, 2000c-6, 2000c-9, 2000h-2. No statements attach to them.",
+   "cause": "pipeline only"
+  },
+  {
+   "item": "Corpus search",
+   "human": "—",
+   "pipeline": "The Statutes at Large site's search answered 503 to every query of four or more words and to two three-word queries; 13 of 15 three-word queries answered. Recall of the sweep is limited to those.",
+   "cause": "data"
+  }
+ ]
+}
