@@ -82,17 +82,11 @@ KIND_LABELS = {
 READ_WHOLE_LAW_MAX = 70
 
 # Keyword queries for the corpus sweep on the Statutes at Large site's search.
-SWEEP_QUERIES = [
-    "Congress finds title IX Education Amendments of 1972",
-    "findings purposes title IX sex discrimination education",
-    "sense of Congress title IX",
-    "Congress finds title VI Civil Rights Act of 1964",
-    "findings title VI federally assisted programs",
-    "Congress finds title VII Civil Rights Act of 1964",
-    "findings purposes title VII employment discrimination",
-    "sense of Congress title VII Civil Rights Act",
-]
-SWEEP_LIMIT = 50
+# Three terms at most: on 2026-12-03 the site's search answered 503 ("search is unavailable") to
+# every query of four or more terms tried, and 200 to shorter ones.
+SWEEP_QUERIES = [f"title {t} {w}" for t in ("IX", "VI", "VII")
+                 for w in ("findings", "purposes", "purpose", "sense", "policy")]
+SWEEP_LIMIT = 100
 
 UNIT_PREFIXES = [("spt", "subpart"), ("sch", "subchapter"), ("st", "subtitle"), ("pt", "part"),
                  ("ch", "chapter"), ("d", "division"), ("t", "title")]
