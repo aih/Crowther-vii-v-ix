@@ -56,7 +56,9 @@ FORMULAS: list[tuple[str, re.Pattern]] = [
                             r"(?: [^.;]{0,80})? (?:is|are|shall be)\b"
                             r"|\bIt is (?:the|a) purpose of\b", re.I)),
     ("policy", re.compile(r"\bIt is (?:hereby )?(?:declared to be )?the policy of\b"
+                          r"|\bit shall (?:be|lie) the policy of the United States\b"
                           r"|\bCongress (?:hereby )?declares\b", re.I)),
+    ("sense-senate", re.compile(r"\bthe sense of the Senate\b", re.I)),
     ("sense", re.compile(r"\bthe sense of (?:the )?(?:Congress|Senate|House of Representatives)\b", re.I)),
     ("intent", re.compile(r"\bIt is the intent of (?:the )?Congress\b|\bCongress intends\b", re.I)),
     ("legislative-history", re.compile(r"\b(?:considered|relied upon[^.]{0,40}as) legislative history\b", re.I)),
@@ -70,6 +72,7 @@ KIND_LABELS = {
     "purposes": "Purposes",
     "policy": "Statement of policy",
     "sense": "Sense of Congress",
+    "sense-senate": "Sense of the Senate",
     "intent": "Statement of intent",
     "legislative-history": "Legislative history directive",
     "whereas": "Preamble (whereas clauses)",

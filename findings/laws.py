@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 
 from . import config
 from .api import Client
-from .text import (ancestors, formulas, law_of, names, olrc_href, scope_words, section_id,
+from .text import (ancestors, formulas, slice_subsection, law_of, names, olrc_href, scope_words, section_id,
                    segments, squash, subsection_before, unit_kind, within)
 
 
@@ -178,6 +178,9 @@ def read_statements(client: Client, law: Law, ids: dict[str, str]) -> tuple[list
                 sj = client.json("stat", "/api/v1" + ident + "/" + sub)
                 if sj and sj.get("text"):
                     target, stext = ident + "/" + sub, squash(sj["text"])
+                    if stext[:40] == text[:40]:
+                        # the site answered the subsection with the whole section's text
+                        stext = slice_subsection(text, sub, first[1])
         kinds = []
         for k, _, _ in hits:
             if k not in kinds:

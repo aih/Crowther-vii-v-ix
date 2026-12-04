@@ -316,7 +316,11 @@ class Pipeline:
                         continue
                     if enactor and law_of(enactor) == st.law:
                         r = law.resolve(enactor)
-                        if r and within(r, st.scope):
+                        # a statement inside one subsection of the enacting section covers the
+                        # passage with that designation
+                        sub_scope = (r and letter and st.scope.startswith(r + "/")
+                                     and st.scope[len(r) + 1:] == letter)
+                        if r and (within(r, st.scope) or sub_scope):
                             links.append({**base, "relation": "enacted-with", "level": p.level,
                                           "provision": r, "evidence": enactor_evidence})
                     for h, ev, lvl in amenders:
@@ -349,7 +353,10 @@ class Pipeline:
         if cs.original:
             law = self.laws.get(law_of(cs.original) or "")
             r = law.resolve(cs.original) if law else None
-            part = bool(r and within(r, title["act"]))
+            first = cs.credit_text.strip("( ").split(";")[0]
+            m = re.match(r"Pub\. L\. (\d+)[–-](\d+), title ([IVX]+)\b", first)
+            by_credit = bool(m and f"/us/pl/{m[1]}/{m[2]}" == title["law"] and f"/t{m[3]}" == title["act"][len(title["law"]):])
+            part = bool(r and within(r, title["act"])) or by_credit
         return {
             "identifier": s, "citation": usc_citation(s), "num": cs.num, "heading": cs.heading,
             "status": cs.status, "title": key, "related": s in config.RELATED,

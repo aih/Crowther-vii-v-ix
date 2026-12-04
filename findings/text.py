@@ -116,6 +116,8 @@ def scope_words(text: str) -> list[str]:
         w = m[1].lower()
         if re.search(r"(?:enactment|effective date) of $", masked[max(0, m.start() - 25):m.start()]):
             continue
+        if re.match(r"\s+may be cited\b", masked[m.end():m.end() + 20]):
+            continue
         if w not in out:
             out.append(w)
     return out
@@ -158,3 +160,21 @@ def similarity(a: str, b: str) -> float:
     if not a or not b:
         return 0.0
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+
+
+def slice_subsection(text: str, sub: str, pos: int) -> str:
+    """The text of subsection `sub` out of a whole section's text, from its `(sub)` marker before
+    `pos` to the next subsection marker after it."""
+    masked = mask_quotes(text)
+    start = None
+    for m in re.finditer(rf"(?:^|[.:—]\s|\s)\(({re.escape(sub)})\)\s", masked[:pos]):
+        start = m.start(1) - 1
+    if start is None:
+        return text
+    nxt = chr(ord(sub) + 1) if len(sub) == 1 else None
+    end = len(text)
+    if nxt:
+        m = re.search(rf"(?:[.:;]\s)\({nxt}\)\s", masked[pos:])
+        if m:
+            end = pos + m.start() + 1
+    return text[start:end].strip()
