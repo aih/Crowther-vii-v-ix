@@ -6,7 +6,9 @@ Education Amendments of 1972 (20 U.S.C. 1681 et seq.), Title VI of the Civil Rig
 lodged in the US Code, collected from the US Code site (uscode.linkedlegislation.org) and the
 Statutes at Large site (statutes.linkedlegislation.org).
 
-| Path | What it is |
+The site: https://aih.github.io/Crowther-vii-v-ix/
+
+| Path | Description |
 |---|---|
 | `findings/` | The pipeline (`python3 -m findings run`) and the site builder (`python3 -m findings site`) |
 | `data/cache/` | Every API response the pipeline read, gzipped; `FINDINGS_OFFLINE=1` builds from it alone |
