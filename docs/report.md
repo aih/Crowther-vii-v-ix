@@ -34,11 +34,13 @@ The Code sets each of these statements out as a note, apart from 2000d-6, which 
 
 ## Section 903's reference to section 1002
 
-Title IX's judicial review provision, § 903 of Pub. L. 92-318 (86 Stat. 374; 20 U.S.C. 1683), opens:
+Title IX's judicial review provision, § 903 of Pub. L. 92-318 (86 Stat. 374–375; 20 U.S.C. 1683), opens:
 
 > Any department or agency action taken pursuant to section 1002 shall be subject to such judicial review as may otherwise be provided by law for similar action taken by such department or agency on other grounds.
 
-Pub. L. 92-318 has no section 1002. The next sentence of § 903 refers to "section 902", Title IX's enforcement section (20 U.S.C. 1682), and Title VI's § 603, which § 903 follows, refers to Title VI's enforcement section, § 602. The Code reads the reference as § 902: the text of 20 U.S.C. 1683 says "section 1682 of this title", and OLRC's codification note explains the substitution "as conforming to intent of Congress", since the law "was enacted without any section 1002". The Statutes at Large, which govern, read "section 1002".
+Pub. L. 92-318 has no section 1002. The next sentence of § 903 refers to "section 902", Title IX's enforcement section (20 U.S.C. 1682), and Title VI's § 603, which § 903 follows, refers to Title VI's enforcement section, § 602. The Code reads the reference as § 902: the text of 20 U.S.C. 1683 says "section 1682 of this title", and OLRC's codification note explains the substitution "as conforming to intent of Congress", since the law "was enacted without any section 1002". The Statutes at Large, which govern, read "section 1002", as the printed page shows:
+
+![Pub. L. 92-318, § 903, as printed at 86 Stat. 374–375: "Any department or agency action taken pursuant to section 1002 …" and, in the next sentence, "section 902".](sec903.png)
 
 Read literally, the first sentence of § 903 points to a provision that Congress never enacted. It operates only through an inference about what Congress meant, drawn from the structure of the Act and from Title VI's § 603. The question of congressional intent arises within Title IX's own text, before any finding or purpose is consulted.
 
