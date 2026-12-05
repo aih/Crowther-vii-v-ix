@@ -11,7 +11,7 @@ Source credit of 20 U.S.C. 1681: Pub. L. 92-318, title IX, § 901, June 23, 1972
 | Section heading "Sex" and the headings of subsections (a) to (c) and paragraphs (1) to (9) | The Code's catchlines. The enacted § 901 carries the side heading "Sex discrimination prohibited" and no subsection or paragraph headings. |
 | (a), opening: "No person in the United States shall, on the basis of sex, be excluded from participation in, be denied the benefits of, or be subjected to discrimination under any education program or activity receiving Federal financial assistance, except that:" | Pub. L. 92-318, § 901(a), as enacted. "Program or activity" has been defined since 1988 by § 908 (20 U.S.C. 1687), added by the Civil Rights Restoration Act of 1987. |
 | (a)(1), admissions limited to vocational, professional and graduate institutions and public undergraduate institutions | § 901(a)(1), as enacted. |
-| (a)(2), institutions changing from single-sex to coeducational admissions | § 901(a)(2), as enacted, with three changes in the Code. "June 23, 1972" stands for "the date of enactment of this Act". "Secretary of Education" stands for "Commissioner of Education": Pub. L. 96-88, §§ 301(a)(1) and 507, transferred the Commissioner's functions to the Secretary and made references to the Commissioner refer to the Secretary, without amending § 901's words. The Code reads "from the date an educational institution begins"; the Statutes at Large site's text reads "from the data" (see "Text compared with the printed page" below). |
+| (a)(2), institutions changing from single-sex to coeducational admissions | § 901(a)(2), as enacted, with three changes in the Code. "June 23, 1972" stands for "the date of enactment of this Act". "Secretary of Education" stands for "Commissioner of Education": Pub. L. 96-88, §§ 301(a)(1) and 507, transferred the Commissioner's functions to the Secretary and made references to the Commissioner refer to the Secretary, without amending § 901's words. The Code reads "from the date an educational institution begins"; 86 Stat. 373 prints "from the date", and the Statutes at Large site's "from the data" is a conversion error (see "Text compared with the printed page" below). |
 | (a)(3), institutions controlled by a religious organization | § 901(a)(3), as enacted. |
 | (a)(4), military and merchant marine institutions | § 901(a)(4), as enacted. Pub. L. 93-568, § 3(a), struck the "and" at its end. |
 | (a)(5), public undergraduate institutions with a traditional single-sex admissions policy | § 901(a)(5), as enacted. Pub. L. 93-568, § 3(a), replaced its closing period with "; and"; Pub. L. 94-482, § 412(a)(1), struck that "and". |
@@ -26,18 +26,22 @@ Four kinds of change in the current text come from the Code's editors and not fr
 
 ## Text compared with the printed page
 
-The Statutes at Large site's text of Title IX is GPO's conversion of the scanned volume, and it differs from the Code in places that no amendment or editorial convention explains. Each is compared with the page image.
+The Statutes at Large site's text of Title IX is GPO's conversion of the scanned volume, and it differs from the Code in places that no amendment or editorial convention explains. Each was checked against the page images of 86 Stat. 373 and 374, below. In every case but § 903 the printed page agrees with the Code, and the difference is a conversion error.
 
 | Section | Statutes at Large site | Code | Printed page |
 |---|---|---|---|
-| § 901(a)(2)(B) | "for seven years from the data an educational institution begins" | "from the date" | 86 Stat. 373, to be checked |
-| § 901(a)(3) | "would not be consistent, with the religious tenets" | "consistent with" | 86 Stat. 373, to be checked |
-| § 901(b) | "Nothing contained in Subsection (a)" | "subsection (a)" | 86 Stat. 373, to be checked |
-| § 901(b) | "by the members of one Sex" | "one sex" | 86 Stat. 373, to be checked |
+| § 901(a)(2)(B) | "for seven years from the data an educational institution begins" | "from the date" | 86 Stat. 373 prints "from the date": "data" is a conversion error |
+| § 901(a)(3) | "would not be consistent, with the religious tenets" | "consistent with" | 86 Stat. 373 prints "consistent with": the comma is a conversion error |
+| § 901(b) | "Nothing contained in Subsection (a)" | "subsection (a)" | 86 Stat. 373 prints "subsection (a)" |
+| § 901(b) | "by the members of one Sex" | "one sex" | 86 Stat. 374 prints "one sex" |
 | § 902 | "or other recipient, as to whom such a finding has been made" | "recipient as to whom" | 86 Stat. 374 prints "recipient as to whom": the comma is a conversion error |
 | § 902 | "of a failure, to comply with such requirement" | "failure to comply" | 86 Stat. 374 prints "failure to comply": the comma is a conversion error |
 | § 902 | "such non compliance" | "noncompliance" | 86 Stat. 374 prints "noncompliance" |
 | § 903 | "section 1002" | "section 1682 of this title" | 86 Stat. 374 prints "section 1002" (below) |
+
+![Pub. L. 92-318, § 901(a), as printed at 86 Stat. 373](stat86-373.png)
+
+![86 Stat. 374: the end of § 901(b), § 901(c), § 902 and the opening of § 903](stat86-374.png)
 
 ## Section 903's reference to section 1002
 

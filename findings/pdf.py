@@ -5,17 +5,29 @@ view. `FINDINGS_CHROMIUM` names a Chromium binary to use instead of Playwright's
 """
 from __future__ import annotations
 
+import base64
 import html
 import os
+import re
 import sys
 
 from .site import OUT, REPORTS, ROOT, SRC, report_html
 
 
+def inline_images(body: str) -> str:
+    """Replace each local `<img src>` with a data URI: a page set by `set_content` cannot read files."""
+    def data(m: re.Match) -> str:
+        f = OUT / m.group(2)
+        if not f.is_file():
+            return m.group(0)
+        return f'{m.group(1)}data:image/png;base64,{base64.b64encode(f.read_bytes()).decode()}"'
+    return re.sub(r'(<img[^>]*?src=")([^":]+\.png)"', data, body)
+
+
 def page(title: str, body: str) -> str:
     css = (SRC / "style.css").read_text()
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>'
-            f'<base href="{OUT.resolve().as_uri()}/"><style>{css}</style></head><body><main><div class="report">{body}</div></main></body></html>')
+            f'<style>{css}</style></head><body><main><div class="report">{body}</div></main></body></html>')
 
 
 def build() -> None:
@@ -28,7 +40,7 @@ def build() -> None:
         for slug, src, pdf, label in REPORTS:
             if not (ROOT / src).exists():
                 continue
-            body = report_html(src)
+            body = inline_images(report_html(src))
             first = (ROOT / src).read_text().splitlines()[0].lstrip("# ").strip()
             tab.set_content(page(first, body), wait_until="load")
             tab.emulate_media(media="print")
