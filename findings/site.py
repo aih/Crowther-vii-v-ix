@@ -14,7 +14,8 @@ REPO = "https://github.com/aih/Crowther-vii-v-ix"
 # (slug, Markdown source, PDF name, label in the site's navigation)
 REPORTS = [
     ("report", "docs/report.md", "report.pdf", "Findings and purposes"),
-    ("2000d-7", "docs/abrogation-2000d-7.md", "abrogation-2000d-7.pdf", "State immunity: 42 U.S.C. 2000d-7"),
+    ("2000d-7", "docs/abrogation-2000d-7.md", "abrogation-2000d-7.pdf", "State immunity (§ 2000d-7)"),
+    ("title-ix-901", "docs/title-ix-901.md", "title-ix-901.pdf", "Title IX, § 901"),
 ]
 
 

@@ -178,10 +178,7 @@
   }
 
   // views
-  const NOTE_903 = `<aside class="alert" aria-labelledby="note903"><h2 id="note903">Section 903's reference to section 1002</h2>
-    <p>Title IX's judicial review provision, § 903 of Pub. L. 92-318 (86 Stat. 374–375; <a href="#/p/us/usc/t20/s1683">20 U.S.C. 1683</a>), opens: “Any department or agency action taken pursuant to section 1002 shall be subject to such judicial review …”. Pub. L. 92-318 has no section 1002. The next sentence refers to “section 902”, Title IX's enforcement section (<a href="#/p/us/usc/t20/s1682">20 U.S.C. 1682</a>), and Title VI's § 603, which § 903 follows, refers to Title VI's enforcement section, § 602. The Code reads the reference as § 902 and prints “section 1682 of this title”; OLRC's codification note calls the substitution “conforming to intent of Congress”. The Statutes at Large, which govern, read “section 1002”, as the printed page shows.</p>
-    <figure><img src="sec903.png" alt="Pub. L. 92-318, § 903, as printed at 86 Stat. 374–375: “Any department or agency action taken pursuant to section 1002 …” and, in the next sentence, “section 902”." width="683"><figcaption class="small meta">86 Stat. 374–375</figcaption></figure>
-    <p>Read literally, the first sentence of § 903 points to a provision that Congress never enacted. It operates only through an inference about what Congress meant, drawn from the structure of the Act and from Title VI's § 603. The question of congressional intent arises within Title IX's own text, before any finding or purpose is consulted.</p></aside>`;
+  const NOTE_903 = `<p class="alert">§ 903 refers to a section 1002 that Pub. L. 92-318 does not contain; the Code reads it as § 902. See <a href="#/report/title-ix-901">Title IX, § 901</a>, which also traces each part of § 901 to its source.</p>`;
   function viewPassage(pid) {
     const p = passages.get(pid), s = sectionOf.get(pid);
     if (!p) return `<h1>Not found</h1><p>No passage ${esc(pid)} in this data.</p>`;
@@ -192,6 +189,7 @@
       <h1>${esc(p.citation)} ${esc(p.heading)}</h1>
       <p class="meta"><a href="${uscUrl(pid)}">Read it on the US Code site</a> · Section enacted by ${enactedBy}${p.added_by ? ` · This subsection: ${esc(p.added_by)}` : ""} · Source credit: ${esc(s.credit)}</p>`;
     if (pid.startsWith("/us/usc/t20/s1683")) html += NOTE_903;
+    if (pid.startsWith("/us/usc/t20/s1681")) html += `<p class="alert"><a href="#/report/title-ix-901">Title IX, § 901</a> traces each part of this section to the Act that enacted it.</p>`;
     if (s.part_of_title === false) html += `<p><span class="flag">Placed here by OLRC</span> OLRC placed this section in the Code's ${esc(t.label)} unit; Congress enacted it outside ${esc(t.name)}.</p>`;
     for (const rel of ["enacted-with", "amending-act", "names-title", "names-passing", "names-act"]) {
       const passing = (l) => (statements.get(l.statement).review || {}).mention === "passing";
@@ -241,8 +239,8 @@
     const all = window.REPORTS || {};
     const r = all[slug];
     if (!r) return `<h1>Not found</h1><p>No report at ${esc(slug)}.</p>`;
-    const others = Object.entries(all).map(([s, x]) => s === slug ? `<b>${esc(x.label)}</b>` : `<a href="${esc(x.route)}">${esc(x.label)}</a>`).join(" · ");
-    return `<p class="noprint small">Reports: ${others}</p><p class="noprint"><a class="button" href="${esc(r.pdf)}" download>Download PDF</a></p><div class="report">${r.html}</div>`;
+    const tabs = Object.entries(all).map(([s, x]) => `<a href="${esc(x.route)}"${s === slug ? ' aria-current="page"' : ""}>${esc(x.label)}</a>`).join("");
+    return `<nav class="tabs noprint" aria-label="Reports">${tabs}</nav><p class="noprint"><a class="button" href="${esc(r.pdf)}" download>Download PDF</a></p><div class="report">${r.html}</div>`;
   }
   function viewStatement(sid) {
     const st = statements.get(sid);
@@ -262,7 +260,7 @@
     const shown = D.statements.filter((st) => !rejected(st) && linked(st));
     const rest = D.statements.filter((st) => !shown.includes(st) && st.kind !== "long-title");
     for (const st of shown) (groups[st.kind] = groups[st.kind] || []).push(st);
-    let html = `<h1>Statements</h1><p>Every statement linked to a passage. The list at the end holds statements read without a link and statements rejected on review.</p>`;
+    let html = `<h1>Findings/Purposes</h1><p>Every statement linked to a passage. The list at the end holds statements read without a link and statements rejected on review.</p>`;
     for (const k of Object.keys(KIND)) {
       if (!groups[k]) continue;
       html += `<h2>${esc(KIND[k])} (${groups[k].length})</h2><div class="scroll"><table><thead><tr><th>Provision</th><th>Act</th><th>In the Code</th><th>Passages</th></tr></thead><tbody>${groups[k].map((st) => `<tr><td><a href="#/s${enc(st.identifier)}">${esc(st.citation)}</a></td><td>${esc((st.short_titles || [])[0] || "")} ${esc(st.enacted || "")}</td><td>${esc([...new Set((st.lodging || []).map((x) => ({ codified: "Code text, ", "set-out": "note under ", described: "described in a note under ", referenced: "referred to under ", "cited-in-text": "cited in the text of " }[x.kind] || "") + x.citation))].join("; ") || (k === "long-title" ? "" : "Statutes at Large only"))}</td><td>${new Set((linksByStatement.get(st.identifier) || []).filter(live).map((l) => l.passage)).size}</td></tr>`).join("")}</tbody></table></div>`;
@@ -320,6 +318,8 @@
     else html = `<h1>Not found</h1><p>Nothing at ${esc(h)}. Passages are at #/p/us/usc/…, statements at #/s/us/pl/….</p>`;
     main.innerHTML = html;
     markCurrent();
+    const section = h.startsWith("#/report") ? "#/report" : h.startsWith("#/s/") || h === "#/statements" ? "#/statements" : ["#/laws", "#/method"].includes(h) ? h : "#/";
+    document.querySelectorAll(".top nav a").forEach((a) => { if (a.getAttribute("href") === section) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     const h1 = main.querySelector("h1");
     document.title = (h1 ? h1.textContent + " · " : "") + "Enacted findings and purposes";
     if (window.matchMedia("(max-width: 52rem)").matches) { document.getElementById("treebox").open = false; }
