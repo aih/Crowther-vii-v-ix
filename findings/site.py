@@ -1,6 +1,7 @@
 """Build the static site in `site/` from `data/findings.json` and the reports in `docs/`."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import shutil
@@ -59,3 +60,15 @@ def build() -> None:
         if (ROOT / src).exists():
             reports[slug] = {"html": report_html(src), "pdf": pdf, "label": label, "route": route(slug)}
     (OUT / "report.js").write_text("window.REPORTS = " + json.dumps(reports, ensure_ascii=False) + ";\n")
+    stamp_assets()
+
+
+def stamp_assets() -> None:
+    """Add a content hash to each stylesheet and script `index.html` loads, so a browser
+    holding an older copy fetches the new one after a deploy."""
+    index = OUT / "index.html"
+    text = index.read_text()
+    for name in ("style.css", "data.js", "report.js", "app.js"):
+        digest = hashlib.sha256((OUT / name).read_bytes()).hexdigest()[:10]
+        text = re.sub(rf'(href|src)="{re.escape(name)}"', rf'\1="{name}?v={digest}"', text)
+    index.write_text(text)
