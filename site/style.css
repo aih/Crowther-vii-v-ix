@@ -71,3 +71,15 @@ main { min-width:0; }
   .report tr, .report blockquote { break-inside:avoid; }
   a { color:inherit; text-decoration:none; }
 }
+.traced { border:1px solid var(--rule); border-radius:6px; padding:.6rem 1rem; margin:1rem 0; line-height:1.7; }
+.traced p { margin:.35rem 0; }
+.traced .lvl1 { margin-left:1.5rem; } .traced .lvl2 { margin-left:3rem; } .traced .lvl3 { margin-left:4.5rem; }
+.srckey { list-style:none; padding:0 0 .5rem; margin:0 0 .5rem; border-bottom:1px solid var(--rule); font-size:.9rem; }
+.srckey li { margin:.2rem 0; }
+mark.src { color:inherit; padding:.05rem 0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+mark.a72 { background:#dce9f7; }
+mark.a74 { background:#fbd9a8; }
+mark.a76 { background:#c9e9c3; }
+mark.a79 { background:#e6cff2; }
+mark.ed { background:#e4e4e4; border-bottom:2px dotted #6b6b6b; }
+.srckey mark { font-weight:600; padding:.05rem .3rem; }
