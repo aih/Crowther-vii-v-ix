@@ -1,4 +1,4 @@
-"""`python3 -m findings run|site|all`"""
+"""`python3 -m findings run|merge|site|pdf|all`"""
 from __future__ import annotations
 
 import argparse
@@ -9,7 +9,7 @@ from .api import Client
 
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="findings")
-    ap.add_argument("command", choices=["run", "merge", "site", "all"])
+    ap.add_argument("command", choices=["run", "merge", "site", "pdf", "all"])
     ap.add_argument("--offline", action="store_true", help="read only from data/cache")
     a = ap.parse_args(argv)
     if a.command in ("run", "all"):
@@ -26,3 +26,6 @@ def main(argv: list[str] | None = None) -> None:
     if a.command in ("site", "all"):
         from .site import build
         build()
+    if a.command == "pdf":
+        from .pdf import build as pdf
+        pdf()

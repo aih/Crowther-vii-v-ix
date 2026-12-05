@@ -16,19 +16,22 @@ The site: https://aih.github.io/Crowther-vii-v-ix/
 | `data/review.json` | The review of each statement and link (by Claude, not yet by a person) and the person-versus-pipeline comparison |
 | `data/findings.json` | The two merged; what the site reads |
 | `docs/design.md` | Method and site design |
+| `docs/report.md` | The report on enacted findings and purposes (site: Report) |
+| `docs/abrogation-2000d-7.md` | The legislative history of 42 U.S.C. 2000d-7, with its sources in `docs/sources/2000d-7/` (site: State immunity) |
 | `site/` | The built site |
 
-Python 3.11 or later with `lxml`.
+Python 3.11 or later with `lxml` and `markdown`; `playwright` for the PDFs.
 
 ```
 python3 -m findings run        # fetch (cached) and write data/pipeline.json
 python3 -m findings merge      # apply data/review.json → data/findings.json
 python3 -m findings site       # build site/
 python3 -m findings all        # the three in order
+python3 -m findings pdf        # print each report in docs/ to site/*.pdf (needs Playwright's Chromium)
 python3 -m unittest discover -s tests -t .
 ```
 
 ## GitHub Pages
 
-`.github/workflows/pages.yml` publishes `site/` on every push to `main` that changes it. It
+`.github/workflows/pages.yml` builds `site/`, prints the reports to PDF and publishes the result on every push to `main` that changes the site, the reports, the data or the builder. It
 needs Settings → Pages → Source set to **GitHub Actions** once.

@@ -1,11 +1,13 @@
 name: Pages
 
-# Publishes site/ to GitHub Pages on every push to main that changes it.
+# Builds site/ from data/findings.json and the reports in docs/, prints each report to a PDF with
+# headless Chromium, and publishes the result to GitHub Pages on every push to main that changes
+# any of them.
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/pages.yml"]
+    paths: ["site/**", "docs/**", "data/findings.json", "findings/**", ".github/workflows/pages.yml"]
 
 permissions:
   contents: read
@@ -24,6 +26,17 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install lxml==6.0.2 markdown==3.11.4 playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Build the site and print the reports
+        env:
+          FINDINGS_OFFLINE: "1"
+        run: |
+          python -m findings site
+          python -m findings pdf
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
