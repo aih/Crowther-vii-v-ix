@@ -14,7 +14,7 @@ The provision:
 >
 > (b) EFFECTIVE DATE.—The provisions of subsection (a) shall take effect with respect to violations that occur in whole or in part after the date of enactment of the Rehabilitation Act Amendments of 1986.
 
-Title IX has no abrogation provision of its own, and no "title XI" of the Education Amendments of 1972 or of the Civil Rights Act of 1964 addresses state immunity. Section 1003 is the provision that reaches Title IX.
+Title IX of the Education Amendments of 1972 (20 U.S.C. 1681 et seq.) has no abrogation provision of its own. Section 1003, enacted fourteen years later in another Act, is the provision that withdraws the States' immunity from suit under Title IX, and it does the same for Title VI, § 504 and the Age Discrimination Act.
 
 ## Summary
 
