@@ -15,7 +15,7 @@ from .site import OUT, REPORTS, ROOT, SRC, report_html
 def page(title: str, body: str) -> str:
     css = (SRC / "style.css").read_text()
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>'
-            f'<style>{css}</style></head><body><main><div class="report">{body}</div></main></body></html>')
+            f'<base href="{OUT.resolve().as_uri()}/"><style>{css}</style></head><body><main><div class="report">{body}</div></main></body></html>')
 
 
 def build() -> None:

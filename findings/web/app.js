@@ -178,6 +178,10 @@
   }
 
   // views
+  const NOTE_903 = `<aside class="alert" aria-labelledby="note903"><h2 id="note903">Section 903's reference to section 1002</h2>
+    <p>Title IX's judicial review provision, § 903 of Pub. L. 92-318 (86 Stat. 374–375; <a href="#/p/us/usc/t20/s1683">20 U.S.C. 1683</a>), opens: “Any department or agency action taken pursuant to section 1002 shall be subject to such judicial review …”. Pub. L. 92-318 has no section 1002. The next sentence refers to “section 902”, Title IX's enforcement section (<a href="#/p/us/usc/t20/s1682">20 U.S.C. 1682</a>), and Title VI's § 603, which § 903 follows, refers to Title VI's enforcement section, § 602. The Code reads the reference as § 902 and prints “section 1682 of this title”; OLRC's codification note calls the substitution “conforming to intent of Congress”. The Statutes at Large, which govern, read “section 1002”, as the printed page shows.</p>
+    <figure><img src="sec903.png" alt="Pub. L. 92-318, § 903, as printed at 86 Stat. 374–375: “Any department or agency action taken pursuant to section 1002 …” and, in the next sentence, “section 902”." width="683"><figcaption class="small meta">86 Stat. 374–375</figcaption></figure>
+    <p>Read literally, the first sentence of § 903 points to a provision that Congress never enacted. It operates only through an inference about what Congress meant, drawn from the structure of the Act and from Title VI's § 603. The question of congressional intent arises within Title IX's own text, before any finding or purpose is consulted.</p></aside>`;
   function viewPassage(pid) {
     const p = passages.get(pid), s = sectionOf.get(pid);
     if (!p) return `<h1>Not found</h1><p>No passage ${esc(pid)} in this data.</p>`;
@@ -187,6 +191,7 @@
     let html = `<p class="meta">${esc(t.name)}${s.related ? " · related section" : ""}</p>
       <h1>${esc(p.citation)} ${esc(p.heading)}</h1>
       <p class="meta"><a href="${uscUrl(pid)}">Read it on the US Code site</a> · Section enacted by ${enactedBy}${p.added_by ? ` · This subsection: ${esc(p.added_by)}` : ""} · Source credit: ${esc(s.credit)}</p>`;
+    if (pid.startsWith("/us/usc/t20/s1683")) html += NOTE_903;
     if (s.part_of_title === false) html += `<p><span class="flag">Placed here by OLRC</span> OLRC placed this section in the Code's ${esc(t.label)} unit; Congress enacted it outside ${esc(t.name)}.</p>`;
     for (const rel of ["enacted-with", "amending-act", "names-title", "names-passing", "names-act"]) {
       const passing = (l) => (statements.get(l.statement).review || {}).mention === "passing";
@@ -226,6 +231,7 @@
       .sort((a, b) => (a.enacted || "").localeCompare(b.enacted || ""));
     return `<h1>Crowther v. Board of Regents, No. 25-183</h1>
       <p>Statements of findings, purposes, policy, the sense of Congress and legislative history that Congress enacted and that bear on Title IX of the Education Amendments of 1972, Title VI of the Civil Rights Act of 1964 and Title VII of that Act. Choose a passage on the left.</p>
+      ${NOTE_903}
       <div class="scroll"><table><thead><tr><th>Passage</th><th>Description</th><th>Enacted with original passage</th><th>Amending Acts</th><th>Naming the title</th></tr></thead><tbody>${rows}</tbody></table></div>
       <h2>Statements found</h2>
       <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${actName(s) ? ", " + esc(actName(s)) : ""} (${esc((s.enacted || "").slice(0, 4))})${s.review && s.review.subject ? `<br><span class="small meta">${esc(s.review.subject)}</span>` : ""}</li>`).join("")}</ul>
