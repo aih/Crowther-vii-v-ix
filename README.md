@@ -16,7 +16,8 @@ The site: https://aih.github.io/Crowther-vii-v-ix/
 | `data/review.json` | The review of each statement and link (by Claude, not yet by a person) and the person-versus-pipeline comparison |
 | `data/findings.json` | The two merged; what the site reads |
 | `docs/design.md` | Method and site design |
-| `docs/report.md` | The report on enacted findings and purposes (site: Report) |
+| `docs/report.md` | The report on enacted findings and purposes (site: Reports › Findings and purposes) |
+| `docs/title-ix-901.md` | How Title IX § 901 (20 U.S.C. 1681) is put together, and the sections that bear on it (site: Reports › Title IX, § 901) |
 | `docs/abrogation-2000d-7.md` | The legislative history of 42 U.S.C. 2000d-7, with its sources in `docs/sources/2000d-7/` (site: State immunity) |
 | `site/` | The built site |
 
