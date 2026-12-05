@@ -72,6 +72,8 @@ The Act's long title says the same: "To restore the broad scope of coverage and 
 
 Subsection (b) defines that uniformity. Subsection (c) is a rule of construction preserving the duty to enforce Title VI. Subsection (d) is a sense of Congress on funding. The section is codified as 42 U.S.C. 2000d-6, inside the Title VI subchapter of the Code. It was enacted outside Title VI, as were 2000d-5 and 2000d-7.
 
+**42 U.S.C. 2000d-7.** Section 1003 of the Rehabilitation Act Amendments of 1986 (Pub. L. 99-506, 100 Stat. 1845) withdraws the States' Eleventh Amendment immunity from suit for violations of Title VI, Title IX, § 504 and the Age Discrimination Act. The 1986 Act has no findings or purposes of its own; the Rehabilitation Act's statement of purpose, amended by the same Act to name employability and integration into the workplace, speaks for the Rehabilitation Act only. The provision's legislative history is collected in [State immunity under Titles VI and IX: 42 U.S.C. 2000d-7](https://github.com/aih/Crowther-vii-v-ix/blob/main/docs/abrogation-2000d-7.md).
+
 **Other Title VI mentions.** Pub. L. 109-136, § 2 (2005) enacts findings that support an exemption from Title VI for Indian housing preferences. It is set out under 25 U.S.C. 4101.
 
 ## Title VII
