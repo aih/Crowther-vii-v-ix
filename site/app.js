@@ -231,8 +231,12 @@
       <ul>${st.map((s) => `<li><a href="#/s${enc(s.identifier)}">${esc(s.citation)}</a> — ${esc(KIND[s.kind])}${actName(s) ? ", " + esc(actName(s)) : ""} (${esc((s.enacted || "").slice(0, 4))})${s.review && s.review.subject ? `<br><span class="small meta">${esc(s.review.subject)}</span>` : ""}</li>`).join("")}</ul>
       <p class="small meta">Collected ${esc(date(D.generated))} from the two sites' APIs.${D.review && D.review.reviewer ? " Reviewed by " + esc(D.review.reviewer) + ", " + esc(date(D.review.date)) + "." : ""}</p>`;
   }
-  function viewReport() {
-    return `<p class="noprint"><a class="button" href="report.pdf" download>Download PDF</a></p><div class="report">${window.REPORT_HTML || "<p>The report is in docs/report.md.</p>"}</div>`;
+  function viewReport(slug) {
+    const all = window.REPORTS || {};
+    const r = all[slug];
+    if (!r) return `<h1>Not found</h1><p>No report at ${esc(slug)}.</p>`;
+    const others = Object.entries(all).map(([s, x]) => s === slug ? `<b>${esc(x.label)}</b>` : `<a href="${esc(x.route)}">${esc(x.label)}</a>`).join(" · ");
+    return `<p class="noprint small">Reports: ${others}</p><p class="noprint"><a class="button" href="${esc(r.pdf)}" download>Download PDF</a></p><div class="report">${r.html}</div>`;
   }
   function viewStatement(sid) {
     const st = statements.get(sid);
@@ -301,7 +305,8 @@
     let html;
     if (h.startsWith("#/p/")) html = viewPassage(h.slice(3));
     else if (h.startsWith("#/s/")) html = viewStatement(h.slice(3));
-    else if (h === "#/report") html = viewReport();
+    else if (h === "#/report") html = viewReport("report");
+    else if (h.startsWith("#/report/")) html = viewReport(h.slice(9));
     else if (h === "#/statements") html = viewStatements();
     else if (h === "#/laws") html = viewLaws();
     else if (h === "#/method") html = viewMethod();
