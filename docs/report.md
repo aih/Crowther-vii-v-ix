@@ -28,9 +28,19 @@ Further statements in force beside the titles:
 - **5 U.S.C. 7201(b).** It restates a policy that the 1964 Act first enacted inside Title VII's definition of "employer". The policy covers equal employment opportunity for federal employees.
 - **42 U.S.C. 2000e-16a(b).** This is the purpose of the Government Employee Rights Act, title III of the 1991 Act. That Act's Code sections sit in the Title VII subchapter but are a separate statute.
 
-Title IX has one interpretive provision of its own, § 907, a rule of construction on living facilities (20 U.S.C. 1686).
+Title IX has one interpretive provision of its own, § 907, a rule of construction on living facilities (20 U.S.C. 1686). Its judicial review provision, § 903, refers to a section 1002 that the Act does not contain; the Code reads it as § 902 (see "Section 903's reference to section 1002" below).
 
 The Code sets each of these statements out as a note, apart from 2000d-6, which is Code text. The 1987 findings sit under 20 U.S.C. 1687 and the Ledbetter findings under 42 U.S.C. 2000e-5. The 1991 findings that bear on 42 U.S.C. 2000e-2(k) are reached by following its source credit to Pub. L. 102-166 and then to the notes under 42 U.S.C. 1981.
+
+## Section 903's reference to section 1002
+
+Title IX's judicial review provision, § 903 of Pub. L. 92-318 (86 Stat. 374; 20 U.S.C. 1683), opens:
+
+> Any department or agency action taken pursuant to section 1002 shall be subject to such judicial review as may otherwise be provided by law for similar action taken by such department or agency on other grounds.
+
+Pub. L. 92-318 has no section 1002. The next sentence of § 903 refers to "section 902", Title IX's enforcement section (20 U.S.C. 1682), and Title VI's § 603, which § 903 follows, refers to Title VI's enforcement section, § 602. The Code reads the reference as § 902: the text of 20 U.S.C. 1683 says "section 1682 of this title", and OLRC's codification note explains the substitution "as conforming to intent of Congress", since the law "was enacted without any section 1002". The Statutes at Large, which govern, read "section 1002".
+
+Read literally, the first sentence of § 903 points to a provision that Congress never enacted. It operates only through an inference about what Congress meant, drawn from the structure of the Act and from Title VI's § 603. The question of congressional intent arises within Title IX's own text, before any finding or purpose is consulted.
 
 ## Title IX
 

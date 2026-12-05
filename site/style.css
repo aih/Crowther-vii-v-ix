@@ -35,6 +35,8 @@ dl.facts dt { color:var(--muted); } dl.facts dd { margin:0; }
 details { margin:.8rem 0; } summary { cursor:pointer; font-weight:600; }
 table { border-collapse:collapse; width:100%; font-size:.92rem; } th, td { border-bottom:1px solid var(--rule); text-align:left; padding:.3rem .4rem; vertical-align:top; }
 .small { font-size:.88rem; }
+.alert { border-left:4px solid var(--accent); background:var(--panel); padding:.6rem 1rem; margin:1rem 0; max-width:46rem; }
+.alert h2 { margin-top:.2rem; font-size:1.1rem; }
 @media (max-width: 52rem) { .layout { grid-template-columns: 1fr; } .tree { position:static; max-height:none; border-right:0; border-bottom:1px solid var(--rule); } }
 
 #treebox > summary { font-weight:700; margin-bottom:.5rem; }
